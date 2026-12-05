@@ -6,6 +6,13 @@ set -euo pipefail
 IMAGE=ruby:3.2
 PWD_ABS="$(pwd)"
 
+# Guard: the owner settled the /links/ design (notes + two buttons, no ranking slab).
+# This fails the build rather than publishing a regression after an update.
+if command -v python3 >/dev/null 2>&1; then
+  python3 scripts/check_links_page.py
+fi
+
+
 # _site is written by the container; if a previous build ran as root the
 # local user cannot remove it, so clean it from a root container first.
 docker run --rm -v "$PWD_ABS":/src alpine:latest \
