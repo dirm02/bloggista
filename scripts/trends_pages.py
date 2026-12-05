@@ -54,13 +54,15 @@ def card(t):
     </div>'''
 
 
-def write_page(path, title, body_html, date_iso):
+def write_page(path, title, body_html, date_iso, permalink=None):
     fm = f'''---
 layout: default
 title: "{title}"
 date: {date_iso}
----
 '''
+    if permalink:
+        fm += f"permalink: {permalink}\n"
+    fm += "---\n"
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(fm + body_html)
@@ -97,18 +99,19 @@ def main():
   </div>
   <p class="small mt-3">'''
         if n > 1:
-            body += f'<a href="/bloggista/trends/{label}/batch-{n-1:02d}.html">← batch {n-1:02d}</a> · '
+            body += f'<a href="/bloggista/trends/{label}/batch-{n-1:02d}/">← batch {n-1:02d}</a> · '
         if n < len(batches):
-            body += f'<a href="/bloggista/trends/{label}/batch-{n+1:02d}.html">batch {n+1:02d} →</a>'
+            body += f'<a href="/bloggista/trends/{label}/batch-{n+1:02d}/">batch {n+1:02d} →</a>'
         body += "</p></div>"
-        write_page(os.path.join(out_dir, f"batch-{n:02d}.html"), title, body, a.date)
+        write_page(os.path.join(out_dir, f"batch-{n:02d}.html"), title, body, a.date,
+                   permalink=f"/trends/{label}/batch-{n:02d}/")
         links.append((n, first, last, len(chunk), title))
         print(f"  batch-{n:02d}.html  ranks {first}-{last}")
 
     # day index
     rows = "\n".join(
         f'''  <div class="col-12 col-md-6 mb-3">
-    <a href="/bloggista/trends/{label}/batch-{n:02d}.html" class="blog-card d-block text-decoration-none p-3">
+    <a href="/bloggista/trends/{label}/batch-{n:02d}/" class="blog-card d-block text-decoration-none p-3">
       <h3 class="blog-card-title mb-1">Batch {n:02d} — ranks {first}–{last}</h3>
       <p class="text-muted small mb-0">{cnt} repositories</p>
     </a>
