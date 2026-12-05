@@ -1,6 +1,10 @@
 - name: Home
   link: /
-- name: About
-  link: /about/
+- name: Bookmarks
+  link: /bookmarks/
+- name: Likes
+  link: /likes/
 - name: Links
   link: /links/
+- name: About
+  link: /about/
