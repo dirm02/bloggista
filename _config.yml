@@ -69,6 +69,10 @@ footer-links:
   rss: true # leave empty or true to show RSS icon
   twitter: none
 
+# Jekyll drops documents dated in the future by default, which silently
+# swallows any note written later in the day than the build's UTC clock.
+future: true
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
