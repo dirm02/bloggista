@@ -5,6 +5,7 @@ link: "https://github.com/herdrdev/herdr"
 source: curator overlap (4 curators)
 tags: [agents, infra, rust]
 image: /assets/og/2026-12-05-herdr-agent-runtime.png
+shot: /assets/shots/herdrdev-herdr.png
 ---
 
 Four of my curators starred this in the same window, which is the strongest signal my pipeline produces. Rust, positioned as "the runtime your coding agents live on".

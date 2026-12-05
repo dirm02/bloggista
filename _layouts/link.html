@@ -21,6 +21,15 @@ layout: default
   <blockquote class="blockquote ps-3 border-start">{{ page.quote }}</blockquote>
   {% endif %}
 
+  {% if page.shot %}
+  <p class="mt-3">
+    <a href="{{ page.link }}" target="_blank" rel="noopener">
+      <img src="{{ page.shot | relative_url }}" alt="{{ page.title }} — README screenshot"
+           style="max-width:100%;border:1px solid rgba(128,128,128,.25);border-radius:10px" loading="lazy" />
+    </a>
+  </p>
+  {% endif %}
+
   <div class="mt-4">{{ content }}</div>
 
   <hr />
