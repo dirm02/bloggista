@@ -91,7 +91,7 @@ def main():
         title = f"{pretty} — batch {n:02d} (ranks {first}–{last})"
         intro = BATCH_INTRO[min(n - 1, len(BATCH_INTRO) - 1)]
         body = f'''<div class="page">
-  <p class="text-muted small mb-1"><a href="/bloggista/trends/">all runs</a> · <a href="/bloggista/trends/{label}/">{pretty}</a></p>
+  <p class="text-muted small mb-1"><a href="/bloggista/links/">← links</a> · <a href="/bloggista/trends/">all runs</a> · <a href="/bloggista/trends/{label}/">{pretty}</a> · <a href="/bloggista/picks/">picks by shelf →</a></p>
   <h1 class="page-title">{pretty} — batch {n:02d}</h1>
   <p class="text-muted">Ranks {first}–{last} of {len(items)} · curator overlap · {a.date}. {intro}</p>
   <div class="blog-grid row">
@@ -117,7 +117,7 @@ def main():
     </a>
   </div>''' for n, first, last, cnt, _ in links)
     day_body = f'''<div class="page">
-  <p class="text-muted small mb-1"><a href="/bloggista/trends/">all runs</a></p>
+  <p class="text-muted small mb-1"><a href="/bloggista/links/">← links</a> · <a href="/bloggista/trends/">all runs</a> · <a href="/bloggista/picks/">picks by shelf →</a></p>
   <h1 class="page-title">{pretty}</h1>
   <p class="text-muted">{len(items)} repositories ranked by curator overlap on {a.date},
   split into {len(batches)} batches of {a.batch}. Thumbnails are the repositories themselves.</p>
