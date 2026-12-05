@@ -1,5 +1,6 @@
 {
  "generated": "repo_data_20261205_163616.json",
+ "run": "oss_12-05-26_mystart-curators-ge3",
  "count": 100,
  "items": [
   {
@@ -93,7 +94,7 @@
   {
    "repo": "NandhaKishorM/laya",
    "url": "https://github.com/NandhaKishorM/laya",
-   "desc": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right ",
+   "desc": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per reque",
    "curators": 12,
    "stars": 36196,
    "thumb": "https://opengraph.githubassets.com/1/NandhaKishorM/laya"
@@ -117,7 +118,7 @@
   {
    "repo": "nexu-io/open-design",
    "url": "https://github.com/nexu-io/open-design",
-   "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your tea",
+   "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
    "curators": 11,
    "stars": 111140,
    "thumb": "https://opengraph.githubassets.com/1/nexu-io/open-design"
@@ -221,7 +222,7 @@
   {
    "repo": "JustVugg/colibri",
    "url": "https://github.com/JustVugg/colibri",
-   "desc": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware y",
+   "desc": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
    "curators": 9,
    "stars": 54897,
    "thumb": "https://opengraph.githubassets.com/1/JustVugg/colibri"
@@ -325,7 +326,7 @@
   {
    "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
    "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-   "desc": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev,",
+   "desc": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, V",
    "curators": 7,
    "stars": 145030,
    "thumb": "https://opengraph.githubassets.com/1/x1xhlol/system-prompts-and-models-of-ai-tools"
@@ -341,7 +342,7 @@
   {
    "repo": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
-   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claud",
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
    "curators": 7,
    "stars": 103547,
    "thumb": "https://opengraph.githubassets.com/1/tt-a1i/archify"
@@ -381,7 +382,7 @@
   {
    "repo": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-la",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
    "curators": 7,
    "stars": 58344,
    "thumb": "https://opengraph.githubassets.com/1/alibaba/open-code-review"
@@ -485,7 +486,7 @@
   {
    "repo": "career-ops-hq/career-ops",
    "url": "https://github.com/career-ops-hq/career-ops",
-   "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview ",
+   "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat",
    "curators": 6,
    "stars": 86582,
    "thumb": "https://opengraph.githubassets.com/1/career-ops-hq/career-ops"
@@ -501,7 +502,7 @@
   {
    "repo": "bilawalsidhu/gods-eye-view",
    "url": "https://github.com/bilawalsidhu/gods-eye-view",
-   "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.a",
+   "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
    "curators": 6,
    "stars": 68177,
    "thumb": "https://opengraph.githubassets.com/1/bilawalsidhu/gods-eye-view"
@@ -565,7 +566,7 @@
   {
    "repo": "yetone/magpie",
    "url": "https://github.com/yetone/magpie",
-   "desc": "Pool every plan you pay for Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more and use them in any agent: Claude Code, Codex, Claude Desktop When one runs out, the next ",
+   "desc": "Pool every plan you pay for Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more and use them in any agent: Claude Code, Codex, Claude Desktop When one runs out, the next takes over.",
    "curators": 6,
    "stars": 45955,
    "thumb": "https://opengraph.githubassets.com/1/yetone/magpie"
@@ -653,7 +654,7 @@
   {
    "repo": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and han",
+   "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows ",
    "curators": 5,
    "stars": 158204,
    "thumb": "https://opengraph.githubassets.com/1/anthropics/claude-code"
@@ -701,7 +702,7 @@
   {
    "repo": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "desc": "Persistent Context Across Sessions for Every Agent Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future session",
+   "desc": "Persistent Context Across Sessions for Every Agent Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude",
    "curators": 5,
    "stars": 121832,
    "thumb": "https://opengraph.githubassets.com/1/thedotmack/claude-mem"
@@ -717,7 +718,7 @@
   {
    "repo": "D4Vinci/Scrapling",
    "url": "https://github.com/D4Vinci/Scrapling",
-   "desc": "The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for dail",
+   "desc": "The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: h",
    "curators": 5,
    "stars": 108152,
    "thumb": "https://opengraph.githubassets.com/1/D4Vinci/Scrapling"
@@ -797,7 +798,7 @@
   {
    "repo": "usememos/memos",
    "url": "https://github.com/usememos/memos",
-   "desc": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private ",
+   "desc": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
    "curators": 5,
    "stars": 64901,
    "thumb": "https://opengraph.githubassets.com/1/usememos/memos"
