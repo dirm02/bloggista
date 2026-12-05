@@ -4,9 +4,11 @@
 Settled design: notes only, a Picks button and a Trends button, no raw ranking slab.
 Runs from build.sh, so a regression is caught before it is published.
 """
+import os
 import sys
 
-src = open("/opt/data/projects/bloggista/links.md", encoding="utf-8").read()
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+src = open(os.path.join(ROOT, "links.md"), encoding="utf-8").read()
 bad = []
 if "Picks by shelf" not in src:
     bad.append("missing the 'Picks by shelf' button")
