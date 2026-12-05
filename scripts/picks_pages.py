@@ -41,10 +41,14 @@ def card(it, extra=""):
     </div>'''
 
 
-def page(path, title, body, date_iso):
+def page(path, title, body, date_iso, permalink=None):
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    fm = f'---\nlayout: default\ntitle: "{title}"\ndate: {date_iso}\n'
+    if permalink:
+        fm += f"permalink: {permalink}\n"   # Pages serves .html as a directory otherwise
+    fm += "---\n"
     with open(path, "w", encoding="utf-8") as f:
-        f.write(f'---\nlayout: default\ntitle: "{title}"\ndate: {date_iso}\n---\n{body}')
+        f.write(fm + body)
 
 
 def main():
@@ -86,11 +90,12 @@ def main():
   <h2 class="mt-5">Already on this shelf, but moving</h2>
   <ul class="list-unstyled">{rem_rows}</ul>
 </div>'''
-        page(os.path.join(BLOG, "picks", f"{slug(name)}.html"), name, body, date_iso)
+        page(os.path.join(BLOG, "picks", f"{slug(name)}.html"), name, body, date_iso,
+             permalink=f"/picks/{slug(name)}/")
 
     rows = "\n".join(
         f'''  <div class="col-12 col-md-6 mb-3">
-    <a href="{BASE}/{slug(name)}.html" class="blog-card d-block text-decoration-none p-3">
+    <a href="{BASE}/{slug(name)}/" class="blog-card d-block text-decoration-none p-3">
       <h3 class="blog-card-title mb-1">{name}</h3>
       <p class="text-muted small mb-0">{len(b["new"])} new candidate(s) · {len(b["reminders"])} moving</p>
     </a>
