@@ -77,7 +77,7 @@ def main():
             f' <span class="text-muted small">· pushed {r["pushed_days"]}d ago · {r["curators"]} curators</span></li>'
             for r in buckets["reminders"]) or '<li class="text-muted small">Nothing moving here.</li>'
         body = f'''<div class="page">
-  <p class="text-muted small mb-1"><a href="{BASE}/">all shelves</a></p>
+  <p class="text-muted small mb-1"><a href="/bloggista/links/">← links</a> · <a href="{BASE}/">all shelves</a></p>
   <h1 class="page-title">{name}</h1>
   <p class="text-muted">Candidates for this shelf, ranked by topical fit x curator overlap.
   Routing is fuzzy on purpose — the list is a hint, not a label.</p>
@@ -102,6 +102,7 @@ def main():
   </div>''' for name, b in sorted(by_list.items(), key=lambda kv: -len(kv[1]["new"])))
 
     idx = f'''<div class="page">
+  <p class="text-muted small mb-1"><a href="/bloggista/links/">← links</a></p>
   <h1 class="page-title">Picks by shelf</h1>
   <p class="text-muted">The same trending run, routed to the lists it belongs on.
   Ranked by topical fit x curator overlap, with an ambiguity penalty so a repo that fits

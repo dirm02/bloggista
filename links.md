@@ -8,7 +8,8 @@ title: Links
   <p class="text-muted">
     {{ site.links | size }} written up · {{ site.data.trending.count }} ranked in the latest
     curator run. Thumbnails are the repositories themselves — click any card.
-    <a href="{{ '/trends/' | relative_url }}">Every run, batched by date →</a>
+    <br /><a href="{{ '/picks/' | relative_url }}">Picks by shelf →</a> ·
+    <a href="{{ '/trends/' | relative_url }}">every run, batched by date →</a>
   </p>
 
   {% assign sorted = site.links | sort: "date" | reverse %}
