@@ -1,0 +1,705 @@
+{
+ "generated_at": "2026-12-04T19:34:19+00:00",
+ "per_source": {
+  "Hacker News": 30,
+  "Lobsters": 25,
+  "Simon Willison": 30,
+  "Cloudflare Blog": 20,
+  "Tailscale Blog": 15,
+  "Ars Technica": 20,
+  "BleepingComputer": 15,
+  "Hugging Face": 928,
+  "ElevenLabs Blog": 50,
+  "HN Best": 30,
+  "LWN": 15,
+  "TechCrunch": 20,
+  "The Verge": 10
+ },
+ "errors": [],
+ "count": 40,
+ "items": [
+  {
+   "title": "What is a grapheme? Definition, examples, and how they work",
+   "url": "https://elevenlabs.io/blog/what-is-a-grapheme",
+   "summary": "Learn what is a grapheme, with examples of digraphs and trigraphs, the grapheme vs phoneme difference, and how text to speech uses them.",
+   "published": "Wed, 02 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "b339c3f769",
+   "published_iso": "2026-12-02T12:00:00+00:00",
+   "score": 5.4,
+   "matched": [
+    "speech",
+    "text to speech"
+   ]
+  },
+  {
+   "title": "Making AI fluent in Cretan",
+   "url": "https://elevenlabs.io/blog/cretan-language",
+   "summary": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
+   "published": "Wed, 02 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "9ad1938fb7",
+   "published_iso": "2026-12-02T12:00:00+00:00",
+   "score": 5.0,
+   "matched": [
+    "voice",
+    "speech"
+   ]
+  },
+  {
+   "title": "NerdWallet now reaches new insurance leads in under a minute with ElevenAgents",
+   "url": "https://elevenlabs.io/blog/nerdwallet",
+   "summary": "NerdWallet's AI agent on ElevenAgents calls insurance shoppers within a minute of a quote request and hands qualified leads to licensed agents.",
+   "published": "Wed, 02 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "a2e39694c1",
+   "published_iso": "2026-12-02T12:00:00+00:00",
+   "score": 4.8,
+   "matched": [
+    "agent",
+    "ai agent"
+   ]
+  },
+  {
+   "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+   "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+   "summary": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+   "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "6f26e13812",
+   "published_iso": "2026-12-04T12:00:00+00:00",
+   "score": 4.8,
+   "matched": [
+    "agent",
+    "ai agent"
+   ]
+  },
+  {
+   "title": "The agentic contact center",
+   "url": "https://elevenlabs.io/blog/agentic-contact-center-report",
+   "summary": "ElevenLabs\u2019 new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
+   "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "2c24227769",
+   "published_iso": "2026-12-04T12:00:00+00:00",
+   "score": 4.8,
+   "matched": [
+    "agent",
+    "ai agent"
+   ]
+  },
+  {
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+   "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+   "source": "BleepingComputer",
+   "tags": [
+    "security"
+   ],
+   "weight": 1.1,
+   "id": "a3bc19545a",
+   "published_iso": "2026-12-04T10:00:10-05:00",
+   "score": 4.5,
+   "matched": [
+    "agent",
+    "ai agent"
+   ]
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+   "source": "TechCrunch",
+   "tags": [
+    "industry"
+   ],
+   "weight": 0.9,
+   "id": "0acf9cc3b8",
+   "published_iso": "2026-12-04T13:00:00+00:00",
+   "score": 4.3,
+   "matched": [
+    "agent",
+    "ai agent"
+   ]
+  },
+  {
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+   "source": "BleepingComputer",
+   "tags": [
+    "security"
+   ],
+   "weight": 1.1,
+   "id": "c7770b2bb5",
+   "published_iso": "2026-12-04T14:18:19-05:00",
+   "score": 3.9,
+   "matched": [
+    "agent",
+    "on-prem"
+   ]
+  },
+  {
+   "title": "Get more from the image and video API by running full content pipelines",
+   "url": "https://elevenlabs.io/blog/image-video-api",
+   "summary": "Chain image, video, voice, music, sound effects, and lip sync in one API call. Build pipelines in ElevenCreative Flows and run them from your app.",
+   "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "cff372674c",
+   "published_iso": "2026-12-04T12:00:00+00:00",
+   "score": 3.4,
+   "matched": [
+    "voice"
+   ]
+  },
+  {
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "summary": "",
+   "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "source": "Hugging Face",
+   "tags": [
+    "ai"
+   ],
+   "weight": 1.1,
+   "id": "d477ee79a8",
+   "published_iso": "2026-12-02T00:00:00+00:00",
+   "score": 3.1,
+   "matched": [
+    "voice"
+   ]
+  },
+  {
+   "title": "[$] Asymmetric cryptography is feeling the squeeze",
+   "url": "https://lwn.net/Articles/1110270/",
+   "summary": "Asymmetric cryptography depends on having problems that are easy to solve if some private information is known, and hard to solve otherwise. What exactly \"easy\" and \"hard\" mean in this context may need some rethinking, however, following recent mathematical discoveries. Integer factorization (which RSA encryption relies on) has been discovered to be easier than previously thought. Researchers from the Max Planck Institute for Security and Privacy and Ruhr University Bochum may have also figured ",
+   "published": "Tue, 01 Dec 2026 14:03:14 +0000",
+   "source": "LWN",
+   "tags": [
+    "linux"
+   ],
+   "weight": 1.0,
+   "id": "4c617f51af",
+   "published_iso": "2026-12-01T14:03:14+00:00",
+   "score": 2.8,
+   "matched": [
+    "privacy"
+   ]
+  },
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "summary": "Comments",
+   "published": "Wed, 02 Dec 2026 16:25:01 -0600",
+   "source": "Lobsters",
+   "tags": [
+    "dev"
+   ],
+   "weight": 1.2,
+   "id": "902bface95",
+   "published_iso": "2026-12-02T16:25:01-06:00",
+   "score": 2.8,
+   "matched": [
+    "wireguard"
+   ]
+  },
+  {
+   "title": "Who can write to your AWS database?",
+   "url": "https://tailscale.com/blog/tailscale-pam-aws-webinar",
+   "summary": "Set up Tailscale PAM for AWS, so database access doesn't mean S3 access too.",
+   "published": "Wed, 02 Dec 2026 20:15:09 GMT",
+   "source": "Tailscale Blog",
+   "tags": [
+    "infra",
+    "networking"
+   ],
+   "weight": 1.2,
+   "id": "44160f03ee",
+   "published_iso": "2026-12-02T20:15:09+00:00",
+   "score": 2.8,
+   "matched": [
+    "tailscale"
+   ]
+  },
+  {
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "summary": "New PQC protection against \u201charvest now, decrypt later\u201d attacks",
+   "published": "Thu, 03 Dec 2026 18:00:07 GMT",
+   "source": "Tailscale Blog",
+   "tags": [
+    "infra",
+    "networking"
+   ],
+   "weight": 1.2,
+   "id": "7a1fb5cf26",
+   "published_iso": "2026-12-03T18:00:07+00:00",
+   "score": 2.8,
+   "matched": [
+    "tailscale"
+   ]
+  },
+  {
+   "title": "What is a knowledge base?",
+   "url": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
+   "summary": "Learn what is a knowledge base, the types (internal, external, AI-powered), examples, and how ElevenAgents uses knowledge bases with RAG to provide context",
+   "published": "Tue, 01 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "6bc0878f70",
+   "published_iso": "2026-12-01T12:00:00+00:00",
+   "score": 2.6,
+   "matched": [
+    "agent"
+   ]
+  },
+  {
+   "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
+   "url": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+   "summary": "Japanese dance team CyberAgent Legit used ElevenMusic to create three original tracks for its solo show at Toyosu PIT in Tokyo.",
+   "published": "Tue, 01 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "9085d1bb13",
+   "published_iso": "2026-12-01T12:00:00+00:00",
+   "score": 2.6,
+   "matched": [
+    "agent"
+   ]
+  },
+  {
+   "title": "ElevenLabs earns Spain\u2019s highest government security certification to support the Spanish public sector",
+   "url": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+   "summary": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents",
+   "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "98d96d9d65",
+   "published_iso": "2026-12-04T12:00:00+00:00",
+   "score": 2.6,
+   "matched": [
+    "agent"
+   ]
+  },
+  {
+   "title": "November sponsors-only newsletter",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead o",
+   "published": "2026-12-04T18:48:52+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "0c039545bb",
+   "published_iso": "2026-12-04T18:48:52+00:00",
+   "score": 2.6,
+   "matched": [
+    "agent"
+   ]
+  },
+  {
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "summary": "Author here. I\u2019m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsolete",
+   "published": "Fri, 04 Dec 2026 00:55:48 +0000",
+   "source": "HN Best",
+   "tags": [
+    "dev"
+   ],
+   "weight": 1.3,
+   "id": "6adc200fb4",
+   "published_iso": "2026-12-04T00:55:48+00:00",
+   "score": 2.5,
+   "matched": [
+    "agent"
+   ]
+  },
+  {
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. Y",
+   "published": "2026-12-01T23:59:01+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "10f701649d",
+   "published_iso": "2026-12-01T23:59:01+00:00",
+   "score": 2.4,
+   "matched": [
+    "open source"
+   ]
+  },
+  {
+   "title": "Open Source Volumetric Capture",
+   "url": "https://ritmps.github.io/chumps/",
+   "summary": "Comments",
+   "published": "Fri, 04 Dec 2026 18:01:59 +0000",
+   "source": "Hacker News",
+   "tags": [
+    "dev",
+    "industry"
+   ],
+   "weight": 1.3,
+   "id": "1b5edfa0d4",
+   "published_iso": "2026-12-04T18:01:59+00:00",
+   "score": 2.3,
+   "matched": [
+    "open source"
+   ]
+  },
+  {
+   "title": "Security updates for Wednesday",
+   "url": "https://lwn.net/Articles/1111100/",
+   "summary": "Security updates have been issued by AlmaLinux (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and xorg-x11-server-Xwayland), Debian (libheif and okular), Fedora (chromium, copyparty, coturn, flatpak, flui",
+   "published": "Wed, 02 Dec 2026 14:05:07 +0000",
+   "source": "LWN",
+   "tags": [
+    "linux"
+   ],
+   "weight": 1.0,
+   "id": "1c4e7eb78e",
+   "published_iso": "2026-12-02T14:05:07+00:00",
+   "score": 2.2,
+   "matched": [
+    "agent"
+   ]
+  },
+  {
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "summary": "",
+   "published": "Mon, 30 Nov 2026 22:15:02 GMT",
+   "source": "Hugging Face",
+   "tags": [
+    "ai"
+   ],
+   "weight": 1.1,
+   "id": "e093bb0035",
+   "published_iso": "2026-11-30T22:15:02+00:00",
+   "score": 2.1,
+   "matched": [
+    "open source"
+   ]
+  },
+  {
+   "title": "Varlock is joining Cloudflare",
+   "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+   "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+   "published": "Wed, 02 Dec 2026 14:00:00 GMT",
+   "source": "Cloudflare Blog",
+   "tags": [
+    "infra"
+   ],
+   "weight": 1.2,
+   "id": "e23951d3f9",
+   "published_iso": "2026-12-02T14:00:00+00:00",
+   "score": 2.0,
+   "matched": [
+    "local"
+   ]
+  },
+  {
+   "title": "Week Progress",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+   "published": "2026-11-30T19:57:27+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "806a7ddd10",
+   "published_iso": "2026-11-30T19:57:27+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "datasette 1.0a45",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+   "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+   "published": "2026-12-01T00:04:32+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "1ece534181",
+   "published_iso": "2026-12-01T00:04:32+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "Nothing\u2019s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+   "url": "https://elevenlabs.io/blog/nothing-ear-note",
+   "summary": "Nothing's first AI hardware product, Ear (note), records conversations and uses ElevenLabs Scribe v3 to turn them into accurate transcripts.",
+   "published": "Tue, 01 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "9bf8963164",
+   "published_iso": "2026-12-01T12:00:00+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "Quoting Josh Dunsterville",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+   "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+   "published": "2026-12-01T16:10:18+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "5227694e89",
+   "published_iso": "2026-12-01T16:10:18+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "AT Protocol: The Spaces Public Beta is Now Live",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public i",
+   "published": "2026-12-01T20:48:54+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "e0c5c7bb92",
+   "published_iso": "2026-12-01T20:48:54+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+   "published": "2026-12-01T21:53:09+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "448a56e6f1",
+   "published_iso": "2026-12-01T21:53:09+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "datasette 1.0a46",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+   "published": "2026-12-01T23:08:10+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "c82ebf9496",
+   "published_iso": "2026-12-01T23:08:10+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "datasette 1.0a47",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+   "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a se",
+   "published": "2026-12-02T20:09:05+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "28eba846e4",
+   "published_iso": "2026-12-02T20:09:05+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "Datasette Charts: Datasette Advent Day 2",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
+   "published": "2026-12-02T23:59:03+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "d3dbdf2927",
+   "published_iso": "2026-12-02T23:59:03+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "Quoting Matthew Prince",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it\u2019s a big deal. No, we can\u2019t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micros",
+   "published": "2026-12-03T05:06:41+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "96e6a047d0",
+   "published_iso": "2026-12-03T05:06:41+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "What is AI sentiment analysis? How it works, types, and use cases",
+   "url": "https://elevenlabs.io/blog/ai-sentiment-analysis",
+   "summary": "Learn what AI sentiment analysis is, how it works, the main types of broad sentiment analysis, and how it scores customer calls and chats, with examples.",
+   "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+   "source": "ElevenLabs Blog",
+   "tags": [
+    "voice",
+    "ai"
+   ],
+   "weight": 1.4,
+   "id": "32e2c009af",
+   "published_iso": "2026-12-03T12:00:00+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "datasette-graphql 3.1a0",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires D",
+   "published": "2026-12-03T19:04:57+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "5f7e4623a4",
+   "published_iso": "2026-12-03T19:04:57+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without",
+   "published": "2026-12-03T23:59:21+00:00",
+   "source": "Simon Willison",
+   "tags": [
+    "ai",
+    "dev"
+   ],
+   "weight": 1.4,
+   "id": "fb701bc6c7",
+   "published_iso": "2026-12-03T23:59:21+00:00",
+   "score": 1.4,
+   "matched": []
+  },
+  {
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 624 # Comments: 517",
+   "published": "Wed, 02 Dec 2026 18:00:41 +0000",
+   "source": "HN Best",
+   "tags": [
+    "dev"
+   ],
+   "weight": 1.3,
+   "id": "ba3b08d279",
+   "published_iso": "2026-12-02T18:00:41+00:00",
+   "score": 1.3,
+   "matched": []
+  },
+  {
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 1144 # Comments: 331",
+   "published": "Wed, 02 Dec 2026 19:24:41 +0000",
+   "source": "HN Best",
+   "tags": [
+    "dev"
+   ],
+   "weight": 1.3,
+   "id": "82acb73ac3",
+   "published_iso": "2026-12-02T19:24:41+00:00",
+   "score": 1.3,
+   "matched": []
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 873 # Comments: 560",
+   "published": "Wed, 02 Dec 2026 20:28:54 +0000",
+   "source": "HN Best",
+   "tags": [
+    "dev"
+   ],
+   "weight": 1.3,
+   "id": "de23576704",
+   "published_iso": "2026-12-02T20:28:54+00:00",
+   "score": 1.3,
+   "matched": []
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+# News pipeline sources for the blog's link notes.
+# weight: 1.0 = neutral. Higher sources float to the top of the inbox.
+feeds:
+  - name: Hacker News
+    url: https://news.ycombinator.com/rss
+    weight: 1.3
+    tags: [dev, industry]
+
+  - name: Lobsters
+    url: https://lobste.rs/rss
+    weight: 1.2
+    tags: [dev]
+
+  - name: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    weight: 1.4
+    tags: [ai, dev]
+
+  - name: Cloudflare Blog
+    url: https://blog.cloudflare.com/rss/
+    weight: 1.2
+    tags: [infra]
+
+  - name: Tailscale Blog
+    url: https://tailscale.com/blog/index.xml
+    weight: 1.2
+    tags: [infra, networking]
+
+  - name: Ars Technica
+    url: https://feeds.arstechnica.com/arstechnica/index
+    weight: 1.0
+    tags: [tech]
+
+  - name: BleepingComputer
+    url: https://www.bleepingcomputer.com/feed/
+    weight: 1.1
+    tags: [security]
+
+  - name: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+    weight: 1.1
+    tags: [ai]
+
+  - name: ElevenLabs Blog
+    url: https://elevenlabs.io/blog/rss.xml
+    weight: 1.4
+    tags: [voice, ai]
+
+  - name: HN Best
+    url: https://hnrss.org/best
+    weight: 1.3
+    tags: [dev]
+
+  - name: LWN
+    url: https://lwn.net/headlines/rss
+    weight: 1.0
+    tags: [linux]
+
+  - name: TechCrunch
+    url: https://techcrunch.com/feed/
+    weight: 0.9
+    tags: [industry]
+
+  - name: The Verge
+    url: https://www.theverge.com/rss/index.xml
+    weight: 0.8
+    tags: [tech]
+
+# Keywords that lift a candidate. This blog is about self-hosting AI,
+# voice agents and keeping your own data — so the scoring reflects that.
+boost_keywords:
+  voice: 2.0
+  tts: 2.0
+  speech: 1.6
+  "voice agent": 3.0
+  agent: 1.2
+  "ai agent": 2.2
+  self-host: 2.2
+  selfhost: 2.2
+  "local llm": 2.2
+  local: 0.8
+  privacy: 1.8
+  "on-prem": 1.6
+  dograh: 3.0
+  wireguard: 1.6
+  tailscale: 1.6
+  kubernetes: 0.6
+  "open source": 1.0
+  whisper: 1.6
+  "text to speech": 2.4
+  telephony: 1.8
+  sip: 1.4
+
+# Hard drops — never want these in the inbox.
+drop_keywords:
+  - "giveaway"
+  - "deal of the day"
+  - "black friday"
+  - "sponsored"

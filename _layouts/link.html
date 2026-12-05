@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+<div class="post link-note">
+  <p class="text-muted small mb-1">
+    {{ page.date | date: "%b %d, %Y" }}
+    {% if page.source %} · via {{ page.source }}{% endif %}
+    {% if page.tags.size > 0 %} · {% for t in page.tags %}<span class="link-tag">{{ t }}</span>{% unless forloop.last %} {% endunless %}{% endfor %}{% endif %}
+  </p>
+
+  <h1>
+    <a href="{{ page.link }}" target="_blank" rel="noopener" class="link-note-title">{{ page.title }}</a>
+  </h1>
+
+  <p class="fs-5 link-note-outbound">
+    <a href="{{ page.link }}" target="_blank" rel="noopener">{{ page.link }}</a>
+  </p>
+
+  {% if page.quote %}
+  <blockquote class="blockquote ps-3 border-start">{{ page.quote }}</blockquote>
+  {% endif %}
+
+  <div class="mt-4">{{ content }}</div>
+
+  <hr />
+  <p class="text-muted small">
+    <a href="{{ '/links/' | relative_url }}">← all links</a>
+  </p>
+</div>

@@ -20,8 +20,8 @@ tagline: Learn the Freedom of online knowledge. Start here. There is a better wa
 # A longer description used for the description meta tag. Also used as fallback for pages that don't provide their own description, and also as part of the page's title tag if neither page.title nor site.tagline has been defined.
 description: The only Blog you will ever need. We cut to the chase and get right to the point.
 
-# The full URL to your site. Note: site.github.url will be used by default.
-url:
+# The full URL to your site. Used for sitemap, feed ids and absolute links.
+url: "http://34.130.37.178"
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
@@ -43,16 +43,31 @@ permalink: /:year/:month/:day/:title/
 collections:
   portfolio:
     output: false
+  links:
+    output: true
+    permalink: /links/:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: links
+    values:
+      layout: link
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 
 # Includes an icon in the footer for each username you enter
 footer-links:
-  email: your-email@example.com
-  facebook: your-facebook-username  # or leave as "none" to hide icon
+  email: none
+  facebook: none
   github: dirm02
-  instagram: your-instagram-handle
-  linkedin: your-linkedin-profile
+  instagram: none
+  linkedin: none
   rss: true # leave empty or true to show RSS icon
-  twitter: your-twitter-handle
+  twitter: none
 
 plugins:
   - jekyll-seo-tag

@@ -19,7 +19,11 @@ jobs:
           script: |
             cd /home/mohamaddjamacorporation/Frontend/bloggista
             git pull origin main
+            # BUNDLE_PATH must be an env var: .bundle/config does not survive
+            # reliably and bundler then reports "command not found: jekyll".
+            export BUNDLE_PATH="$PWD/vendor/bundle"
             bundle install
+            rm -rf _site
             bundle exec jekyll build
             sudo rm -rf /var/www/bloggista/*
             sudo cp -r _site/* /var/www/bloggista/
