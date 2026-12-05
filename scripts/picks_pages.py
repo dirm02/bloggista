@@ -26,6 +26,11 @@ def slug(s):
 
 def card(it, extra=""):
     desc = (it.get("desc") or "").replace("|", " ").strip()
+    cur, stars = it.get("curators") or 0, it.get("stars") or 0
+    fit = it.get("fit")
+    meta = f"{cur} curators · {stars:,}★" if cur else f"{stars:,}★"
+    if fit is not None:
+        meta += f" · fit {fit:.2f}"
     return f'''    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
       <a href="{it['url']}" target="_blank" rel="noopener" class="blog-card text-decoration-none">
         <div class="blog-card-image">
@@ -34,7 +39,7 @@ def card(it, extra=""):
         </div>
         <div class="blog-card-content">
           <h3 class="blog-card-title">{it['repo']}</h3>
-          <p class="blog-card-date">{it['curators']} curators · {it['stars']:,}★ · fit {it['fit']:.2f}{extra}</p>
+          <p class="blog-card-date">{meta}{extra}</p>
           <p class="blog-card-excerpt">{desc[:150]}</p>
         </div>
       </a>
@@ -62,8 +67,9 @@ def main():
     date_iso = (d.get("generated_at") or datetime.now(timezone.utc).isoformat())[:10]
     run = d.get("run", "")
 
+    shelf_src = {n: picks.get(n, []) for n in d["lists"]} if d.get("lists") else dict(picks)
     by_list = {name: {"new": items, "reminders": [r for r in reminders if r.get("list") == name]}
-               for name, items in picks.items()}
+               for name, items in shelf_src.items()}
     for r in reminders:
         by_list.setdefault(r["list"], {"new": [], "reminders": []})
         if r not in by_list[r["list"]]["reminders"]:
@@ -93,11 +99,30 @@ def main():
         page(os.path.join(BLOG, "picks", f"{slug(name)}.html"), name, body, date_iso,
              permalink=f"/picks/{slug(name)}/")
 
+    uncat = d.get("uncategorized") or []
+    if uncat:
+        uc_cards = "\n".join(
+            card(u, extra=f" · suggest: {u['suggested']}" if u.get("confident") else " · no clear shelf")
+            for u in uncat)
+        uc_body = f'''<div class="page">
+  <p class="text-muted small mb-1"><a href="/bloggista/links/">← links</a> · <a href="{BASE}/">all shelves</a></p>
+  <h1 class="page-title">Uncategorized</h1>
+  <p class="text-muted">{d.get("uncategorized_count", len(uncat))} repos you starred but never sorted.
+  Sorted by stars here; the label under each card is the shelf the profile router thinks it belongs on —
+  a suggestion, not a fact. Where it says "no clear shelf", the repo is genuinely between shelves.</p>
+  <div class="blog-grid row">
+{uc_cards}
+  </div>
+</div>'''
+        page(os.path.join(BLOG, "picks", "uncategorized.html"), "Uncategorized", uc_body, date_iso,
+             permalink="/picks/uncategorized/")
+        by_list["Uncategorized"] = {"new": [], "reminders": [], "count": d.get("uncategorized_count", len(uncat))}
+
     rows = "\n".join(
         f'''  <div class="col-12 col-md-6 mb-3">
     <a href="{BASE}/{slug(name)}/" class="blog-card d-block text-decoration-none p-3">
       <h3 class="blog-card-title mb-1">{name}</h3>
-      <p class="text-muted small mb-0">{len(b["new"])} new candidate(s) · {len(b["reminders"])} moving</p>
+      <p class="text-muted small mb-0">{(d.get("lists") or {}).get(name, b.get("count", 0))} on the shelf · {len(b["new"])} new · {len(b["reminders"])} moving</p>
     </a>
   </div>''' for name, b in sorted(by_list.items(), key=lambda kv: -len(kv[1]["new"])))
 
