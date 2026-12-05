@@ -16,10 +16,10 @@ title: Links
   </p>
 
   {% assign sorted = site.links | sort: "date" | reverse %}
-  <div class="blog-grid row">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
     {% for item in sorted limit:24 %}
-    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
-      <a href="{{ item.url | relative_url }}" class="blog-card text-decoration-none">
+    <div class="col">
+      <a href="{{ item.url | relative_url }}" class="blog-card text-decoration-none h-100">
         <div class="blog-card-image">
           <img src="{% if item.shot %}{{ item.shot | relative_url }}{% elsif item.image %}{{ item.image | relative_url }}{% else %}{{ '/assets/images/portfolio-placeholder.svg' | relative_url }}{% endif %}"
                alt="{{ item.title }}" loading="lazy"
@@ -34,4 +34,7 @@ title: Links
     </div>
     {% endfor %}
   </div>
+
+  <p class="text-muted small mt-4">build {{ site.time | date: "%Y-%m-%d %H:%M UTC" }} — if this timestamp is old, hard-refresh (Ctrl+Shift+R)</p>
+
 </div>
