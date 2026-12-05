@@ -1,0 +1,17 @@
+NandhaKishorM/laya
+OpenMontageInc/OpenMontage
+herdrdev/herdr
+kestra-io/kestra
+link: "https://elevenlabs.io/blog/agentic-contact-center-report
+link: "https://huggingface.co/blog/voice-code-bench
+link: "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+link: "https://lwn.net/Articles/1110270
+link: "https://tailscale.com/blog/pqc-key-exchange
+link: "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents
+link: "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers
+mattpocock/skills
+morluto/rea
+pbakaus/impeccable
+stablyai/orca
+storytold/photocraft
+tw93/Mole
