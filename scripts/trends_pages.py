@@ -29,6 +29,20 @@ def label_to_date(label):
     return f"{int(m.group(1))} {m.group(2).title()} 20{m.group(3)}"
 
 
+_MONTH_ORDER = {m: i for i, m in enumerate(
+    ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
+
+
+def label_key(label):
+    """Chronological sort key. String order is wrong: Trends_10_Dec_26 sorts before
+    Trends_8_Dec_26 because '1' < '8'. Parse the date instead."""
+    m = re.match(r"Trends_(\d{1,2})_([A-Za-z]{3})_(\d{2})", label)
+    if not m:
+        return (0, 0, 0)
+    day, mon, yy = int(m.group(1)), m.group(2).title(), int(m.group(3))
+    return (yy, _MONTH_ORDER.get(mon, 0), day)
+
+
 BATCH_INTRO = [
     "The top of the run: repos several curators starred inside the same window. This is the strongest signal the pipeline produces.",
     "Still high overlap, now into territory where the lists disagree — agents, self-hosting and design tooling mixed.",
@@ -139,7 +153,8 @@ def main():
 
     # all-runs index
     days = sorted([d for d in os.listdir(os.path.join(BLOG, "trends"))
-                   if os.path.isdir(os.path.join(BLOG, "trends", d))], reverse=True)
+                   if os.path.isdir(os.path.join(BLOG, "trends", d))],
+                  key=label_key, reverse=True)
     day_cards = "\n".join(
         f'''  <div class="col-12 col-md-6 mb-4">
     <a href="/bloggista/trends/{d}/" class="blog-card d-block text-decoration-none p-3">
