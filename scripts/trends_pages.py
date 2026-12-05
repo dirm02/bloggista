@@ -20,6 +20,15 @@ from datetime import datetime
 
 BLOG = "/opt/data/projects/bloggista"
 
+
+def label_to_date(label):
+    """Trends_5_Dec_26 -> '5 Dec 2026' (raw label if it does not parse)."""
+    m = re.match(r"Trends_(\d{1,2})_([A-Za-z]{3})_(\d{2})", label)
+    if not m:
+        return label.replace("Trends_", "").replace("_", " ")
+    return f"{int(m.group(1))} {m.group(2).title()} 20{m.group(3)}"
+
+
 BATCH_INTRO = [
     "The top of the run: repos several curators starred inside the same window. This is the strongest signal the pipeline produces.",
     "Still high overlap, now into territory where the lists disagree — agents, self-hosting and design tooling mixed.",
@@ -79,7 +88,7 @@ def main():
     data = json.load(open(a.json))
     items = data["items"]
     label = a.label
-    pretty = label.replace("Trends_", "").replace("_", " ")
+    pretty = label_to_date(label)
     out_dir = os.path.join(BLOG, "trends", label)
     os.makedirs(out_dir, exist_ok=True)
 
@@ -108,22 +117,23 @@ def main():
         links.append((n, first, last, len(chunk), title))
         print(f"  batch-{n:02d}.html  ranks {first}-{last}")
 
-    # day index
-    rows = "\n".join(
-        f'''  <div class="col-12 col-md-6 mb-3">
-    <a href="/bloggista/trends/{label}/batch-{n:02d}/" class="blog-card d-block text-decoration-none p-3">
-      <h3 class="blog-card-title mb-1">Batch {n:02d} — ranks {first}–{last}</h3>
-      <p class="text-muted small mb-0">{cnt} repositories</p>
-    </a>
-  </div>''' for n, first, last, cnt, _ in links)
+    # day index: every repository on one page, grouped by batch
+    jumps = " · ".join(f'<a href="#batch-{n:02d}">{n:02d}</a>' for n in range(1, len(batches) + 1))
+    blocks = []
+    for n, chunk in enumerate(batches, 1):
+        first = (n - 1) * a.batch + 1
+        last = first + len(chunk) - 1
+        blocks.append(f'''  <h2 class="mt-5" id="batch-{n:02d}">Batch {n:02d} — ranks {first}–{last}
+    <a class="small" href="/bloggista/trends/{label}/batch-{n:02d}/">open page →</a></h2>
+  <div class="blog-grid row">
+{chr(10).join(card(t) for t in chunk)}
+  </div>''')
     day_body = f'''<div class="page">
   <p class="text-muted small mb-1"><a href="/bloggista/links/">← links</a> · <a href="/bloggista/trends/">all runs</a> · <a href="/bloggista/picks/">picks by shelf →</a></p>
   <h1 class="page-title">{pretty}</h1>
-  <p class="text-muted">{len(items)} repositories ranked by curator overlap on {a.date},
-  split into {len(batches)} batches of {a.batch}. Thumbnails are the repositories themselves.</p>
-  <div class="row">
-{rows}
-  </div>
+  <p class="text-muted">{len(items)} repositories ranked by curator overlap, {len(batches)} batches of {a.batch}.
+  Thumbnails are the repositories themselves. Jump to a batch: {jumps}</p>
+{chr(10).join(blocks)}
 </div>'''
     write_page(os.path.join(out_dir, "index.html"), pretty, day_body, a.date)
 
@@ -131,10 +141,11 @@ def main():
     days = sorted([d for d in os.listdir(os.path.join(BLOG, "trends"))
                    if os.path.isdir(os.path.join(BLOG, "trends", d))], reverse=True)
     day_cards = "\n".join(
-        f'''  <div class="col-12 col-md-6 mb-3">
+        f'''  <div class="col-12 col-md-6 mb-4">
     <a href="/bloggista/trends/{d}/" class="blog-card d-block text-decoration-none p-3">
-      <h3 class="blog-card-title mb-1">{d.replace("Trends_", "").replace("_", " ")}</h3>
-      <p class="text-muted small mb-0">open the batches →</p>
+      <h3 class="blog-card-title mb-1">{label_to_date(d)}</h3>
+      <p class="text-muted small mb-1">{len(items) if d == label else 100} repos · curator-overlap run</p>
+      <p class="small mb-0">Open the run — every repository, batched twelve at a time</p>
     </a>
   </div>''' for d in days)
     idx_body = f'''<div class="page">
