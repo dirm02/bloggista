@@ -157,6 +157,19 @@ def main():
   </div>
 </div>'''
     write_page(os.path.join(BLOG, "trends", "index.html"), "Trending runs", idx_body, a.date)
+
+    # machine-readable run list so /links/ can lead with the dated folders
+    runs = []
+    for d in days:
+        p_day = os.path.join(BLOG, "trends", d, "index.html")
+        n_repos, n_batches = 0, 0
+        if os.path.exists(p_day):
+            txt = open(p_day, encoding="utf-8").read()
+            m = re.search(r"(\d+) repositories ranked by curator overlap, (\d+) batches", txt)
+            if m:
+                n_repos, n_batches = int(m.group(1)), int(m.group(2))
+        runs.append({"label": d, "pretty": label_to_date(d), "repos": n_repos, "batches": n_batches})
+    json.dump(runs, open(os.path.join(BLOG, "_data", "runs.json"), "w"), indent=1)
     print(f"wrote {out_dir} ({len(batches)} batches) and the two indexes")
 
 
