@@ -3,38 +3,42 @@ layout: default
 ---
 
 <div class="page">
-  <h1 class="page-title">Latest links</h1>
+  <h1 class="page-title">Research</h1>
   <p class="text-muted">
-    {{ site.links | size }} bookmarks from the curator-overlap runs —
-    what shipped, what changed, what I am building against.
-    <a href="{{ '/links/' | relative_url }}">See all →</a>
+    Ask for a category — “all good open source for UI/UX design” — and the answer lands
+    here as its own page, mined from the starred catalog and your own star lists.
   </p>
 
-  {% assign latest = site.links | sort: "date" | reverse %}
-  <div class="blog-grid row">
-    {% for item in latest limit:50 %}
-    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
-      <a href="{{ item.url | relative_url }}" class="blog-card text-decoration-none">
-        <div class="blog-card-image">
-          <img src="{% if item.shot %}{{ item.shot | relative_url }}{% elsif item.image %}{{ item.image | relative_url }}{% else %}{{ '/assets/images/portfolio-placeholder.svg' | relative_url }}{% endif %}"
-               alt="{{ item.title }}" loading="lazy"
-               onerror="this.src='{{ '/assets/images/portfolio-placeholder.svg' | relative_url }}'"/>
-        </div>
-        <div class="blog-card-content">
-          <h3 class="blog-card-title">{{ item.title }}</h3>
-          <p class="blog-card-date">{{ item.date | date: "%b %d, %Y" }}{% if item.source %} · {{ item.source }}{% endif %}</p>
-          <p class="blog-card-excerpt">{{ item.excerpt | strip_html | truncatewords: 18 }}</p>
-        </div>
+  {% assign studies = site.research | sort: "date" | reverse %}
+  {% if studies.size > 0 %}
+  <div class="row">
+    {% for r in studies %}
+    <div class="col-12 col-md-6 mb-4">
+      <a href="{{ r.url | relative_url }}" class="blog-card text-decoration-none d-block p-3">
+        <h3 class="blog-card-title mb-1">{{ r.title }}</h3>
+        <p class="text-muted small mb-1">
+          {{ r.date | date: "%b %d, %Y" }}{% if r.repo_count %} · {{ r.repo_count }} repos{% endif %}
+        </p>
+        <p class="small mb-0">Searched: {{ r.query }}</p>
       </a>
     </div>
     {% endfor %}
   </div>
-
-  {% if site.links.size > 50 %}
-  <div class="text-center mt-4">
-    <a href="{{ '/links/' | relative_url }}" class="btn btn-outline-primary">Older links</a>
-  </div>
+  {% else %}
+  <p class="text-muted">No research pages yet. Ask me for one.</p>
   {% endif %}
+
+  <h2 class="mt-5">Latest links</h2>
+  {% assign latest = site.links | sort: "date" | reverse %}
+  <ul class="list-unstyled">
+    {% for item in latest limit:12 %}
+    <li class="mb-2">
+      <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      <span class="text-muted small">· {{ item.date | date: "%b %d, %Y" }}{% if item.source %} · {{ item.source }}{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="small"><a href="{{ '/links/' | relative_url }}">All {{ site.links | size }} links →</a></p>
 
   <h2 class="mt-5">Posts</h2>
   <ul class="list-unstyled">

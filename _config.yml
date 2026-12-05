@@ -46,6 +46,9 @@ collections:
   links:
     output: true
     permalink: /links/:year/:month/:day/:title/
+  research:
+    output: true
+    permalink: /research/:title/
 
 defaults:
   - scope:
@@ -58,6 +61,11 @@ defaults:
       type: posts
     values:
       layout: post
+  - scope:
+      path: ""
+      type: research
+    values:
+      layout: study
 
 # Includes an icon in the footer for each username you enter
 footer-links:
