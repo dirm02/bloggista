@@ -3,7 +3,7 @@ title: "Design & UI/UX"
 date: 2026-12-05
 query: "ui ux design frontend component figma"
 repo_count: 45
-layout: research
+layout: study
 ---
 
 Searching 3,746 starred repos across 20 lists for **ui ux design frontend component figma**.
