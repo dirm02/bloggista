@@ -1,0 +1,835 @@
+[
+ {
+  "folder": "Technology",
+  "id": "2129242604697231869",
+  "date": "2026-12-05",
+  "author": "S2SmeX",
+  "text": "Electrical Engineers, thank me later\n\nhttps://t.co/A5zsNYMeOD",
+  "links": [
+   "https://www.qsl.net/va3iul/Homebrew_RF_Circuit_Design_Ideas"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2128218070522929396",
+  "date": "2026-12-02",
+  "author": "plusxbt",
+  "text": "HOLY F*CK, a full UI/UX studio in 21 free repos.\n\nFigma is optional now.\n\n21 GitHub tools for Opus 5.5, 653K+ stars, every link checked.\n\n1/ Excalidraw \u2192 Sketch flows and wireframes\nhttps://t.co/eXRnBZmGEE\n\n2/ GrapesJS \u2192 Lay out pages visually\nhttps://t.co/4hxMKuOr6N\n\n3/ Style Dictionary \u2192 Keep design tokens in sync\nhttps://t.co/anizBKbmt5\n\n4/ UnoCSS \u2192 Utility styles on demand\nhttps://t.co/S2aQX5zLe2\n\n5/ Mantine \u2192 Polished components out of the box\nhttps://t.co/H0CslVrJnu\n\n6/ Chakra UI \u2192 Accessible building blocks\nhttps://t.co/Au84ME1fg1\n\n7/ React Aria \u2192 Interactions that work for everyone\nhttps://t.co/t352VXJNEJ\n\n8/ Base UI \u2192 Unstyled primitives you style yourself\nhttps://t.co/4RRqFBP9dR\n\n9/ daisyUI \u2192 Swap themes in one class\nhttps://t.co/aAza7xlAVd\n\n10/ React Hook Form \u2192 Forms that validate as you type\nhttps://t.co/05wYwdbkvi\n\n11/ TanStack Table \u2192 Sortable data tables\nhttps://t.co/4OL8vazU6T\n\n12/ TanStack Virtual \u2192 Huge lists without lag\nhttps://t.co/0y3pFscxbZ\n\n13/ Uppy \u2192 Uploads that resume\nhttps://t.co/T0FhaDCZZ5\n\n14/ Vaul \u2192 Swipeable drawers\nhttps://t.co/fwW2btX8Nx\n\n15/ Swiper \u2192 Touch carousels\nhttps://t.co/qbBJvepuzi\n\n16/ React Spring \u2192 Physics-based animation\nhttps://t.co/K0Upas2Vdz\n\n17/ Phosphor \u2192 One consistent icon set\nhttps://t.co/RAvgfYUV7c\n\n18/ Tiptap \u2192 Rich-text editors\nhttps://t.co/XuNeE0aYLv\n\n19/ React Flow \u2192 Draggable node graphs\nhttps://t.co/JH6B8Uw6i7\n\n20/ Testing Library \u2192 Test what users actually click\nhttps://t.co/yylnRZAMwt\n\n21/ Lighthouse \u2192 Audit speed and accessibility\nhttps://t.co/lMOjnhcOvV\n\nWireframe \u2192 tokens \u2192 components \u2192 interactions \u2192 audit.\n\nThe full Opus 5.5 design workflow is in the article below \u2193",
+  "links": [
+   "https://github.com/excalidraw/excalidraw",
+   "https://github.com/GrapesJS/grapesjs"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2127857221048434820",
+  "date": "2026-12-01",
+  "author": "HoodieFade_",
+  "text": "HOLY F*CK, a full electronics lab in 17 repos, 100% free.\n\nType one sentence and a factory ships you the finished board.\n\n17 GitHub repos that plug straight into Claude Code:\n\n01 Hardware Design Toolkit \u2192 Idea to a device a factory can build.\nhttps://t.co/qW2a9NSQgq\n\n02 Viaduct \u2192 One sentence to an orderable board.\nhttps://t.co/crdjUreelN\n\n03 Copper \u2192 KiCad boards you can actually order.\nhttps://t.co/h8sctdBqOX\n\n04 CircuitPilot \u2192 Prompt to routed board and enclosure.\nhttps://t.co/6qUQ0nuTB3\n\n05 Lamina \u2192 Watch the agent route it live.\nhttps://t.co/kCm2LiPvMR\n\n06 Copperpour \u2192 297 KiCad tools for Claude.\nhttps://t.co/OsJbFOLpiW\n\n07 KiCad Copilot \u2192 Schematics from plain English.\nhttps://t.co/NXLrVbLfIn\n\n08 KiSkill \u2192 KiCad with no mouse, every edit checked.\nhttps://t.co/XZE184bHW3\n\n09 KiCad PCB Designer \u2192 Requirements to fab files.\nhttps://t.co/D8SiOqyMKp\n\n10 PCBA Design Skills \u2192 A whole hardware team as skills.\nhttps://t.co/AQXua9EzNt\n\n11 PCB Designer \u2192 Catch fab problems before you order.\nhttps://t.co/Ef3VkhUYGQ\n\n12 ltspice-llm \u2192 Simulate the circuit first.\nhttps://t.co/8IdY5ty7vm\n\n13 Waffle \u2192 Free Altium-style editor.\nhttps://t.co/ruXv12dpFo\n\n14 Cherry Blossom \u2192 Design boards in your browser.\nhttps://t.co/btkldT8RgH\n\n15 tscircuit \u2192 Electronics as React code.\nhttps://t.co/XJyccAavRY\n\n16 Freerouting \u2192 Autoroute any board.\nhttps://t.co/IZP9KP6Ndc\n\n17 JLCPCB Tools \u2192 Parts and assembly files for JLCPCB.\nhttps://t.co/qRe7FmSHIl\n\nIdea \u2192 schematic \u2192 parts \u2192 board \u2192 checks \u2192 enclosure \u2192 factory.\n\nThe harness that runs stacks like this is in the article below \u2193\n\nIf one sentence gets you a board a factory will build, what are hardware engineers still getting paid for?",
+  "links": [
+   "https://github.com/ctresb/hardware-design-toolkit"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2127485935637905455",
+  "date": "2026-11-30",
+  "author": "coolerwave",
+  "text": "THIS IS F*CKING WILD...\n\nYou can't afford a $5,500/month social media manager, so you're doing the job yourself at 2 a.m. 6 Grok bots do it for $30.\n\nSet them up once. They find what's trending, write, design and schedule. You just approve the posts over morning coffee.\n\nHere are 19 free GitHub repos that give each bot its job:\n\n[ THE MANAGER ]\n\n01 / LangGraph \u2192 wires all the bots into one workflow. The manager hands out tasks and tracks who's done what.\nhttps://t.co/nZOc4p1pHP\n\n02 / n8n \u2192 runs the pipeline on a schedule: research, drafts, approvals, publishing.\nhttps://t.co/RcSfwgMVA4\n\n[ THE SCOUT: WHAT'S TAKING OFF ]\n\n03 / ScrapeCreators Research Skills \u2192 outlier posts, comment mining, competitor teardowns.\nhttps://t.co/yOD68pbdSs\n\n04 / Crawl4AI \u2192 turns competitor sites and trend sources into clean data your bots can read.\nhttps://t.co/ZeZOTvYXW8\n\n05 / socai \u2192 an agent built for focused research on social platforms.\nhttps://t.co/mwMVGgfDF5\n\n[ THE BREAKDOWN: WHY IT WENT VIRAL ]\n\n06 / TikTok Viral Hooks \u2192 open library of viral hooks. Every video gets a transcript and a 2-sentence formula.\nhttps://t.co/9T2WjqiiKs\n\n07 / Insta Reel Research \u2192 paste a reel link, get a shot-by-shot breakdown of the hook, captions, editing and pacing.\nhttps://t.co/GFIg5dgy4m\n\n08 / Viral Video Analyzer \u2192 downloads and transcribes viral shorts, pulls keyframes for AI analysis.\nhttps://t.co/bMWKf6BXsy\n\n[ THE STRATEGIST ]\n\n09 / Marketing Skills \u2192 positioning, SEO, campaigns and growth frameworks.\nhttps://t.co/BNyJDfsg7q\n\n[ THE WRITER ]\n\n10 / Create Viral Content \u2192 hooks, titles and platform rules, written to read like a person.\nhttps://t.co/QV4qq1XpP2\n\n11 / Social Media Skills \u2192 100+ skills for strategy, writing, video, design and analytics.\nhttps://t.co/5nROF4eYIT\n\n12 / Repomix \u2192 packs your past posts, brand notes and research into one file the bots can learn your voice from.\nhttps://t.co/mHcWGzCGCg\n\n[ THE DESIGNER ]\n\n13 / ComfyUI \u2192 image workflows for on-brand graphics.\nhttps://t.co/YClp22LH8u\n\n14 / Remotion \u2192 short-form videos made in code with React.\nhttps://t.co/Ec06FMhQq7\n\n[ THE PUBLISHER ]\n\n15 / Pendpost \u2192 the bot drafts, you approve, then it publishes.\nhttps://t.co/Hv3l7dRPeQ\n\n16 / TryPost \u2192 open-source scheduler built for AI agents, with MCP and a REST API.\nhttps://t.co/SJbHxA4YkK\n\n[ THE ANALYST ]\n\n17 / Metabase \u2192 dashboards for engagement and follower growth.\nhttps://t.co/77yKPplhSw\n\n18 / Langfuse \u2192 shows every call each bot makes, so you can see which one is slacking.\nhttps://t.co/0RTU0PLXck\n\n19 / AutoViralAI \u2192 researches, posts, measures engagement and feeds what it learned into the next post.\nhttps://t.co/XCF3MtmOl4\n\nBookmark this. Which bot would you build first?",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2123327219082871184",
+  "date": "2026-11-19",
+  "author": "painn_x",
+  "text": "FREE dual GPUs in your browser \ud83d\ude33\n\nfound this and honestly can't believe it's free\n\nkaggle notebooks give you:\n- 2x nvidia t4 gpus\n- ~30gb ram\n- free storage\n\n&gt; run open source llms\n&gt; fine-tune your own models\n&gt; no gaming pc, no cloud bill\n\ntry it here: https://t.co/cDkv1RGfqq \ud83d\udc40 https://t.co/p566m8QUCX https://t.co/oaCan2hI37",
+  "links": [
+   "https://kaggle.com"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2122869119586607258",
+  "date": "2026-11-18",
+  "author": "simplifyinAI",
+  "text": "damn, this is smart.\n\na 16-year-old CS student in China reportedly got 300 Grok bots running for under $0.02 per bot per week.\n\nhis estimate for running the same swarm without those changes? $4,500 a week.\n\nhe cut status checks that rarely found anything, stopped loading full chat histories and capped retries. most bots now sit idle until there\u2019s work to do.\n\nhere are the 20 GitHub repos behind the setup:\n\n1. MarkItDown\nturn PDFs, Office files and HTML into Markdown before the model reads them.\nhttps://t.co/Kn04Tkoh3l\n\n2. LLMLingua\nshrink long prompts while keeping the facts and constraints the task needs.\nhttps://t.co/mt2YXk3OPh\n\n3. Firecrawl\npull web pages as Markdown or structured data, then keep the fields you need.\nhttps://t.co/JqsH5OTnA4\n\n4. RTK\ntrim repetitive terminal output before it fills the model\u2019s context.\nhttps://t.co/f2Lkiov56T\n\n5. Chonkie\nsplit long docs so the bot can fetch the relevant passage and skip the rest.\nhttps://t.co/U0sOJgibC4\n\n6. FlagEmbedding\nrerank retrieved passages so the strongest evidence goes into the prompt.\nhttps://t.co/haILsvNodh\n\n7. Mem0\nsave useful facts across runs and pull them back when a task needs them.\nhttps://t.co/fNsyVFwufV\n\n8. Prefect\nreuse finished task results when the configured inputs match.\nhttps://t.co/t2lxcZ2uvJ\n\n9. GPTCache\nreuse answers to similar requests, with rules for matching and freshness.\nhttps://t.co/uuzaJcSQAB\n\n10. Graphiti\nstore changing facts in a searchable graph and fetch what matters for the task.\nhttps://t.co/fWqT2yH6LV\n\n11. Portkey Gateway\nshare cached API responses across workflows that make the same request.\nhttps://t.co/aT7kQT967C\n\n12. Hishel\ncache HTTP responses and check whether they\u2019ve changed before fetching again.\nhttps://t.co/Jt7PacYTao\n\n13. Celery\nqueue background jobs and call the model only from tasks that need it.\nhttps://t.co/oZpS3wGVIN\n\n14. Requests-Cache\nset an expiry for fetched data and reuse it while it\u2019s still valid.\nhttps://t.co/KhDsNp57f0\n\n15. APScheduler\nschedule cheap Python checks and batch updates that can wait.\nhttps://t.co/NUCGu8EaJ8\n\n16. RouteLLM\nsend simple requests to a cheaper model and save the stronger one for harder jobs.\nhttps://t.co/lOdsRu8OMR\n\n17. Phoenix\ntrace repeated calls and check whether cutting them hurts output quality.\nhttps://t.co/qSpSlcVT5g\n\n18. PyBreaker\npause calls to a failing service once it hits a set threshold.\nhttps://t.co/uj9RyswiVS\n\n19. Semantic Router\nuse local embeddings to match requests to workflows you\u2019ve already defined.\nhttps://t.co/7JMSqTXVhT\n\n20. LiteLLM\ntrack API spend and set budgets for workflows that might run up the bill.\nhttps://t.co/8koQDVn9t6\n\nconnect what your workflow needs through the terminal, MCP or your own code. send API calls through your chosen gateway so its controls apply.\n\nstart with the biggest leak. that could be oversized prompts, research the bot already did, checks that find nothing or jobs that keep failing and restarting.\n\nthen measure cost per finished task, including the tools running around the bot.",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2119462082311487891",
+  "date": "2026-11-08",
+  "author": "cabbitar",
+  "text": "this is pure gold for every REA enthusiast...\n\na reverse engineering expert made a full course for complete beginners on how to reverse engineer any hardware device.\n\nshe breaks down the exact framework: \nbig picture \u2192 analysis \u2192 verify \u2192 recurse, using a random piece of hardware as the case study.\n\nshe also walks through the mindset, why almost no priors are needed, and the emotional barriers that stop most people before they even start.\n\nwatch it, then check out the full article below:",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2118951845930684856",
+  "date": "2026-11-07",
+  "author": "Senpaisaysbye",
+  "text": "whoever made https://t.co/VM0HmDBB18 literally saved 10 years of my life",
+  "links": [
+   "https://cheat-sheets.org"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2118723104839180786",
+  "date": "2026-11-06",
+  "author": "asimovinc",
+  "text": "Asimov 1 is an open-source humanoid robot you can build, train, and customize.\n\n- 1.2 m tall, 35 kg\n- 25 powered joints\n- Open hardware with off-the-shelf parts\n- Open-source SDK and simulation models\n\nAvailable as a DIY kit.\nOrder yours at https://t.co/fd0IzZKvFM https://t.co/A5OUg3AF2c",
+  "links": [
+   "https://menlo.ai/order"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2118034663671292340",
+  "date": "2026-11-04",
+  "author": "TheCyberPatron_",
+  "text": "ALL ABOUT WIRESHARK\n\n\u2714\ufe0f Wireshark Capture Filter\n\u2714\ufe0f Wireshark Coloring Rules\n\u2714\ufe0f Wireshark Keyboard Shortcuts \n\u2714\ufe0f Wireshark Http/Https Analsyis\n\nWireshark is a free, open-source network protocol analyzer used to capture, monitor, and analyze network traffic in real time. It helps cybersecurity professionals identify network issues, troubleshoot connectivity problems, detect suspicious activities, and investigate security incidents.\n\nUsage: Network troubleshooting, packet analysis, protocol inspection, and cybersecurity investigations.\n\nDownload: https://t.co/KrvPyGN8xx\u2060\n\nBeginners can use Wireshark to learn how network protocols such as TCP, UDP, DNS, and HTTP work.",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2118415550917362063",
+  "date": "2026-11-05",
+  "author": "PythonPr",
+  "text": "Python Cheat Sheet \u270d\ufe0f https://t.co/AIPRxKv1Eg",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2118405189845528734",
+  "date": "2026-11-05",
+  "author": "DarkWebInformer",
+  "text": "\u26a0\ufe0f DarkGPT is back online! \"Anonymous AI. No logs. No traces. No limits.\"\n\nDark Web: http://darkgptvje5yohv2huc3wofljva2kibojeusveqwiqhffvocgcwbprad[.]onion\n\nDread Announcement: https://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion/post/e0e776b705a6eee94a29 https://t.co/YzEfZVTqJI",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2117593349796372848",
+  "date": "2026-11-03",
+  "author": "TerminalRootTV",
+  "text": "https://t.co/tJIUgp9cfy",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2115519214886801439",
+  "date": "2026-10-28",
+  "author": "Yan_xbt",
+  "text": "Hermes Agent now has a self-hosted anti-detection browser.\nyour agent browses with C++ fingerprint spoofing.\nno cloud dependency. your IP, your identity.\nsites that block headless Chrome don't block this.\n\nCamofox is a Firefox fork with native fingerprint spoofing.\nruns as a REST server on your machine.\nHermes drives it through the browser tools.\n\nwhat it adds to your agent:\n\n\u25b8 navigate, click, type, scroll, back, press\n\u25b8 snapshot with clickable element refs\n\u25b8 get_images and vision through your auxiliary model\n\u25b8 JavaScript console execution\n\u25b8 cookie import from Netscape cookies.txt files\n\u25b8 all under the camofox toolset\n\nwhy self-hosted matters:\n\n\u25b8 no cloud browser dependency\n\u25b8 your IP, your identity, your sessions\n\u25b8 no third party sees what you browse\n\u25b8 runs on localhost or your own LAN\n\npersistent browser sessions:\n\n\u25b8 default: each session gets a random identity\n\u25b8 opt in with managed_persistence: true\n\u25b8 cookies and logins carry across sessions\n\u25b8 one profile per Hermes profile\n\nthe headed-login workflow:\n\n\u25b8 set interactive.mode: desktop\n\u25b8 open the site in visible Camofox window\n\u25b8 sign in once manually\n\u25b8 switch to headless. the login persists\n\ncookie import for pre-authenticated sites:\n\n\u25b8 export cookies.txt from your browser\n\u25b8 drop into ~/.camofox/cookies/\n\u25b8 ask: \"import my LinkedIn cookies, then open my feed\"\n\u25b8 agent reaches sites you're signed into without interactive login\n\ninstall:\n\nhermes plugins install camofox\n\nrun the Camofox server:\n\ngit clone https:// github. com /jo-inc/camofox-browser\ncd camofox-browser\nnpm install && npm start\n# \u2192 http://localhost:9377\n\nor Docker:\n\ndocker run -d -p 9377:9377 ghcr. io/jo-inc/camofox-browser:latest\n\npoint Hermes at it:\n\nhermes camofox setup\nhermes camofox status\n\nuse cases:\n\n\u25b8 scraping sites that block headless Chrome\n\u25b8 account automation on sites with bot detection\n\u25b8 research on platforms that fingerprint your browser\n\u25b8 sites you need to stay logged into across sessions\n\u25b8 anything where cloud browsers would get flagged",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2115548343648821731",
+  "date": "2026-10-28",
+  "author": "HermesWatcher",
+  "text": "Memory is the one Hermes setup everyone argues about.\n\nSo here are 24 ways to give Hermes a memory, all in the official plugin catalog.\n\nCloud, fully offline, plain notes or shared across every AI you use. Pick yours.\n\nThe big names\n\u25b8 Hindsight\nhttps://t.co/ZZiNtzGTJ7\n\u25b8 Honcho\nhttps://t.co/iFq1v6y9MG\n\u25b8 mem0\nhttps://t.co/b2DK0lFWea\n\u25b8 OpenViking\nhttps://t.co/7W7qrKzePI\n\u25b8 Supermemory\nhttps://t.co/Pqs9UiLNiA\n\u25b8 Cognee\nhttps://t.co/d1S6Wa4vRl\n\nLocal and private\n\u25b8 Mnemosyne\nhttps://t.co/Zw2t1VAiPo\n\u25b8 Holographic\nhttps://t.co/KjtoZX5Y6P\n\u25b8 Compartment\nhttps://t.co/nGoNXngV3Y\n\u25b8 SuperLocalMemory\nhttps://t.co/7H8SboCP6n\n\u25b8 ReMe\nhttps://t.co/4Mm1g8vOdL\n\u25b8 HyAtlas\nhttps://t.co/0KMGQv5mM0\n\nNotes, logs and wikis\n\u25b8 hwiki\nhttps://t.co/AtV4q9f5Pf\n\u25b8 Memory Wiki (official)\nhttps://t.co/5T7ZzpqBqS\n\u25b8 GBrain\nhttps://t.co/UEyNsMZsWr\n\u25b8 OptMem\nhttps://t.co/hdwrQE18HS\n\u25b8 LCM-X\nhttps://t.co/cqhE1HxlFh\n\u25b8 hermes-dreaming\nhttps://t.co/8uanMzRn3N\n\nCloud, shared and coding\n\u25b8 Memanto\nhttps://t.co/mbekMiQyHk\n\u25b8 BetterDB\nhttps://t.co/rb8U0Noh9B\n\u25b8 Memoria\nhttps://t.co/WBK5whK0Ho\n\u25b8 Membase\nhttps://t.co/2noiquiGfz\n\u25b8 deja-memory\nhttps://t.co/BJATC6XqF9\n\u25b8 Sugar\nhttps://t.co/m8k6qc0zJY\n\nSave this for the next time someone asks which memory to use.",
+  "links": [
+   "https://github.com/vectorize-io/hindsight"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2114252053228712421",
+  "date": "2026-10-25",
+  "author": "LiorNsnd",
+  "text": "si vous voulez vous am\u00e9liorer en agentique, voici 10 vid\u00e9os gratuites d\u2019IBM pour comprendre le RAG et apprendre \u00e0 connecter vos agents \u00e0 vos documents.\n\nles bases, un chatbot \u00e0 construire, puis le RAG agentique et GraphRAG. tout est en anglais, les liens sont rang\u00e9s dans l\u2019ordre pour avancer :\n\n1. comprendre le RAG\nhttps://t.co/rTvm46sMEb\n\n2. comprendre les bases vectorielles\nhttps://t.co/dEuWIOLUyR\n\n3. construire un chatbot sur ses documents\nhttps://t.co/1onPeBZPRS\n\n4. comprendre le RAG agentique\nhttps://t.co/fk51rbTfM1\n\n5. optimiser le RAG avec des agents\nhttps://t.co/IxFFRja8bl\n\n6. comprendre GraphRAG\nhttps://t.co/CkP7A4LYIw\n\n7. choisir entre RAG et contexte long\nhttps://t.co/JwxY333zv2\n\n8. explorer le RAG sans d\u00e9coupage avec Docling\nhttps://t.co/5DWYcMFxKF\n\n9. suivre l\u2019\u00e9volution de la recherche vers les agents\nhttps://t.co/UQTSPOOexw\n\n10. relier RAG et context engineering\nhttps://t.co/D2p7j7rRZO\n\nEnregistre le post",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2113873770557632722",
+  "date": "2026-10-24",
+  "author": "OrcaRouter",
+  "text": "We're open-sourcing our OrcaCyber DeepSeek V4.1 Flash 1017 (Abliterated GGUF) weights \u2014 one of the strongest uncensored/abliterated DeepSeek V4.1 weights we've tested, with virtually no capability loss.\n\n- 91.5% fewer refusals\n- 92% MMLU vs. 91% original (slight improvement)\n- Runs locally on 128GB or 256GB configurations\n\nRun it on your own infrastructure. No cloud required.\n\nCyber Tier API: https://t.co/NaiuIPGT4F\nHuggingface: https://t.co/nCViRtbw55",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2112393621140013449",
+  "date": "2026-10-20",
+  "author": "PythonCrafted",
+  "text": "Junior devs share pandas cheatsheets without verifying data size constraints. Senior engineers avoid basic in memory dataframe pipelines for massive production workflows.\n\nWhich operations in this grid break servers first under high data traffic? https://t.co/xC3xVkzsJE",
+  "links": []
+ },
+ {
+  "folder": "Technology",
+  "id": "2108567820078395665",
+  "date": "2026-10-09",
+  "author": "lapilovit",
+  "text": "@androidmalware2 @SAPSAN_CYBERSEC You can also check out their own homepage https://t.co/3nWSk6SeiJ",
+  "links": [
+   "https://kiisu.io"
+  ]
+ },
+ {
+  "folder": "Technology",
+  "id": "2106241100432416800",
+  "date": "2026-10-03",
+  "author": "simplifyinAI",
+  "text": "DeepSeek Harness available on Windows and macOS!\n\na desktop ai agent where everything is a plugin, no fixed feature set.\n\n&gt; fully configurable, every tool is a plugin\n&gt; use any ai model, local or api\n\ninstall: npx @deepseek-ai/dsh web\n\nmit licensed. open source. https://t.co/pmornYZo2u",
+  "links": []
+ },
+ {
+  "folder": "English",
+  "id": "2121769965280014473",
+  "date": "2026-11-15",
+  "author": "Bestenglishpage",
+  "text": "https://t.co/Skf1l0NXwp",
+  "links": []
+ },
+ {
+  "folder": "English",
+  "id": "2121541938323353767",
+  "date": "2026-11-14",
+  "author": "grammarenglis",
+  "text": "https://t.co/qmExwAUfRR",
+  "links": []
+ },
+ {
+  "folder": "English",
+  "id": "2100918544015704517",
+  "date": "2026-09-18",
+  "author": "GrammarUpdates",
+  "text": "100 Logical Fallacies Every Educated Adult Should Know https://t.co/jq5h1zBIoh",
+  "links": []
+ },
+ {
+  "folder": "English",
+  "id": "2080299772339237340",
+  "date": "2026-07-23",
+  "author": "Englishgrr4u",
+  "text": "Only 1% know this word \ud83d\udc40 https://t.co/lr5AxH8KYw",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2121242144476447140",
+  "date": "2026-11-13",
+  "author": "dr_ericberg",
+  "text": "Here\u2019s the protocol:\n\u2022 \u00bc tsp baking soda\n\u2022 \u00bc tsp 3% food-grade hydrogen peroxide\n\u2022 Mix into \u00bd cup of water\n\nAfter brushing with toothpaste, dip your toothbrush into the solution and gently brush, focusing on areas where tartar tends to build up.\n\nNow, for the last one\u2026",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2085089622812488168",
+  "date": "2026-08-05",
+  "author": "aliceisplaying",
+  "text": "irregular reminder that the world's best toothpaste exists and nobody knows about it. it has like 3x more flouride than any other toothpaste https://t.co/VX7oDadmwn",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2070176486280339784",
+  "date": "2026-06-25",
+  "author": "morellifit",
+  "text": "Semax is the closest thing to a limitless pill I've ever taken.\n\nIt has 40 years of safe Russian clinical use behind it. I've been using it for a few months and the cognitive benefits are insane.\n\nHere's the breakdown: (1/16) https://t.co/x0M0oWol7N",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2064956020669943863",
+  "date": "2026-06-11",
+  "author": "FarvingCo",
+  "text": "A bee product killed the SUPERBUG that KILLS people in hospitals. It\u2019s not honey.\n\nPropolis.\n\nMost supplements contain one or two active compounds. Propolis contains over 300.\n\nBees don\u2019t eat it. They coat every surface of the hive with it. Kills bacteria, viruses, and fungi on contact. Nothing gets in. It\u2019s the hive\u2019s immune system.\n\nDuring WWII, field medics ran out of antibiotics. They packed open wounds with propolis. It worked.\n\nIt kills drug-resistant bacteria including MRSA. It inhibits influenza and herpes. It kills candida. It reduces inflammatory markers in human trials. It even triggers cancer cells to self-destruct in lab studies.\n\nThat cold you keep catching. The candida you can\u2019t shake. The gut inflammation that won\u2019t calm down.\n\nYour immune system isn\u2019t weak. It\u2019s unsupported.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2065003174256119869",
+  "date": "2026-06-11",
+  "author": "505Cali2",
+  "text": "Spirulina PULLS HEAVY METALS OUT OF YOUR BRAIN AND ORGANS. IT IS THE ONLY FOOD THAT CROSSES THE BLOOD BRAIN BARRIER TO DO IT.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2065003351872246136",
+  "date": "2026-06-11",
+  "author": "balselalesi",
+  "text": "Et Beni \u0130lac\u0131 380 \u20ba\n\nRusya \u00fcretimi \nY\u00fczde, boyunda ve bir cok yerde \u00e7\u0131kan et benlerine 1 defa s\u00fcrmek kafi. Et Beni ya\u011fl\u0131 ve sert ise birka\u00e7 defa s\u00fcrmek gerekebilir. \nAmeliyats\u0131z a\u011fr\u0131s\u0131z kesin \u00e7\u00f6z\u00fcm... https://t.co/o6kDBFsFft",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2064028637808988601",
+  "date": "2026-06-08",
+  "author": "FarvingCo",
+  "text": "Autopsies show ELDERLY BRAINS have 20x HIGHER aluminum levels than middle-aged ones.\n\nLong-term aluminum exposure increased Alzheimer\u2019s risk by 71% \u2014 in a review of 10,567 people.\n\nYour body has NO built-in way to remove it. It only builds up.\n\nYour deodorant. Your cookware. Your tap water. Your aluminum foil. It crosses into your brain \u2014 and it stays.\n\nThere\u2019s one mineral shown to pull it out.\n\nSilica.\n\nSilica and aluminum compete for the same spots in your body\nWhen silica rises, aluminum gets knocked loose into your blood\nYour kidneys flush it out through urine\n\n12-week trial. Journal of Alzheimer\u2019s Disease. Patients drank 1L of silica-rich water daily. Aluminum flushed out through urine. 3 out of 15 showed improved memory and thinking.\n\nI drink silica-rich water daily and supplement orthosilicic acid. Non-negotiable.\n\nMy favorite sources:\n\n- Fiji Water \u2014 85-93mg of natural silica per liter\n- Nettle tea \u2014 one of the richest plant sources of bioavailable silica\n- Orthosilicic acid \u2014 the most absorbable supplement form. No plastic bottle needed.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2063361415600128414",
+  "date": "2026-06-06",
+  "author": "Outdoctrination",
+  "text": "Wrinkles and other signs of skin aging can be reversed with an oral supplement of astaxanthin, a critical study concludes.\n\n(\ud83e\uddf51/8)",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2062854515208978617",
+  "date": "2026-06-05",
+  "author": "FarvingCo",
+  "text": "During the Cold War the Soviets built a gel that pulls toxins out of your body after a nuclear attack.\n\nThey classified it. Then Chernobyl happened.\n\nNow it\u2019s available to anyone who doesn\u2019t trust their own stomach.\n\n440 patients tested it for gut issues. Randomized. Placebo-controlled. 8 weeks.\n\n- Stool consistency improved\n- Abdominal pain dropped\n- Urgency reduced\n- Frequency normalized\n\nIt\u2019s called Enterosgel. Almost nobody talks about it.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2060853556937441742",
+  "date": "2026-05-30",
+  "author": "Outdoctrination",
+  "text": "I have seen this soap do absolutely wondrous things for people's skin.\n\n\u25c7 Eczema\n\u25c7 Dandruff\n\u25c7 Fungal infections\n\u25c7 Acne\n\u25c7 Dry skin\n\netc.\n\nAll of the ingredients have antifungal / antibacterial / exfoliating / skin regenerating properties.\n\nDoesn't smell fantastic but if you have persistent skin issues it would be at the top of my list.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2027274889871208884",
+  "date": "2026-02-27",
+  "author": "HealthyAlfred",
+  "text": "500-1000mg activated charcoal reduces bloating in 30-60 minutes by binding gas in your digestive tract - deflating stomach when nothing else works.\n\nStomach distended after meals? Bloating so bad you look pregnant? Tried probiotics, enzymes, everything - still bloated?\n\nYour gut is producing excess gas:\n\u2022 Fermentation from food (gas trapped)\n\u2022 Bacteria overgrowth creating methane\n\u2022 Gas can\u2019t escape (builds pressure)\n\nStudy evidence: Activated charcoal significantly reduces intestinal gas and bloating by adsorbing gas molecules in the digestive tract.\n\nPeople on probiotics/enzymes alone? MINIMAL bloating relief.\n\nThe mechanism: activated charcoal porous structure \u2192 binds gas molecules in gut \u2192 prevents gas buildup \u2192 stomach deflates as gas absorbed by charcoal \u2192 expelled from body\n\nWhy it works when other things fail:\n\u2022 Probiotics take weeks \u2014 you need relief now\n\u2022 Enzymes don\u2019t remove existing gas\n\u2022 Charcoal traps gas instantly\n\nTimeline:\n30-60 minutes: Bloating starts reducing\n1-2 hours: Stomach visibly flatter\n4 hours: Gas expelled, relief sustained\n\nDosing: 500-1000mg BETWEEN meals (2 hours away from food/supplements - charcoal binds everything)\n\nCompare solutions:\n\nProbiotics:\n\u2192 Rebalance gut over weeks\n\u2192 Don\u2019t remove existing gas\n\u2192 No immediate relief\n\nDigestive enzymes:\n\u2192 Help break down food\n\u2192 Don\u2019t absorb gas already present\n\u2192 Prevention, not treatment\n\nActivated charcoal:\n\u2192 Binds gas immediately\n\u2192 Physical removal (not biochemical)\n\u2192 Relief in 30-60 minutes\n\nCRITICAL: Take 2+ hours away from meals/supplements - charcoal binds nutrients too.\n\nYour bloating isn\u2019t from \u201ceating wrong foods.\u201d\n\nGas is physically trapped in your gut creating pressure.\n\n500-1000mg between meals. 30-60 minutes. Stomach deflates.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2026514547193033214",
+  "date": "2026-02-25",
+  "author": "World_Insights1",
+  "text": "Medicines & Their Uses :\n\n1) Paracetamol \u2192 Pain, Fever  \n2) Amoxicillin \u2192 Bacterial Infections  \n3) Omeprazole \u2192 Acid Reflux, Ulcers  \n4) Loratadine \u2192 Allergies  \n5) Amlodipine \u2192 Hypertension  \n6) Metformin \u2192 Type 2 Diabetes  \n7) Diazepam \u2192 Anxiety, Insomnia  \n8) Atorvastatin \u2192 High Cholesterol  \n9) Ciprofloxacin \u2192 Urinary Infections  \n10) Ranitidine \u2192 Gastric Ulcers  \n11) Ibuprofen \u2192 Pain, Inflammation  \n12) Levothyroxine \u2192 Hypothyroidism  \n13) Clopidogrel \u2192 Blood Thinner  \n14) Albuterol \u2192 Asthma, COPD  \n15) Fluoxetine \u2192 Depression  \n16) Losartan \u2192 Hypertension  \n17) Doxycycline \u2192 Bacterial Infections  \n18) Insulin \u2192 Diabetes Mellitus  \n19) Tramadol \u2192 Moderate to Severe Pain  \n20) Pantoprazole \u2192 GERD, Acid Reflux  \n21) Cetirizine \u2192 Allergic Rhinitis  \n22) Warfarin \u2192 Anticoagulant  \n23) Morphine \u2192 Severe Pain  \n24) Escitalopram \u2192 Depression, Anxiety  \n25) Furosemide \u2192 Edema, Hypertension  \n26) Azithromycin \u2192 Respiratory Infections  \n27) Prednisolone \u2192 Anti-inflammatory  \n28) Gabapentin \u2192 Neuropathic Pain  \n29) Domperidone \u2192 Nausea, Vomiting  \n30) Bisoprolol \u2192 Heart Failure  \n31) Montelukast \u2192 Asthma, Allergies  \n32) Digoxin \u2192 Heart Arrhythmias  \n33) Sertraline \u2192 Depression  \n34) Metronidazole \u2192 Protozoal Infections  \n35) Enalapril \u2192 Hypertension  \n36) Lorazepam \u2192 Anxiety, Sedation  \n37) Rosuvastatin \u2192 Cholesterol Control  \n38) Salbutamol \u2192 Bronchospasm  \n39) Allopurinol \u2192 Gout  \n40) Clonazepam \u2192 Seizure Disorders  \n41) Tamsulosin \u2192 Benign Prostatic Hyperplasia  \n42) Famotidine \u2192 Acid Reflux  \n43) Methotrexate \u2192 Rheumatoid Arthritis  \n44) Hydrochlorothiazide \u2192 Diuretic  \n45) Sildenafil \u2192 Erectile Dysfunction  \n46) Levetiracetam \u2192 Epilepsy  \n47) Betamethasone \u2192 Skin Inflammation  \n48) Ramipril \u2192 Hypertension  \n49) Mirtazapine \u2192 Depression  \n50) Aspirin \u2192 Pain, Blood Clot Prevention",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2015881176431599881",
+  "date": "2026-01-26",
+  "author": "ShiningScience",
+  "text": "\ud83e\udde0 A 2024 study found that 25-30g of creatine (roughly 0.35g/kg body weight) counteracts 21 (even up to 36) hours of sleep deprivation, boosting cognitive processing speed and memory by acting as an emergency brain energy buffer. This challenges the assumption that sleep is the only way to recover brain energy, suggesting metabolic supplementation can directly replenish ATP and override fatigue-related cognitive decline.\n\n\ud83d\uddc2\ufe0fMechanisms of Action: \n\n\ud83d\udcd1Rapid ATP Regeneration: When the brain is sleep-deprived, it runs out of ATP (Adenosine Triphosphate - the primary energy currency needed for neurons to function). Creatine donations of phosphate groups regenerate ATP, which sustains neuronal function and improves cognitive speed and working memory, even when the brain is under severe metabolic stress.\n\n\ud83d\udcd1Rapid Brain Uptake: While it was previously thought that creatine takes weeks to affect the brain, new research shows that single, high-dose of creatine can significantly increase brain creatine levels within hours.\n\n\ud83d\udcd1Mitigating Metabolic Dysfunction: Studies shows that a single 25-30g dose can completely negate cognitive deficits, such as slowed reaction time and reduced executive function, caused by 21-36 hours of sleep deprivation.\n\n\ud83d\udcd1Buffer for Mental Fatigue: Creatine acts as an \u201cenergy safety net\u201d, supporting brain energy metabolism and reducing the mental fog, poor focus, and reduced processing speed that accompany fatigue.\n\n\ud83d\udcd1Results: \u201cBetter than rested performance\u201d. The research indicates that this high-dose strategy can not only reverse the negative effects of poor sleep, but in some cases, make individuals perform better than they would have without the supplement and with proper sleep, including improved memory, faster processing and better focus.\n\nPMID: 38418482",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2015134072398664095",
+  "date": "2026-01-24",
+  "author": "felicitedurand",
+  "text": "\ud83e\ude78 ANALYSES DE SANG IMPORTANTES \u00c0 FAIRE CHAQUE ANN\u00c9E\n\n\u2022 NFS (Num\u00e9ration formule sanguine)\nD\u00e9tecte l\u2019an\u00e9mie, les infections et plus encore\n\n\u2022 Bilan lipidique\nSurveille le cholest\u00e9rol et le risque cardiovasculaire\n\n\u2022 Glyc\u00e9mie \u00e0 jeun & HbA1c\nSuivi du diab\u00e8te et du pr\u00e9diab\u00e8te\n\n\u2022 Bilan thyro\u00efdien (TSH, T3, T4)\n\u00c9value l\u2019\u00e9quilibre hormonal\n\n\u2022 Bilan h\u00e9patique\nV\u00e9rifie la sant\u00e9 du foie\n\n\u2022 Bilan r\u00e9nal\n\u00c9value la fonction des reins\n\n\u2022 Vitamine D & B12\nEssentielles pour l\u2019\u00e9nergie, l\u2019immunit\u00e9 et les os\n\n\u2022 CRP / VS\nMarqueurs de l\u2019inflammation\n\n\ud83d\ude4f Merci \u00e0 toutes et tous pour votre lecture, vos likes et vos partages.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2014751058204164162",
+  "date": "2026-01-23",
+  "author": "JohnDParody",
+  "text": "Something to try if you or someone you know has cancer.\n\nTaking 5 - 10mg of methylene blue, and pointing a red light therapy device at the cancer an hour later for 20 minutes. \n\nMethylene Blue absorbs readily into Cancer, and when red light is pointed it at, methylene blue reacts and oxidizes.  This has the potential to selectively kill cancer cells, whilst also anti-viral, antibacterial, neuroprotective and helps mitochondrial function. \n\nSources:\n\nMethylene blue photodynamic therapy induces selective and massive cell death in human breast cancer cells (Dos Santos et al., 2017, BMC Cancer) \u2014 Demonstrates selective massive cell death in breast cancer cells (including triple-negative subtypes) vs. non-malignant breast epithelial cells. https://t.co/A4trmkxFiV / https://t.co/jj4rrbTDGD\nMethylene blue in anticancer photodynamic therapy: systematic review of preclinical studies (Taldaev et al., 2023, Frontiers in Pharmacology) \u2014 Reviews multiple preclinical studies showing MB-PDT reduces tumor sizes in models of colorectal, carcinoma, melanoma, and others; highlights selective accumulation in cancer cells and efficacy against various cancers. https://t.co/s9mHaXDUzC\nPhotodynamic action of methylene blue in osteosarcoma cells in vitro (PubMed, 2014) \u2014 MB with red LED light causes concentration- and dose-dependent cytotoxicity, apoptosis, and mitochondrial membrane potential collapse in osteosarcoma cells. https://t.co/uTt2nwrAel\nDevelopment of therapeutic Au-methylene blue nanoparticles for targeted photodynamic therapy of cervical cancer cells (2015) \u2014 Au@polymer/MB nanoparticles with 660 nm red light trigger apoptosis in cervical cancer (HeLa) cells with enhanced efficiency and targeting. https://t.co/zLs9xe7sAx\nInducing different rates of cell death (necrosis and apoptosis) in B16-F10 melanoma cells according to methylene blue concentration and energy dose (2021) \u2014 MB-PDT with 660 nm red laser induces dose-dependent apoptosis/necrosis in melanoma cells. https://t.co/cHTt6k6khT\nMethylene blue-mediated photodynamic therapy enhances apoptosis in lung cancer cells (Lim et al., 2013, Oncology Reports) \u2014 MB-PDT with 650 nm light enhances apoptosis in A549 lung adenocarcinoma cells via ROS, MAPK phosphorylation, and mitochondrial effects. https://t.co/Bfu1Zj9uaK\nPhotodynamic Therapy with an Association of Methylene Blue and Toluidine Blue Promoted a Synergic Effect against Oral Squamous Cell Carcinoma (2023, Cancers) \u2014 MB-PDT shows cytotoxic effects on oral squamous cell carcinoma lines, with synergy in combinations. https://t.co/P5IC8kMIS5\nEffects of methylene blue photodynamic therapy on oral carcinoma and leukoplakia cells (Le et al., 2022) \u2014 MB-PDT downregulates invasion/metastasis factors in oral cancer cells. https://t.co/7A1aDWwAO1\nMethylene blue-mediated Photodynamic Therapy in human retinoblastoma cell lines (2021) \u2014 MB-PDT with 664 nm light shows efficacy in killing retinoblastoma cells in vitro, with differential effects between lines. https://t.co/hQcVPHX6pJ\nComparative analysis of combined methylene blue photodynamic therapy and doxorubicin treatment of oral squamous cell carcinoma cell line (2024) \u2014 MB-PDT combined with doxorubicin induces apoptosis in OSCC cells. https://t.co/5TDfn0NZWG\nAdditional references from reviews/summaries: Preclinical models show selective killing in breast, bladder, ovarian, melanoma, colorectal cancers (e.g., via PDT with red/infrared light sparing normal cells). https://t.co/fekmgIf3Vd",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2010035068157538598",
+  "date": "2026-01-10",
+  "author": "JayCampbell333",
+  "text": "The Ultimate Peptide Cheatsheet\nBookmark this.\n\n21 years of knowledge boiled into this thread\n\n1. ENERGY & PERFORMANCE\n\n\u2022 SLU-PP-332 = Exercise mimetic\n100\u2013500 mcg/day in the AM\n\n\u2022 SS-31 = Mitochondrial amplifier\n250\u2013300 mcg every other day\n\n\u2022 MOTS-c = Cellular energy booster\n5\u201310 mg 1x/week\n\n\u2022 Tesofensine = Neuro-metabolic enhancer\n0.5 mg 1x/day\n\n\u2022 Humanin = Mitochondrial protector\n\n2. IMMUNE SUPPORT\n\nLL-37 = Antimicrobial defense\nMay help in early stages of infection.\n\nThymosin Beta 4 = White blood cell booster\nMay support immunity and inflammation control.\n300 mcg\u20131 mg/day\n\nThymalin = Immune response modulator\nMay enhance overall immune function.\n5\u201320 mg/day\n\nVIP = Respiratory & circulatory support\nMay Use for mold/CIRS & inflammation.\n50 mcg, <4x/day\n\n3. HEALING & RECOVERY\n\n\u2022 BPC-157 = Gut + tissue repair\nMay reduce inflammation, protects internal organs.\n250 mcg 2x/day\n\n\u2022 TB-500 = Muscle & soft tissue repair\nOften used in combo with BPC-157.\n2.0\u20132.5 mg every other day\n\n\u2022 GHK-Cu = Collagen + blood flow\nMay support wound healing and vascular function.\n\n\u2022 Ipamorelin & Tesamorelin\nMay support muscle repair, GH release, and tissue recovery.\nIpa: 200\u2013300 mcg\n\n4. BRAIN HEALTH & COGNITION\n\n\u2022 Tesofensine = BDNF stimulant\nMay uplift mood, creativity, and mental clarity.\n0.5 mg 1x/day\n\n\u2022 Semax = Neuroprotection & intellect\nMay aid in stroke recovery and brain performance.\n100\u2013300 mcg/day\n\n\u2022 Selank = Anti-anxiety + learning\nMay improve memory and calmness.\n100\u2013300 mcg/day\n\n\u2022 Melanotan I = Enhanced consciousness\n0.25 mg 1\u20132x/week\n\n\u2022 Cerebrolysin = Cognitive protection\nMay be used to prevent memory decline and enhance function.\n5\u201310 mL/day\n\n\u2022 Orexin A = Wakefulness enhancer\nMay help with daytime energy and alertness.\n100\u2013150 mcg in the AM\n\n\u2022 Dihexa = Cognitive repair\nPE-22-28 = Antidepressant support\n400 mcg/day\n\n5. BODY COMPOSITION & FAT LOSS\n\n\u2022 GLP-3 = Triple pathway powerhouse\nMay suppress appetite, burns fat, and boosts metabolism.\n0.15\u20130.50 mg/day\n\n\u2022 Tesofensine = Appetite suppressant + mood enhancer\n0.5 mg/day\n\n\u2022 Ipamorelin = Growth hormone peptide\nMay promote fat breakdown and muscle growth.\n200\u2013300 mcg 1\u20133x/day\n\n\u2022 Tesamorelin = Visceral fat targeting GH peptide\n1 mg 2x/day\n\n\u2022 AOD-9604 = HGH fragment for fat metabolism\n300 mcg/day\n\n\u2022 5-Amino 1MQ = Fat storage inhibitor\nMay help preserve lean mass.\n50\u2013150 mg/day\n\n6. MITOCHONDRIAL SUPPORT\n\n\u2022 SS-31 = Amplifier peptide\nMay enhance other compounds\n250\u2013300 mcg on fasting days\n\n\u2022 MOTS-c = Exercise mimetic\nMay increase energy production\n10 mg 1x/week\n\n\u2022 Pinealon = Neuronal mitochondria booster\n\n\u2022 NAD+ = Mitochondrial repair\nMay restore energy at a cellular level\n50\u2013150 mg/day\n\n\u2022 Epithalon = Longevity regulator\nMay keep mitochondria efficient with age\n10 mg 3x/week\n\n7. SEXUAL HEALTH\n\n\u2022 PT-141 = Libido enhancer\nMay increase sexual desire in men and women\n\n\u2022 Tadalafil = Vascular enhancer\nMay improve blood flow and nitric oxide signaling",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2008955793534529578",
+  "date": "2026-01-07",
+  "author": "BasedBiohacker",
+  "text": "the reason modafinil works for 8+ hours with virtually zero crash unlike the deathly doom of an amphetamine comedown is because it doesn't deplete neurotransmitter reserves \n\nit's just blocking the cleanup mechanism (reuptake) for dopamine while PRIMARILY  working through histamine/orexin\n\nwhen it wears off you're back to baseline NOT below baseline. but you'll want to sleep at that point anyways.",
+  "links": []
+ },
+ {
+  "folder": "Health&beauty to research",
+  "id": "2007363668107808776",
+  "date": "2026-01-03",
+  "author": "silvano_trotta",
+  "text": "La lactoferrine a \u00e9limin\u00e9 la graisse du ventre en 8 semaines sans r\u00e9gime.\n\n90 % des personnes souffrant de \u00ab graisse abdominale tenace \u00bb pr\u00e9sentent en r\u00e9alit\u00e9 une graisse visc\u00e9rale caus\u00e9e par des endotoxines intestinales :\n\n- Les toxines bact\u00e9riennes traversent la barri\u00e8re intestinale\n- D\u00e9clencher le stockage des graisses visc\u00e9rales\n- Difficile \u00e0 \u00e9liminer par le r\u00e9gime ou l'exercice (ce qui explique pourquoi votre ventre ne diminue jamais).\n\nLa lactoferrine est l'un des rares compos\u00e9s qui \u00e9liminent la graisse abdominale en se liant aux endotoxines responsables de l'accumulation de graisse.\n\n\u00c9tude : La prise de 300 mg de lactoferrine par jour pendant 8 semaines a r\u00e9duit la surface de graisse visc\u00e9rale de 12,5 % et le tour de taille de 4 \u00e0 5 cm, sans modification du r\u00e9gime alimentaire ni de l\u2019activit\u00e9 physique.\n\nM\u00e9canisme : les endotoxines bact\u00e9riennes intestinales \u2192 d\u00e9clenchent le stockage de graisse visc\u00e9rale autour des organes \u2192 la lactoferrine se lie aux endotoxines \u2192 et bloque le signal de stockage des graisses \u2192 le corps lib\u00e8re les graisses stock\u00e9es \u2192 le tour de taille diminue.\n\nPosologie : 300 mg de lactoferrine \u00e0 jeun 30 minutes avant le petit-d\u00e9jeuner (puret\u00e9 sup\u00e9rieure \u00e0 95 % requise).",
+  "links": []
+ },
+ {
+  "folder": "physique/math/LaTeX",
+  "id": "2121108482850173371",
+  "date": "2026-11-13",
+  "author": "TheMathFlow",
+  "text": "Seventeen Equations That Changed The World. https://t.co/0HYcjihBBw",
+  "links": []
+ },
+ {
+  "folder": "physique/math/LaTeX",
+  "id": "2118291919101161980",
+  "date": "2026-11-05",
+  "author": "tut_ml",
+  "text": "Learn Linear Algebra- https://t.co/179HAqCqCQ https://t.co/waYTnI6E8M",
+  "links": [
+   "https://www.mltut.com/best-linear-algebra-courses-for-data-science/"
+  ]
+ },
+ {
+  "folder": "physique/math/LaTeX",
+  "id": "2117838156972089446",
+  "date": "2026-11-04",
+  "author": "mathladyhazel",
+  "text": "The simplest way to visualize the set of numbers. Utterly useful diagram! https://t.co/EnbZSWJbTz",
+  "links": []
+ },
+ {
+  "folder": "physique/math/LaTeX",
+  "id": "2111402640714371199",
+  "date": "2026-10-17",
+  "author": "LensScientific",
+  "text": "Coordinates are labels, not distances. A one-degree change in longitude covers less ground near a pole than near the equator. The metric supplies the conversion from coordinate changes to physical lengths and angles. Even a flat plane has different metric components in Cartesian and polar coordinates, so changing components alone does not prove curvature. \n\nIn general relativity, the spacetime metric also determines elapsed proper time and the paths followed by freely falling objects.",
+  "links": []
+ },
+ {
+  "folder": "physique/math/LaTeX",
+  "id": "2110847181032980791",
+  "date": "2026-10-15",
+  "author": "mathemetica",
+  "text": "Why do three tiny matrices control every rotation a qubit can make?\n\nPauli matrices \u03c3\u2093, \u03c3\u1d67, \u03c3_z are the unique 2\u00d72 Hermitian operators with eigenvalues \u00b11. With the identity they span all qubit density matrices, so any state sits at a point on or inside the Bloch sphere whose coordinates are the expectation values \u27e8\u03c3\u1d62\u27e9.\n\nA linear combination of the Paulis generates unitary evolution that rotates this point exactly as an ordinary 3-D rotation rotates a vector, the double cover of SU(2) over SO(3). The same algebra appears in quantum gates, NMR, and electron spin resonance.\n\nThree matrices turn abstract group theory into the geometry that designs and controls qubits.",
+  "links": []
+ },
+ {
+  "folder": "physique/math/LaTeX",
+  "id": "2111336709178966035",
+  "date": "2026-10-17",
+  "author": "mathemetica",
+  "text": "How can one neuron slash its error by 75% with a single parameter tweak?\n\nIn this linear model, prediction is \u0177 = wx + b. Start with x=2, y=4, w=3, b=0: prediction is 6, squared loss is 2. Backpropagation via chain rule gives gradients \u2202L/\u2202w=4 and \u2202L/\u2202b=2. Learning rate 0.1 yields w=2.6, b=-0.2. New prediction is 5.0, loss drops to 0.5. This exact process, scaled to billions of connections, trains every modern neural network that recognizes faces, translates languages, or drives cars.\n\nThe smallest update can reshape an entire intelligent system.\n\nWhich real system do you think depends most on this error-driven learning?",
+  "links": []
+ },
+ {
+  "folder": "physique/math/LaTeX",
+  "id": "2111108808479228232",
+  "date": "2026-10-16",
+  "author": "knowl_edge01",
+  "text": "Save it before you need it. https://t.co/i7AucUTqSY",
+  "links": []
+ },
+ {
+  "folder": "misc",
+  "id": "2108504065160397022",
+  "date": "2026-10-09",
+  "author": "pop_",
+  "text": "@tdualdir \u3053\u308c\uff1f\nhttps://t.co/K3V4mdUxLH",
+  "links": [
+   "https://michaelhla.com/blog/machina-mirabilis.html"
+  ]
+ },
+ {
+  "folder": "misc",
+  "id": "2108223997737390544",
+  "date": "2026-10-08",
+  "author": "DangerousQuest",
+  "text": "Randomly mixing chemicals in an attempt to make unknown explosives with unknown properties is SUPER DANGEROUS!\n\nIf you wish to manufacture explosives, please stick to approved guides with clear instructions.\n\nLike Army Manual TM 31-210, Improvised Munitions Handbook.\n\nhttps://t.co/0kpdUNvoEZ",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2102599042928939447",
+  "date": "2026-09-23",
+  "author": "DrShimogawa",
+  "text": "I just released ReShiki v0.6.1, a free, open-source alternative to ChemDraw.\n\nChemical drawing, reinvented.\n\nBuilt in Rust for macOS, Windows, and Linux. Draw molecules, build reaction schemes, and export figures.\n\nTry it: https://t.co/CrYQ1alzHT https://t.co/A05ggUzqaR",
+  "links": [
+   "https://reshiki.com"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2102745899772649764",
+  "date": "2026-09-23",
+  "author": "jacsoljoc",
+  "text": "beautiful\nhttps://t.co/EzaCGv2HaZ",
+  "links": [
+   "https://www.nature.com/articles/s41557-026-02258-8"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2102042668658532848",
+  "date": "2026-09-21",
+  "author": "BldPharm",
+  "text": "#BLDseries \ud83d\udd25 Trifluoromethyl-containing Amino Acids\n\nTrifluoromethyl-containing amino acids represent valuable building blocks in peptide and protein engineering, where fluorine incorporation can modulate a broad range of properties, including thermal stability, metabolic stability, and proteolytic resistance.\nIn addition, fluorinated amino acids can influence peptide self-assembly processes and enable the formation of fluorinated supramolecular structures. Traditionally, fluorinated amino acids are incorporated at specific single positions within peptide or protein structures to tune their functional properties.\n[Read more] \ud83d\udcf0https://t.co/WD5AqYxAxx\n\nThe importance of fluorinated amino acid incorporation is highlighted by the development of ibuzatrelvir (PF-07817883), a second-generation, orally bioavailable SARS-CoV-2 main protease inhibitor. Derived from the optimization of nirmatrelvir, the antiviral component of Paxlovid, ibuzatrelvir incorporates a trifluoromethyl-containing amino acid scaffold to improve metabolic stability.\nPF-07817883 demonstrated in vitro pan-human coronavirus antiviral activity, favorable off-target selectivity, and oral efficacy in a mouse-adapted SARS-CoV-2 model. Preclinical pharmacokinetic and metabolism studies further suggested improved oral pharmacokinetic properties compared with nirmatrelvir.\n[Read more] \ud83d\udcf0https://t.co/6icIoy0IkC\n\n\ud83d\udc47 Try @BldPharm's Trifluoromethyl-containing amino acids\u00a0in your research!\n\ud83d\uded2 https://t.co/JGBpQcrTI9",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2100678863307317640",
+  "date": "2026-09-17",
+  "author": "SynStrategy",
+  "text": "In the DeMayo reaction, the enol of a 1,3-dicarbonyl and an alkene undergo [2+2] cycloaddition. Retro-aldol of the resulting cyclobutanol yields a 1,5-dicarbonyl.\n\nThis has been applied in the #TotalSynthesis of (\u00b1)-Longifolene by Oppolzer &amp; co-workers. \nReferences in thread! https://t.co/gQN8YfZZ7l",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2092846288006209552",
+  "date": "2026-08-27",
+  "author": "BldPharm",
+  "text": "#BLDseries \ud83d\udd25 Aldoses\n\nAldoses are monosaccharides containing an aldehyde group in their open-chain structures and represent an important class of carbohydrates. They are fundamental building blocks of oligosaccharides, polysaccharides, and numerous natural glycoconjugates.\nD-Glucose is one of the most abundant and widely distributed aldoses in nature. The aldehyde group is highly reactive and enables aldoses to undergo a variety of chemical transformations, including oxidation, reduction, glycosylation, esterification, and the formation of glycosidic bonds. These reactions provide the basis for the structural diversification of carbohydrates and their derivatives.\n\nIn aqueous solution, aldoses undergo reversible cyclization through intramolecular reaction between the aldehyde group and a hydroxyl group, generating cyclic hemiacetals. Depending on the position of the hydroxyl group involved, five-membered furanose or six-membered pyranose rings can be formed. Cyclization creates a new stereogenic center at the former carbonyl carbon, giving rise to the \u03b1- and \u03b2-anomers. Aldoses can therefore interconvert among open-chain, \u03b1/\u03b2-furanose, and \u03b1/\u03b2-pyranose forms.\nAt equilibrium, most aldoses exist predominantly as cyclic forms, particularly pyranoses, together with smaller proportions of furanose and open-chain forms. The relative abundance of these species varies with the molecular structure of each aldose and reflects the dynamic equilibrium between different ring forms and anomers.\n\n\ud83d\udc47 Try BLDpharm's aldoses in your research\uff01\n\ud83d\uded2 https://t.co/FmNoGa9a9Y",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2091899329372119103",
+  "date": "2026-08-24",
+  "author": "BldPharm",
+  "text": "#BLDseries \ud83d\udd25 2-(Difluoromethoxy)pyridines\n\n2-(Difluoromethoxy)pyridine is a valuable fluorinated heteroaromatic scaffold in medicinal chemistry. The difluoromethoxy (-OCF2) group can effectively modulate the physicochemical properties of drug candidates while the pyridine ring serves as a versatile pharmacophore widely found in bioactive molecules. As a result, this motif has attracted considerable attention in the design and optimization of small-molecule therapeutics across diverse therapeutic areas.\n\nThe utility of the 2-(difluoromethoxy)pyridine scaffold is illustrated by several drug candidates.\n\ud83d\udccc BMS-764459, a CRF1 receptor antagonist, exhibited high affinity, excellent pharmacokinetic properties, low levels of reactive metabolite formation, and efficacy in a rat anxiety model ( 1\ufe0f\u20e3 ).\n\ud83d\udccc Nesvategrast (SF0166) is a topical \u03b1v\u03b23 antagonist in Phase 2 development that demonstrated potent inhibition of integrin-mediated adhesion, favorable retinal and choroidal distribution, and robust activity in multiple preclinical models of ocular neovascularization ( 2\ufe0f\u20e3 ).\n\ud83d\udccc PIPE-791, a brain-penetrant LPAR1 antagonist, showed excellent ADME and safety profiles, efficient BBB penetration, efficacy in preclinical neuroinflammatory models, and has advanced into clinical development for chronic pain ( 3\ufe0f\u20e3 ).\n\n[More Info] \ud83d\udcf0\n1\ufe0f\u20e3 https://t.co/zcZfATudEr\n2\ufe0f\u20e3 https://t.co/4lxWrxfhzP\n3\ufe0f\u20e3 https://t.co/nrMoBQhmxF\n\n\ud83d\udc47 Try @BldPharm's 2-(Difluoromethoxy)pyridines in your research!\n\ud83d\uded2 https://t.co/j4e31SPlZZ",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2090693970045342160",
+  "date": "2026-08-21",
+  "author": "BldPharm",
+  "text": "\u26a0\ufe0f CORRECTION (republished): An earlier version of this post contained an error in the absolute configurations (R/S) of the Step 1-3 products. Huge thanks to Ramdas Borhade for catching that! The corrected structures are shown below. Apologies for the confusion, and appreciate everyone's understanding. \ud83d\ude4f\n\n#BLDSynthesis \ud83e\uddea From FDA-Approved Iberdomide: CRBN Ligands\nIberdomide (CC-220), marketed as Zenbexus by Bristol-Myers Squibb (BMS), received accelerated FDA approval on August 13, 2026, in combination with daratumumab and hyaluronidase-fihj and dexamethasone for adults with multiple myeloma who have received at least one prior line of therapy, including a proteasome inhibitor and an immunomodulatory agent.\n[More Info]\ud83d\udcf0 https://t.co/YkW1VL9CMW\n\nIberdomide is a cereblon (CRBN) modulator that binds CRBN with higher affinity than lenalidomide and pomalidomide, leading to more potent and extensive degradation of the transcription factors Ikaros and Aiolos. Its enhanced activity is associated with additional interactions with CRBN, highlighting the potential of stronger E3 ligase binding to improve substrate degradation in targeted protein degradation.\n[More Info]\ud83d\udcf0 https://t.co/H5TdOAkars\n\n\ud83d\udc47 Try @BldPharm's CRBN ligands in your research\uff01\n\ud83d\uded2 https://t.co/6rWnNmeZnw\n\n#Iberdomide #FDA #CRBN",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2089382932431475102",
+  "date": "2026-08-17",
+  "author": "Jedrzej_ASCLab",
+  "text": "\ud83d\ude80 Our paper is out in Org. Chem. Front.!\nSelective hydroboration of alkynoate esters with ILs \u2014 unique regioselectivity and easy access to valuable organoboron compounds.\nCongrats @phu_chem &amp; @SzylingJ! \ud83d\udc4f\n\ud83d\udd17 https://t.co/UsHwNzZ4jg\n#OrganicChemistry #Catalysis #Hydroboration https://t.co/lFLU77s2dO",
+  "links": [
+   "https://doi.org/10.1039/D6QO00645K"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2088379431261802597",
+  "date": "2026-08-14",
+  "author": "Boron_Chemistry",
+  "text": "Lewis Acidity and Anion-Complexation Ability of Oxo- and Phenylimino-Bridged Planar Triphenylboranes as Lithium-Ion-Conducting Solid-State Electrolytes ( @ChemEurJ ): https://t.co/zt4q3QoR67 ( @KitamotoYuichi ). https://t.co/O8u6jJyCHB",
+  "links": [
+   "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71572"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2088234557065572396",
+  "date": "2026-08-14",
+  "author": "XB_ChB",
+  "text": "Chalcogen Bond\u2010Induced Conformational Locking for Thermoplastic Polyurethane With Superior Puncture Force and Fracture Energy. https://t.co/qLKcqm7u3r",
+  "links": [
+   "https://onlinelibrary.wiley.com/doi/10.1002/anie.5493523?af=R"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2087905335138984329",
+  "date": "2026-08-13",
+  "author": "SynStrategy",
+  "text": "The Paal-Knorr pyrrole synthesis is a condensation reaction between a 1,4-dicarbonyl and an amine to form pyrroles.\n\nIn the #TotalSynthesis of (\u00b1)-Marinopyrrole B by Clive and co-workers, the amine was added in the form of ammonium acetate.\nReferences in thread! https://t.co/FOhfX4Uv9X",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2087527522548457485",
+  "date": "2026-08-12",
+  "author": "SynStrategy",
+  "text": "The Kornblum oxidation uses DMSO and base to access aldehydes, ketones, and 1,2-dicarbonyls from alkyl or benzyl halides, or \u03b1-halo esters.\n\nThe reaction was applied by Nicolaou and co-workers @RiceUniversity in the #TotalSynthesis of (\u2013)-Halichondrin B.\nReferences in thread! https://t.co/98SrLS1StW",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2085224467224220028",
+  "date": "2026-08-06",
+  "author": "rafeequemavoor",
+  "text": "@moldraw https://t.co/wwPc0PnBi3 is a free chemistry drawing tool",
+  "links": [
+   "http://Moldraw.com"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2076530323471601847",
+  "date": "2026-07-13",
+  "author": "TNakamura2021",
+  "text": "This week's journal club\nhttps://t.co/S6UvzL5coB",
+  "links": [
+   "https://doi.org/10.1021/jacs.5c17218"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2076519859014476274",
+  "date": "2026-07-13",
+  "author": "Polymer_Journal",
+  "text": "\ud83d\udc68\u200d\ud83d\udd2cPaper by Meijia Chen, Li Song, Hengxue Xiang, Liping Zhu,\n\n \ud83d\udcf0Tuning stereochemistry for intrinsic photostability: Trans\u20111,4-cyclohexanedimethanol configuration governs UV\u2011resistance in PETG copolyesters\n\n \ud83d\udd0dRead more:\ud83d\udd17https://t.co/z7xyMkmCMu",
+  "links": [
+   "https://www.nature.com/articles/s41428-026-01225-x"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2075605873515512313",
+  "date": "2026-07-10",
+  "author": "paultsang518",
+  "text": "Pathway-divergent coupling of alkynes and cyclobutenes through enantioselective cobalt catalysis\n https://t.co/LxpEo0VQVt",
+  "links": [
+   "https://www.nature.com/articles/s41467-025-61019-2"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2074689137064673570",
+  "date": "2026-07-08",
+  "author": "ShuKobayashiLab",
+  "text": "We published \"Heterogeneous Catalysis for Dehydrative Condensation of Carboxylic Acids and Amines Bearing Basic Functionalities for Continuous-Flow Synthesis of Flecainide\" in ACS Sustain. Chem. Eng.\n@ACSSustainable \nhttps://t.co/8bNafJo92O",
+  "links": [
+   "https://pubs.acs.org/doi/10.1021/acssuschemeng.6c04766"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2074425700690366544",
+  "date": "2026-07-07",
+  "author": "ambeedinfo",
+  "text": "#\ud835\udc00\ud835\udc0c\ud835\udc08\ud835\udc27\ud835\udc2c\ud835\udc29\ud835\udc22\ud835\udc2b\ud835\udc1e \ud83e\udde9 | Isothiocyanates \u2728\n\nIsothiocyanates (ITCs, R\u2013N=C=S) are an important class of organic compounds and valuable intermediates in organic synthesis, particularly for the construction of \ud835\uddf5\ud835\uddf2\ud835\ude01\ud835\uddf2\ud835\uddff\ud835\uddfc\ud835\uddf0\ud835\ude06\ud835\uddf0\ud835\uddf9\ud835\uddf6\ud835\uddf0 \ud835\uddfa\ud835\uddfc\ud835\uddf9\ud835\uddf2\ud835\uddf0\ud835\ude02\ud835\uddf9\ud835\uddf2\ud835\ude00.\n\nThe carbon atom in the -N=C=S group is highly \ud835\uddf2\ud835\uddf9\ud835\uddf2\ud835\uddf0\ud835\ude01\ud835\uddff\ud835\uddfc\ud835\uddfd\ud835\uddf5\ud835\uddf6\ud835\uddf9\ud835\uddf6\ud835\uddf0, enabling ITCs to readily undergo \ud835\uddfb\ud835\ude02\ud835\uddf0\ud835\uddf9\ud835\uddf2\ud835\uddfc\ud835\uddfd\ud835\uddf5\ud835\uddf6\ud835\uddf9\ud835\uddf6\ud835\uddf0 \ud835\uddee\ud835\uddf1\ud835\uddf1\ud835\uddf6\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb\ud835\ude00 with amino, hydroxyl, carboxyl, and thiol groups. As a result, they can be efficiently transformed into \ud835\ude01\ud835\uddf5\ud835\uddf6\ud835\uddfc\ud835\ude02\ud835\uddff\ud835\uddf2\ud835\uddee \ud835\uddf1\ud835\uddf2\ud835\uddff\ud835\uddf6\ud835\ude03\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\ude03\ud835\uddf2\ud835\ude00 and other \ud835\ude00\ud835\ude02\ud835\uddf9\ud835\uddf3\ud835\ude02\ud835\uddff-\ud835\uddf0\ud835\uddfc\ud835\uddfb\ud835\ude01\ud835\uddee\ud835\uddf6\ud835\uddfb\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddf0\ud835\uddfc\ud835\uddfa\ud835\uddfd\ud835\uddfc\ud835\ude02\ud835\uddfb\ud835\uddf1\ud835\ude00.\n\nOwing to their \ud835\uddf5\ud835\uddf6\ud835\uddf4\ud835\uddf5 \ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\ude03\ud835\uddf6\ud835\ude01\ud835\ude06 and \ud835\ude03\ud835\uddf2\ud835\uddff\ud835\ude00\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddf9\ud835\uddf2 \ud835\ude00\ud835\ude06\ud835\uddfb\ud835\ude01\ud835\uddf5\ud835\uddf2\ud835\ude01\ud835\uddf6\ud835\uddf0 \ud835\ude02\ud835\ude01\ud835\uddf6\ud835\uddf9\ud835\uddf6\ud835\ude01\ud835\ude06, isothiocyanates have been widely employed in the preparation of \ud835\uddfd\ud835\uddf5\ud835\uddee\ud835\uddff\ud835\uddfa\ud835\uddee\ud835\uddf0\ud835\uddf2\ud835\ude02\ud835\ude01\ud835\uddf6\ud835\uddf0\ud835\uddee\ud835\uddf9\ud835\ude00, \ud835\uddee\ud835\uddf4\ud835\uddff\ud835\uddfc\ud835\uddf0\ud835\uddf5\ud835\uddf2\ud835\uddfa\ud835\uddf6\ud835\uddf0\ud835\uddee\ud835\uddf9\ud835\ude00, \ud835\uddf3\ud835\ude02\ud835\uddfb\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb\ud835\uddee\ud835\uddf9 \ud835\uddfa\ud835\uddee\ud835\ude01\ud835\uddf2\ud835\uddff\ud835\uddf6\ud835\uddee\ud835\uddf9\ud835\ude00, \ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddef\ud835\uddf6\ud835\uddfc\ud835\uddf9\ud835\uddfc\ud835\uddf4\ud835\uddf6\ud835\uddf0\ud835\uddee\ud835\uddf9\ud835\uddf9\ud835\ude06 \ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\ude03\ud835\uddf2 \ud835\uddf5\ud835\uddf2\ud835\ude01\ud835\uddf2\ud835\uddff\ud835\uddfc\ud835\uddf0\ud835\ude06\ud835\uddf0\ud835\uddf9\ud835\uddf2\ud835\ude00. Their unique chemical properties make them important \ud835\uddef\ud835\ude02\ud835\uddf6\ud835\uddf9\ud835\uddf1\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddef\ud835\uddf9\ud835\uddfc\ud835\uddf0\ud835\uddf8\ud835\ude00 in modern \ud835\uddfc\ud835\uddff\ud835\uddf4\ud835\uddee\ud835\uddfb\ud835\uddf6\ud835\uddf0 and \ud835\uddfa\ud835\uddf2\ud835\uddf1\ud835\uddf6\ud835\uddf0\ud835\uddf6\ud835\uddfb\ud835\uddee\ud835\uddf9 \ud835\uddf0\ud835\uddf5\ud835\uddf2\ud835\uddfa\ud835\uddf6\ud835\ude00\ud835\ude01\ud835\uddff\ud835\ude06.\n\nTry AmBeed\u2019s isothiocyanates in your research.\n\n\ud83d\udd17 Explore our Isothiocyanates collection:\nhttps://t.co/ANYhSiO0tn\n\n#AmBeed #AMInspire #Isothiocyanates #OrganicSynthesis #MedicinalChemistry #HeterocyclicChemistry #ResearchChemicals #OrganicChemistry",
+  "links": []
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2074414951557640493",
+  "date": "2026-07-07",
+  "author": "mesohierarchy_e",
+  "text": "[Publication]\nOGI (C01) et al. have published their research on the programmable construction of supramolecular polymers in triolein, one of the most abundant neutral lipid components of lipid droplets, in Nature Communications.\nhttps://t.co/if3JfKdCq5",
+  "links": [
+   "https://doi.org/10.1038/s41467-026-74683-9"
+  ]
+ },
+ {
+  "folder": "Chemistry \ud83e\uddea",
+  "id": "2074331666278203425",
+  "date": "2026-07-07",
+  "author": "TNakamura2021",
+  "text": "This week's journal club\nhttps://t.co/olm7Kn0m4g",
+  "links": [
+   "https://doi.org/10.1021/jacs.6c06222"
+  ]
+ },
+ {
+  "folder": "French",
+  "id": "2100826147206423000",
+  "date": "2026-09-18",
+  "author": "AnneEecke",
+  "text": "B.   J.   O.   U.   R\nCultivons nous. https://t.co/YcAajz1d00",
+  "links": []
+ },
+ {
+  "folder": "Europe travel",
+  "id": "2059635810480296031",
+  "date": "2026-05-27",
+  "author": "hrswatigupta",
+  "text": "The airline lost my bag for 72 hours.\n\nThey handed me a $50 \u201ccourtesy\u201d voucher at the baggage desk and smiled like they\u2019d done me a favor.\n\nI kept the voucher. Then I opened my laptop and used a 1999 international treaty they never mention at check-in.\n\nTotal recovered: $1,650.\n\nHere are the three legal weapons most passengers never know they have.",
+  "links": []
+ },
+ {
+  "folder": "Europe travel",
+  "id": "2036261722311500119",
+  "date": "2026-03-24",
+  "author": "worldranking_",
+  "text": "https://t.co/zTSfakArpP",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1948134584480121064",
+  "date": "2025-07-23",
+  "author": "s0omali",
+  "text": "@somalianalyst @PuntlandVault https://t.co/bhnUok4tIL",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1976206247998161284",
+  "date": "2025-10-09",
+  "author": "ElecNotes",
+  "text": "A Guide to Superhet radio Technology - ebook\n\nThis book covers all the basic aspects of the superhet radio. The aim was to provide all the essential elements of the superheterodyne radio in one volume, explaining the background, the basic concepts and the function and operation of the different circuit blocks.\n\nAll the different areas of the superheterodyne radio are explained in an easy to understand style that enables even the more complicated concepts to be understood.\n\nAll aspects of the operation of the radio are included from the overall block diagram to aspects including selectivity, sensitivity, strong signal performance, demodulation and like.\n\nCheck out my ebook on my online shop:  https://t.co/xh8hfcMA52",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1972272043736621183",
+  "date": "2025-09-28",
+  "author": "tetsuoai",
+  "text": "God-tier book for learning 64-bit Windows assembly. https://t.co/4OoytXnxQc",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1971566298338660754",
+  "date": "2025-09-26",
+  "author": "oprydai",
+  "text": "behind every projectile is science;\n\n&gt; this book breaks down the physics, design, and engineering of guns and ammunition. \n&gt; from internal to external ballistics, it\u2019s a deep dive for defense engineers, researchers, and anyone serious about the mechanics of firepower https://t.co/pRCwafQJnz",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1970475666832548183",
+  "date": "2025-09-23",
+  "author": "oprydai",
+  "text": "robots don\u2019t just move; they obey the laws of dynamics and control.\n\n> this book breaks down the math and mechanics behind robotic motion, from modeling to advanced control strategies. \n> perfect for grad students, researchers, and engineers serious about mastering robotics at its core.",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1969645700171595869",
+  "date": "2025-09-21",
+  "author": "oprydai",
+  "text": "ever wanted to build a robot that actually moves on command? \n\n&gt; this book walks you through making a raspberry pi\u2013powered rover using python, linux, motors, and sensors.\n&gt; perfect for makers, students, and anyone who learns best by building. https://t.co/oSd7QjUVzh",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1969272131536957938",
+  "date": "2025-09-20",
+  "author": "oprydai",
+  "text": "robots don\u2019t have to be rigid. \n\n&gt; this book introduces the world of soft robotics; squishy, flexible, and safe machines you can actually build yourself. \n&gt; perfect for makers, students, and anyone curious about the future of human-friendly robots. https://t.co/DOTmj2cuzc",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1969268920239489219",
+  "date": "2025-09-20",
+  "author": "oprydai",
+  "text": "from mapping cities to monitoring forests, lidar is reshaping how we see the world\n\n&gt; this book dives into lidar remote sensing and its applications\n&gt; perfect for geospatial analysts, drones startups, researchers, and anyone at the intersection of tech and the environment. https://t.co/ktdsMgwI40",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1969096520549986436",
+  "date": "2025-09-19",
+  "author": "oprydai",
+  "text": "from antennas to signal processing.\n\n&gt; this book unpacks the fundamentals of radio systems engineering. \n&gt; perfect for ee students, comms engineers, and anyone who wants to deeply understand how modern wireless systems actually work https://t.co/KES4vS0VZI",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1968994272486539605",
+  "date": "2025-09-19",
+  "author": "oprydai",
+  "text": "want your projects to actually sense the world around them?\n\n&gt; this book is a hands-on guide to using sensors with arduino and raspberry pi, temperature, light, motion, and more.\n&gt; perfect for makers, students, and engineers who want to bring their creations to life. https://t.co/ofkiKqUHgh",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1968350375720956282",
+  "date": "2025-09-17",
+  "author": "oprydai",
+  "text": "ever wanted to set up your own electronics lab at home?\n\n&gt; this book is basically the starter guide i wish i had earlier. \n&gt; it shows you how to design your workspace, what tools you actually need, and walks you into real projects https://t.co/EgmlBZeuBr",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1962277384767373420",
+  "date": "2025-08-31",
+  "author": "oprydai",
+  "text": "why do chinese students consistently excel at math? \n\n&gt; this book dives into the teaching methods, cultural attitudes, and classroom practices behind it. \n&gt; a must-read for educators, parents, and anyone curious about different ways of mastering math https://t.co/aqfODDAEki",
+  "links": []
+ },
+ {
+  "folder": "Books to read",
+  "id": "1953200608342589504",
+  "date": "2025-08-06",
+  "author": "MehdiHacks",
+  "text": "A Survey on Detection, Classification, and Tracking of UAVs using Radar and Communications Systems\n\nhttps://t.co/AEdsHyFoDb",
+  "links": [
+   "https://arxiv.org/abs/2402.05909"
+  ]
+ },
+ {
+  "folder": "Stuff",
+  "id": "2025639423824502963",
+  "date": "2026-02-22",
+  "author": "cortegaist",
+  "text": "@AfricanHub_ I highly recommend watching \u201cParadise: Love\u201d by Ulrich Seidl. It offers an unfiltered look at female sex tourism in Africa and the complex power dynamics behind it \ud83d\udc47\ud83c\udffc https://t.co/uDJWwt8iXO",
+  "links": []
+ },
+ {
+  "folder": "Stuff",
+  "id": "2005061619374850545",
+  "date": "2025-12-27",
+  "author": "Elh_Mrr",
+  "text": "Depuis que le site EOS a saut\u00e9 ma vie n\u2019est plus la m\u00eame. https://t.co/owb2cEkZyv",
+  "links": []
+ },
+ {
+  "folder": "Stuff",
+  "id": "1988977512840671424",
+  "date": "2025-11-13",
+  "author": "RealAirPower1",
+  "text": "A short look inside how the AIM-9 Sidewinder, the GOAT of air to air missiles, actually works. Enjoy! https://t.co/AaDFiK2PSC",
+  "links": []
+ },
+ {
+  "folder": "CNC machine ",
+  "id": "2006878172881526988",
+  "date": "2026-01-02",
+  "author": "prac_machinist",
+  "text": "Incredible work by Sigilo Cad. \nEvery cut is calculated, every measure is verified, every adjustment is intentional. https://t.co/Tg4xPCGjN8",
+  "links": []
+ },
+ {
+  "folder": "Super codes",
+  "id": "1974105605431349682",
+  "date": "2025-10-03",
+  "author": "livingdevops",
+  "text": "The Only Linux Command List You'll Need to Bookmark:\n\nDaily Heroes:\n\u2022 ps aux | grep {process} - Find that sneaky process\n\u2022 lsof -i :{port} - Who's hogging that port?\n\u2022 df -h - The classic \"we're out of space\" checker\n\u2022 netstat -tulpn - Network connection detective\n\u2022 kubectl get pods | grep -i error - K8s trouble finder\n\nLog Warriors:\n\u2022 tail -f /var/log/* - Real-time log watcher\n\u2022 journalctl -fu service-name - SystemD log stalker\n\u2022 grep -r \"error\" . - The error hunter\n\u2022 zcat access.log.gz | grep \"500\" - Compressed log ninja\n\u2022 less +F - The better tail command\n\nContainer Whisperers:\n\u2022 docker ps --format '{{.Names}} {{.Status}}' - Clean status check\n\u2022 docker stats --no-stream - Quick resource check\n\u2022 crictl logs {container} - Raw container stories\n\u2022 docker exec -it - The container backdoor\n\u2022 podman top - Process peek inside containers\n\nSystem Detectives:\n\u2022 htop - System resource storyteller\n\u2022 iostat -xz 1 - Disk performance poet\n\u2022 free -h - Memory mystery solver\n\u2022 vmstat 1 - System vital signs\n\u2022 dmesg -T | tail - Kernel's recent gossip\n\nNetwork Ninjas:\n\u2022 curl -v - HTTP conversation debugger\n\u2022 dig +short - Quick DNS lookup\n\u2022 ss -tunlp - Socket statistics simplified\n\u2022 iptables -L - Firewall rule reader\n\u2022 traceroute - Path finder\n\nFile Jugglers:\n\u2022 find . -name \"*.yaml\" -type f - YAML hunter\n\u2022 rsync -avz - Better file copier\n\u2022 tar -xvf - The unzipper (yes, we all google this)\n\u2022 ln -s - Symlink wizard\n\u2022 chmod +x - Make it executable\n\nPerformance Profilers:\n\u2022 strace -p {pid} - System call spy\n\u2022 tcpdump -i any - Network packet sniffer\n\u2022 sar -n DEV 1 - Network stats watch\n\u2022 uptime - Load average at a glance\n\u2022 top -c - Classic process viewer\n\nGit Essentials:\n\u2022 git log --oneline - History simplified\n\u2022 git reset --hard HEAD^ - The \"oops\" eraser\n\u2022 git stash - The work hider\n\u2022 git diff --cached - What's staged?\n\u2022 git blame - The \"who did this?\" resolver\n\nQuick Fixes:\n\u2022 sudo !! - Run last command with sudo\n\u2022 ctrl+r - Command history search\n\u2022 history | grep - Command time machine\n\u2022 alias - Command shortcut maker\n\u2022 watch - Command repeater",
+  "links": []
+ },
+ {
+  "folder": "Super codes",
+  "id": "1959456882701250992",
+  "date": "2025-08-24",
+  "author": "techyoutbe",
+  "text": "Cloud Services (from Different CSPs)",
+  "links": []
+ },
+ {
+  "folder": "Super codes",
+  "id": "1957054456555602417",
+  "date": "2025-08-17",
+  "author": "ChShersh",
+  "text": "Top 15 Functional Programming concepts in C++\n\n1. Lambdas\n2. HOFs (Higher-Order Functions)\n3. std::optional\n4. std::expected\n5. std::variant\n6. std::visit\n7. std::ranges\n8. Value-level pattern matching\n9. Type-level pattern matching\n10. Type-level functions\n11. Type inference\n12. Polymorphism\n13. Immutability\n14. Fold Expressions\n15. Compile-time evaluation",
+  "links": []
+ },
+ {
+  "folder": "Super codes",
+  "id": "1955298313273581925",
+  "date": "2025-08-12",
+  "author": "seonatia",
+  "text": "If I had $0 for SEO, this is what I\u2019d do:",
+  "links": []
+ },
+ {
+  "folder": "Super codes",
+  "id": "1953349984167903521",
+  "date": "2025-08-07",
+  "author": "e_opore",
+  "text": "Modern Frontend Folder Structure.\n\nGet The Frontend Blueprint today;https://t.co/dnjwwf89Vn https://t.co/YuCvxm8q8T",
+  "links": [
+   "https://codewithdhanian.gumroad.com/l/sxpyzb"
+  ]
+ },
+ {
+  "folder": "Super codes",
+  "id": "1952275886822039920",
+  "date": "2025-08-04",
+  "author": "pikuma",
+  "text": "This IOCCC winner entry (International Obfuscated C Code Contest) made me smile. The code draws the current moon phase to the console. https://t.co/l01YC8rSeE",
+  "links": []
+ },
+ {
+  "folder": "Payments issues ",
+  "id": "1921561178075209990",
+  "date": "2025-05-11",
+  "author": "marcelkargul",
+  "text": "Stripe fees are getting out of hand.\n\nThey take 2% and allow customers to literally perform chargebacks for no reason.\n\nAny alternatives? https://t.co/3nU61DHho5",
+  "links": []
+ }
+]

@@ -6,11 +6,11 @@ title: Bookmarks
 <div class="page">
   <h1 class="page-title">Bookmarks</h1>
   <p class="text-muted">
-    Everything I saved on X, clustered by what it actually is. Pulled from the bookmarks API,
-    not retyped — {{ site.data.bookmark_clusters | size }} groups, newest first inside each.
+    Everything I saved on X, grouped by the folders I keep them in. Pulled from the bookmarks
+    API, not retyped — {{ site.data.bookmark_folders | size }} folders, newest first inside each.
   </p>
 
-  {% for group in site.data.bookmark_clusters %}
+  {% for group in site.data.bookmark_folders %}
     {% assign name = group[0] %}
     {% assign items = group[1] %}
     <section class="mb-5">

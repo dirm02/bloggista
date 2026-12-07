@@ -1,0 +1,665 @@
+{
+ "Technology": [
+  {
+   "date": "2026-12-05",
+   "author": "S2SmeX",
+   "text": "Electrical Engineers, thank me later\n\nhttps://t.co/A5zsNYMeOD",
+   "links": [
+    "https://www.qsl.net/va3iul/Homebrew_RF_Circuit_Design_Ideas"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "author": "plusxbt",
+   "text": "HOLY F*CK, a full UI/UX studio in 21 free repos.\n\nFigma is optional now.\n\n21 GitHub tools for Opus 5.5, 653K+ stars, every link checked.\n\n1/ Excalidraw  Sketch flows and wireframes\nhttps://t.co/eXRnBZmGEE\n\n2/ GrapesJS  Lay out pages visually\nhttps://t.co/4hxMKuOr6N\n\n3/ Style Dictionary  Keep design tokens in sync\nhttps://t.co/anizBKbmt5\n\n4/ UnoCSS  Utility styles on demand\nhttps://t.co/S2aQX5z",
+   "links": [
+    "https://github.com/excalidraw/excalidraw",
+    "https://github.com/GrapesJS/grapesjs"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "author": "HoodieFade_",
+   "text": "HOLY F*CK, a full electronics lab in 17 repos, 100% free.\n\nType one sentence and a factory ships you the finished board.\n\n17 GitHub repos that plug straight into Claude Code:\n\n01 Hardware Design Toolkit  Idea to a device a factory can build.\nhttps://t.co/qW2a9NSQgq\n\n02 Viaduct  One sentence to an orderable board.\nhttps://t.co/crdjUreelN\n\n03 Copper  KiCad boards you can actually order.\nhttps://t",
+   "links": [
+    "https://github.com/ctresb/hardware-design-toolkit"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "author": "coolerwave",
+   "text": "THIS IS F*CKING WILD...\n\nYou can't afford a $5,500/month social media manager, so you're doing the job yourself at 2 a.m. 6 Grok bots do it for $30.\n\nSet them up once. They find what's trending, write, design and schedule. You just approve the posts over morning coffee.\n\nHere are 19 free GitHub repos that give each bot its job:\n\n[ THE MANAGER ]\n\n01 / LangGraph  wires all the bots into one workflo",
+   "links": []
+  },
+  {
+   "date": "2026-11-19",
+   "author": "painn_x",
+   "text": "FREE dual GPUs in your browser \n\nfound this and honestly can't believe it's free\n\nkaggle notebooks give you:\n- 2x nvidia t4 gpus\n- ~30gb ram\n- free storage\n\n&gt; run open source llms\n&gt; fine-tune your own models\n&gt; no gaming pc, no cloud bill\n\ntry it here: https://t.co/cDkv1RGfqq  https://t.co/p566m8QUCX https://t.co/oaCan2hI37",
+   "links": [
+    "https://kaggle.com"
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "author": "simplifyinAI",
+   "text": "damn, this is smart.\n\na 16-year-old CS student in China reportedly got 300 Grok bots running for under $0.02 per bot per week.\n\nhis estimate for running the same swarm without those changes? $4,500 a week.\n\nhe cut status checks that rarely found anything, stopped loading full chat histories and capped retries. most bots now sit idle until theres work to do.\n\nhere are the 20 GitHub repos behind th",
+   "links": []
+  },
+  {
+   "date": "2026-11-08",
+   "author": "cabbitar",
+   "text": "this is pure gold for every REA enthusiast...\n\na reverse engineering expert made a full course for complete beginners on how to reverse engineer any hardware device.\n\nshe breaks down the exact framework: \nbig picture  analysis  verify  recurse, using a random piece of hardware as the case study.\n\nshe also walks through the mindset, why almost no priors are needed, and the emotional barriers tha",
+   "links": []
+  },
+  {
+   "date": "2026-11-07",
+   "author": "Senpaisaysbye",
+   "text": "whoever made https://t.co/VM0HmDBB18 literally saved 10 years of my life",
+   "links": [
+    "https://cheat-sheets.org"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "author": "asimovinc",
+   "text": "Asimov 1 is an open-source humanoid robot you can build, train, and customize.\n\n- 1.2 m tall, 35 kg\n- 25 powered joints\n- Open hardware with off-the-shelf parts\n- Open-source SDK and simulation models\n\nAvailable as a DIY kit.\nOrder yours at https://t.co/fd0IzZKvFM https://t.co/A5OUg3AF2c",
+   "links": [
+    "https://menlo.ai/order"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "author": "PythonPr",
+   "text": "Python Cheat Sheet  https://t.co/AIPRxKv1Eg",
+   "links": []
+  },
+  {
+   "date": "2026-11-05",
+   "author": "DarkWebInformer",
+   "text": " DarkGPT is back online! \"Anonymous AI. No logs. No traces. No limits.\"\n\nDark Web: http://darkgptvje5yohv2huc3wofljva2kibojeusveqwiqhffvocgcwbprad[.]onion\n\nDread Announcement: https://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad[.]onion/post/e0e776b705a6eee94a29 https://t.co/YzEfZVTqJI",
+   "links": []
+  },
+  {
+   "date": "2026-11-04",
+   "author": "TheCyberPatron_",
+   "text": "ALL ABOUT WIRESHARK\n\n Wireshark Capture Filter\n Wireshark Coloring Rules\n Wireshark Keyboard Shortcuts \n Wireshark Http/Https Analsyis\n\nWireshark is a free, open-source network protocol analyzer used to capture, monitor, and analyze network traffic in real time. It helps cybersecurity professionals identify network issues, troubleshoot connectivity problems, detect suspicious activities, a",
+   "links": []
+  },
+  {
+   "date": "2026-11-03",
+   "author": "TerminalRootTV",
+   "text": "https://t.co/tJIUgp9cfy",
+   "links": []
+  },
+  {
+   "date": "2026-10-28",
+   "author": "Yan_xbt",
+   "text": "Hermes Agent now has a self-hosted anti-detection browser.\nyour agent browses with C++ fingerprint spoofing.\nno cloud dependency. your IP, your identity.\nsites that block headless Chrome don't block this.\n\nCamofox is a Firefox fork with native fingerprint spoofing.\nruns as a REST server on your machine.\nHermes drives it through the browser tools.\n\nwhat it adds to your agent:\n\n navigate, click, ty",
+   "links": []
+  },
+  {
+   "date": "2026-10-28",
+   "author": "HermesWatcher",
+   "text": "Memory is the one Hermes setup everyone argues about.\n\nSo here are 24 ways to give Hermes a memory, all in the official plugin catalog.\n\nCloud, fully offline, plain notes or shared across every AI you use. Pick yours.\n\nThe big names\n Hindsight\nhttps://t.co/ZZiNtzGTJ7\n Honcho\nhttps://t.co/iFq1v6y9MG\n mem0\nhttps://t.co/b2DK0lFWea\n OpenViking\nhttps://t.co/7W7qrKzePI\n Supermemory\nhttps://t.co/Pqs",
+   "links": [
+    "https://github.com/vectorize-io/hindsight"
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "author": "LiorNsnd",
+   "text": "si vous voulez vous amliorer en agentique, voici 10 vidos gratuites dIBM pour comprendre le RAG et apprendre  connecter vos agents  vos documents.\n\nles bases, un chatbot  construire, puis le RAG agentique et GraphRAG. tout est en anglais, les liens sont rangs dans lordre pour avancer :\n\n1. comprendre le RAG\nhttps://t.co/rTvm46sMEb\n\n2. comprendre les bases vectorielles\nhttps://t.co/dEuWIOLU",
+   "links": []
+  },
+  {
+   "date": "2026-10-24",
+   "author": "OrcaRouter",
+   "text": "We're open-sourcing our OrcaCyber DeepSeek V4.1 Flash 1017 (Abliterated GGUF) weights  one of the strongest uncensored/abliterated DeepSeek V4.1 weights we've tested, with virtually no capability loss.\n\n- 91.5% fewer refusals\n- 92% MMLU vs. 91% original (slight improvement)\n- Runs locally on 128GB or 256GB configurations\n\nRun it on your own infrastructure. No cloud required.\n\nCyber Tier API: http",
+   "links": []
+  },
+  {
+   "date": "2026-10-20",
+   "author": "PythonCrafted",
+   "text": "Junior devs share pandas cheatsheets without verifying data size constraints. Senior engineers avoid basic in memory dataframe pipelines for massive production workflows.\n\nWhich operations in this grid break servers first under high data traffic? https://t.co/xC3xVkzsJE",
+   "links": []
+  },
+  {
+   "date": "2026-10-09",
+   "author": "lapilovit",
+   "text": "@androidmalware2 @SAPSAN_CYBERSEC You can also check out their own homepage https://t.co/3nWSk6SeiJ",
+   "links": [
+    "https://kiisu.io"
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "author": "simplifyinAI",
+   "text": "DeepSeek Harness available on Windows and macOS!\n\na desktop ai agent where everything is a plugin, no fixed feature set.\n\n&gt; fully configurable, every tool is a plugin\n&gt; use any ai model, local or api\n\ninstall: npx @deepseek-ai/dsh web\n\nmit licensed. open source. https://t.co/pmornYZo2u",
+   "links": []
+  }
+ ],
+ "Chemistry": [
+  {
+   "date": "2026-09-23",
+   "author": "DrShimogawa",
+   "text": "I just released ReShiki v0.6.1, a free, open-source alternative to ChemDraw.\n\nChemical drawing, reinvented.\n\nBuilt in Rust for macOS, Windows, and Linux. Draw molecules, build reaction schemes, and export figures.\n\nTry it: https://t.co/CrYQ1alzHT https://t.co/A05ggUzqaR",
+   "links": [
+    "https://reshiki.com"
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "author": "jacsoljoc",
+   "text": "beautiful\nhttps://t.co/EzaCGv2HaZ",
+   "links": [
+    "https://www.nature.com/articles/s41557-026-02258-8"
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "author": "BldPharm",
+   "text": "#BLDseries  Trifluoromethyl-containing Amino Acids\n\nTrifluoromethyl-containing amino acids represent valuable building blocks in peptide and protein engineering, where fluorine incorporation can modulate a broad range of properties, including thermal stability, metabolic stability, and proteolytic resistance.\nIn addition, fluorinated amino acids can influence peptide self-assembly processes and e",
+   "links": []
+  },
+  {
+   "date": "2026-09-17",
+   "author": "SynStrategy",
+   "text": "In the DeMayo reaction, the enol of a 1,3-dicarbonyl and an alkene undergo [2+2] cycloaddition. Retro-aldol of the resulting cyclobutanol yields a 1,5-dicarbonyl.\n\nThis has been applied in the #TotalSynthesis of ()-Longifolene by Oppolzer &amp; co-workers. \nReferences in thread! https://t.co/gQN8YfZZ7l",
+   "links": []
+  },
+  {
+   "date": "2026-08-27",
+   "author": "BldPharm",
+   "text": "#BLDseries  Aldoses\n\nAldoses are monosaccharides containing an aldehyde group in their open-chain structures and represent an important class of carbohydrates. They are fundamental building blocks of oligosaccharides, polysaccharides, and numerous natural glycoconjugates.\nD-Glucose is one of the most abundant and widely distributed aldoses in nature. The aldehyde group is highly reactive and enab",
+   "links": []
+  },
+  {
+   "date": "2026-08-24",
+   "author": "BldPharm",
+   "text": "#BLDseries  2-(Difluoromethoxy)pyridines\n\n2-(Difluoromethoxy)pyridine is a valuable fluorinated heteroaromatic scaffold in medicinal chemistry. The difluoromethoxy (-OCF2) group can effectively modulate the physicochemical properties of drug candidates while the pyridine ring serves as a versatile pharmacophore widely found in bioactive molecules. As a result, this motif has attracted considerabl",
+   "links": []
+  },
+  {
+   "date": "2026-08-21",
+   "author": "BldPharm",
+   "text": " CORRECTION (republished): An earlier version of this post contained an error in the absolute configurations (R/S) of the Step 1-3 products. Huge thanks to Ramdas Borhade for catching that! The corrected structures are shown below. Apologies for the confusion, and appreciate everyone's understanding. \n\n#BLDSynthesis  From FDA-Approved Iberdomide: CRBN Ligands\nIberdomide (CC-220), marketed as Z",
+   "links": []
+  },
+  {
+   "date": "2026-08-17",
+   "author": "Jedrzej_ASCLab",
+   "text": " Our paper is out in Org. Chem. Front.!\nSelective hydroboration of alkynoate esters with ILs  unique regioselectivity and easy access to valuable organoboron compounds.\nCongrats @phu_chem &amp; @SzylingJ! \n https://t.co/UsHwNzZ4jg\n#OrganicChemistry #Catalysis #Hydroboration https://t.co/lFLU77s2dO",
+   "links": [
+    "https://doi.org/10.1039/D6QO00645K"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "author": "Boron_Chemistry",
+   "text": "Lewis Acidity and Anion-Complexation Ability of Oxo- and Phenylimino-Bridged Planar Triphenylboranes as Lithium-Ion-Conducting Solid-State Electrolytes ( @ChemEurJ ): https://t.co/zt4q3QoR67 ( @KitamotoYuichi ). https://t.co/O8u6jJyCHB",
+   "links": [
+    "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71572"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "author": "XB_ChB",
+   "text": "Chalcogen BondInduced Conformational Locking for Thermoplastic Polyurethane With Superior Puncture Force and Fracture Energy. https://t.co/qLKcqm7u3r",
+   "links": [
+    "https://onlinelibrary.wiley.com/doi/10.1002/anie.5493523?af=R"
+   ]
+  },
+  {
+   "date": "2026-08-13",
+   "author": "SynStrategy",
+   "text": "The Paal-Knorr pyrrole synthesis is a condensation reaction between a 1,4-dicarbonyl and an amine to form pyrroles.\n\nIn the #TotalSynthesis of ()-Marinopyrrole B by Clive and co-workers, the amine was added in the form of ammonium acetate.\nReferences in thread! https://t.co/FOhfX4Uv9X",
+   "links": []
+  },
+  {
+   "date": "2026-08-12",
+   "author": "SynStrategy",
+   "text": "The Kornblum oxidation uses DMSO and base to access aldehydes, ketones, and 1,2-dicarbonyls from alkyl or benzyl halides, or -halo esters.\n\nThe reaction was applied by Nicolaou and co-workers @RiceUniversity in the #TotalSynthesis of ()-Halichondrin B.\nReferences in thread! https://t.co/98SrLS1StW",
+   "links": []
+  },
+  {
+   "date": "2026-08-06",
+   "author": "rafeequemavoor",
+   "text": "@moldraw https://t.co/wwPc0PnBi3 is a free chemistry drawing tool",
+   "links": [
+    "http://Moldraw.com"
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "author": "TNakamura2021",
+   "text": "This week's journal club\nhttps://t.co/S6UvzL5coB",
+   "links": [
+    "https://doi.org/10.1021/jacs.5c17218"
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "author": "Polymer_Journal",
+   "text": "Paper by Meijia Chen, Li Song, Hengxue Xiang, Liping Zhu,\n\n Tuning stereochemistry for intrinsic photostability: Trans1,4-cyclohexanedimethanol configuration governs UVresistance in PETG copolyesters\n\n Read more:https://t.co/z7xyMkmCMu",
+   "links": [
+    "https://www.nature.com/articles/s41428-026-01225-x"
+   ]
+  },
+  {
+   "date": "2026-07-10",
+   "author": "paultsang518",
+   "text": "Pathway-divergent coupling of alkynes and cyclobutenes through enantioselective cobalt catalysis\n https://t.co/LxpEo0VQVt",
+   "links": [
+    "https://www.nature.com/articles/s41467-025-61019-2"
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "author": "ShuKobayashiLab",
+   "text": "We published \"Heterogeneous Catalysis for Dehydrative Condensation of Carboxylic Acids and Amines Bearing Basic Functionalities for Continuous-Flow Synthesis of Flecainide\" in ACS Sustain. Chem. Eng.\n@ACSSustainable \nhttps://t.co/8bNafJo92O",
+   "links": [
+    "https://pubs.acs.org/doi/10.1021/acssuschemeng.6c04766"
+   ]
+  },
+  {
+   "date": "2026-07-07",
+   "author": "ambeedinfo",
+   "text": "#  | Isothiocyanates \n\nIsothiocyanates (ITCs, RN=C=S) are an important class of organic compounds and valuable intermediates in organic synthesis, particularly for the construction of  .\n\nThe carbon atom in the -N=C=S group is highly , enabling ITCs to readily undergo    with amino, hydroxyl, carboxyl, and thiol groups. As ",
+   "links": []
+  },
+  {
+   "date": "2026-07-07",
+   "author": "mesohierarchy_e",
+   "text": "[Publication]\nOGI (C01) et al. have published their research on the programmable construction of supramolecular polymers in triolein, one of the most abundant neutral lipid components of lipid droplets, in Nature Communications.\nhttps://t.co/if3JfKdCq5",
+   "links": [
+    "https://doi.org/10.1038/s41467-026-74683-9"
+   ]
+  },
+  {
+   "date": "2026-07-07",
+   "author": "TNakamura2021",
+   "text": "This week's journal club\nhttps://t.co/olm7Kn0m4g",
+   "links": [
+    "https://doi.org/10.1021/jacs.6c06222"
+   ]
+  }
+ ],
+ "Health&beauty to research": [
+  {
+   "date": "2026-11-13",
+   "author": "dr_ericberg",
+   "text": "Heres the protocol:\n  tsp baking soda\n  tsp 3% food-grade hydrogen peroxide\n Mix into  cup of water\n\nAfter brushing with toothpaste, dip your toothbrush into the solution and gently brush, focusing on areas where tartar tends to build up.\n\nNow, for the last one",
+   "links": []
+  },
+  {
+   "date": "2026-08-05",
+   "author": "aliceisplaying",
+   "text": "irregular reminder that the world's best toothpaste exists and nobody knows about it. it has like 3x more flouride than any other toothpaste https://t.co/VX7oDadmwn",
+   "links": []
+  },
+  {
+   "date": "2026-06-25",
+   "author": "morellifit",
+   "text": "Semax is the closest thing to a limitless pill I've ever taken.\n\nIt has 40 years of safe Russian clinical use behind it. I've been using it for a few months and the cognitive benefits are insane.\n\nHere's the breakdown: (1/16) https://t.co/x0M0oWol7N",
+   "links": []
+  },
+  {
+   "date": "2026-06-11",
+   "author": "FarvingCo",
+   "text": "A bee product killed the SUPERBUG that KILLS people in hospitals. Its not honey.\n\nPropolis.\n\nMost supplements contain one or two active compounds. Propolis contains over 300.\n\nBees dont eat it. They coat every surface of the hive with it. Kills bacteria, viruses, and fungi on contact. Nothing gets in. Its the hives immune system.\n\nDuring WWII, field medics ran out of antibiotics. They packed o",
+   "links": []
+  },
+  {
+   "date": "2026-06-11",
+   "author": "505Cali2",
+   "text": "Spirulina PULLS HEAVY METALS OUT OF YOUR BRAIN AND ORGANS. IT IS THE ONLY FOOD THAT CROSSES THE BLOOD BRAIN BARRIER TO DO IT.",
+   "links": []
+  },
+  {
+   "date": "2026-06-11",
+   "author": "balselalesi",
+   "text": "Et Beni lac 380 \n\nRusya retimi \nYzde, boyunda ve bir cok yerde kan et benlerine 1 defa srmek kafi. Et Beni yal ve sert ise birka defa srmek gerekebilir. \nAmeliyatsz arsz kesin zm... https://t.co/o6kDBFsFft",
+   "links": []
+  },
+  {
+   "date": "2026-06-08",
+   "author": "FarvingCo",
+   "text": "Autopsies show ELDERLY BRAINS have 20x HIGHER aluminum levels than middle-aged ones.\n\nLong-term aluminum exposure increased Alzheimers risk by 71%  in a review of 10,567 people.\n\nYour body has NO built-in way to remove it. It only builds up.\n\nYour deodorant. Your cookware. Your tap water. Your aluminum foil. It crosses into your brain  and it stays.\n\nTheres one mineral shown to pull it out.\n\nS",
+   "links": []
+  },
+  {
+   "date": "2026-06-06",
+   "author": "Outdoctrination",
+   "text": "Wrinkles and other signs of skin aging can be reversed with an oral supplement of astaxanthin, a critical study concludes.\n\n(1/8)",
+   "links": []
+  },
+  {
+   "date": "2026-06-05",
+   "author": "FarvingCo",
+   "text": "During the Cold War the Soviets built a gel that pulls toxins out of your body after a nuclear attack.\n\nThey classified it. Then Chernobyl happened.\n\nNow its available to anyone who doesnt trust their own stomach.\n\n440 patients tested it for gut issues. Randomized. Placebo-controlled. 8 weeks.\n\n- Stool consistency improved\n- Abdominal pain dropped\n- Urgency reduced\n- Frequency normalized\n\nIts c",
+   "links": []
+  },
+  {
+   "date": "2026-05-30",
+   "author": "Outdoctrination",
+   "text": "I have seen this soap do absolutely wondrous things for people's skin.\n\n Eczema\n Dandruff\n Fungal infections\n Acne\n Dry skin\n\netc.\n\nAll of the ingredients have antifungal / antibacterial / exfoliating / skin regenerating properties.\n\nDoesn't smell fantastic but if you have persistent skin issues it would be at the top of my list.",
+   "links": []
+  },
+  {
+   "date": "2026-02-27",
+   "author": "HealthyAlfred",
+   "text": "500-1000mg activated charcoal reduces bloating in 30-60 minutes by binding gas in your digestive tract - deflating stomach when nothing else works.\n\nStomach distended after meals? Bloating so bad you look pregnant? Tried probiotics, enzymes, everything - still bloated?\n\nYour gut is producing excess gas:\n Fermentation from food (gas trapped)\n Bacteria overgrowth creating methane\n Gas cant escap",
+   "links": []
+  },
+  {
+   "date": "2026-02-25",
+   "author": "World_Insights1",
+   "text": "Medicines & Their Uses :\n\n1) Paracetamol  Pain, Fever  \n2) Amoxicillin  Bacterial Infections  \n3) Omeprazole  Acid Reflux, Ulcers  \n4) Loratadine  Allergies  \n5) Amlodipine  Hypertension  \n6) Metformin  Type 2 Diabetes  \n7) Diazepam  Anxiety, Insomnia  \n8) Atorvastatin  High Cholesterol  \n9) Ciprofloxacin  Urinary Infections  \n10) Ranitidine  Gastric Ulcers  \n11) Ibuprofen  Pain, Inflam",
+   "links": []
+  },
+  {
+   "date": "2026-01-26",
+   "author": "ShiningScience",
+   "text": " A 2024 study found that 25-30g of creatine (roughly 0.35g/kg body weight) counteracts 21 (even up to 36) hours of sleep deprivation, boosting cognitive processing speed and memory by acting as an emergency brain energy buffer. This challenges the assumption that sleep is the only way to recover brain energy, suggesting metabolic supplementation can directly replenish ATP and override fatigue-rel",
+   "links": []
+  },
+  {
+   "date": "2026-01-24",
+   "author": "felicitedurand",
+   "text": " ANALYSES DE SANG IMPORTANTES  FAIRE CHAQUE ANNE\n\n NFS (Numration formule sanguine)\nDtecte lanmie, les infections et plus encore\n\n Bilan lipidique\nSurveille le cholestrol et le risque cardiovasculaire\n\n Glycmie  jeun & HbA1c\nSuivi du diabte et du prdiabte\n\n Bilan thyrodien (TSH, T3, T4)\nvalue lquilibre hormonal\n\n Bilan hpatique\nVrifie la sant du foie\n\n Bilan rnal\nvalue ",
+   "links": []
+  },
+  {
+   "date": "2026-01-23",
+   "author": "JohnDParody",
+   "text": "Something to try if you or someone you know has cancer.\n\nTaking 5 - 10mg of methylene blue, and pointing a red light therapy device at the cancer an hour later for 20 minutes. \n\nMethylene Blue absorbs readily into Cancer, and when red light is pointed it at, methylene blue reacts and oxidizes.  This has the potential to selectively kill cancer cells, whilst also anti-viral, antibacterial, neuropro",
+   "links": []
+  },
+  {
+   "date": "2026-01-10",
+   "author": "JayCampbell333",
+   "text": "The Ultimate Peptide Cheatsheet\nBookmark this.\n\n21 years of knowledge boiled into this thread\n\n1. ENERGY & PERFORMANCE\n\n SLU-PP-332 = Exercise mimetic\n100500 mcg/day in the AM\n\n SS-31 = Mitochondrial amplifier\n250300 mcg every other day\n\n MOTS-c = Cellular energy booster\n510 mg 1x/week\n\n Tesofensine = Neuro-metabolic enhancer\n0.5 mg 1x/day\n\n Humanin = Mitochondrial protector\n\n2. IMMUNE SUP",
+   "links": []
+  },
+  {
+   "date": "2026-01-07",
+   "author": "BasedBiohacker",
+   "text": "the reason modafinil works for 8+ hours with virtually zero crash unlike the deathly doom of an amphetamine comedown is because it doesn't deplete neurotransmitter reserves \n\nit's just blocking the cleanup mechanism (reuptake) for dopamine while PRIMARILY  working through histamine/orexin\n\nwhen it wears off you're back to baseline NOT below baseline. but you'll want to sleep at that point anyways.",
+   "links": []
+  },
+  {
+   "date": "2026-01-03",
+   "author": "silvano_trotta",
+   "text": "La lactoferrine a limin la graisse du ventre en 8 semaines sans rgime.\n\n90 % des personnes souffrant de  graisse abdominale tenace  prsentent en ralit une graisse viscrale cause par des endotoxines intestinales :\n\n- Les toxines bactriennes traversent la barrire intestinale\n- Dclencher le stockage des graisses viscrales\n- Difficile  liminer par le rgime ou l'exercice (ce qui expliq",
+   "links": []
+  }
+ ],
+ "Books to read": [
+  {
+   "date": "2025-10-09",
+   "author": "ElecNotes",
+   "text": "A Guide to Superhet radio Technology - ebook\n\nThis book covers all the basic aspects of the superhet radio. The aim was to provide all the essential elements of the superheterodyne radio in one volume, explaining the background, the basic concepts and the function and operation of the different circuit blocks.\n\nAll the different areas of the superheterodyne radio are explained in an easy to unders",
+   "links": []
+  },
+  {
+   "date": "2025-09-28",
+   "author": "tetsuoai",
+   "text": "God-tier book for learning 64-bit Windows assembly. https://t.co/4OoytXnxQc",
+   "links": []
+  },
+  {
+   "date": "2025-09-26",
+   "author": "oprydai",
+   "text": "behind every projectile is science;\n\n&gt; this book breaks down the physics, design, and engineering of guns and ammunition. \n&gt; from internal to external ballistics, its a deep dive for defense engineers, researchers, and anyone serious about the mechanics of firepower https://t.co/pRCwafQJnz",
+   "links": []
+  },
+  {
+   "date": "2025-09-23",
+   "author": "oprydai",
+   "text": "robots dont just move; they obey the laws of dynamics and control.\n\n> this book breaks down the math and mechanics behind robotic motion, from modeling to advanced control strategies. \n> perfect for grad students, researchers, and engineers serious about mastering robotics at its core.",
+   "links": []
+  },
+  {
+   "date": "2025-09-21",
+   "author": "oprydai",
+   "text": "ever wanted to build a robot that actually moves on command? \n\n&gt; this book walks you through making a raspberry pipowered rover using python, linux, motors, and sensors.\n&gt; perfect for makers, students, and anyone who learns best by building. https://t.co/oSd7QjUVzh",
+   "links": []
+  },
+  {
+   "date": "2025-09-20",
+   "author": "oprydai",
+   "text": "robots dont have to be rigid. \n\n&gt; this book introduces the world of soft robotics; squishy, flexible, and safe machines you can actually build yourself. \n&gt; perfect for makers, students, and anyone curious about the future of human-friendly robots. https://t.co/DOTmj2cuzc",
+   "links": []
+  },
+  {
+   "date": "2025-09-20",
+   "author": "oprydai",
+   "text": "from mapping cities to monitoring forests, lidar is reshaping how we see the world\n\n&gt; this book dives into lidar remote sensing and its applications\n&gt; perfect for geospatial analysts, drones startups, researchers, and anyone at the intersection of tech and the environment. https://t.co/ktdsMgwI40",
+   "links": []
+  },
+  {
+   "date": "2025-09-19",
+   "author": "oprydai",
+   "text": "from antennas to signal processing.\n\n&gt; this book unpacks the fundamentals of radio systems engineering. \n&gt; perfect for ee students, comms engineers, and anyone who wants to deeply understand how modern wireless systems actually work https://t.co/KES4vS0VZI",
+   "links": []
+  },
+  {
+   "date": "2025-09-19",
+   "author": "oprydai",
+   "text": "want your projects to actually sense the world around them?\n\n&gt; this book is a hands-on guide to using sensors with arduino and raspberry pi, temperature, light, motion, and more.\n&gt; perfect for makers, students, and engineers who want to bring their creations to life. https://t.co/ofkiKqUHgh",
+   "links": []
+  },
+  {
+   "date": "2025-09-17",
+   "author": "oprydai",
+   "text": "ever wanted to set up your own electronics lab at home?\n\n&gt; this book is basically the starter guide i wish i had earlier. \n&gt; it shows you how to design your workspace, what tools you actually need, and walks you into real projects https://t.co/EgmlBZeuBr",
+   "links": []
+  },
+  {
+   "date": "2025-08-31",
+   "author": "oprydai",
+   "text": "why do chinese students consistently excel at math? \n\n&gt; this book dives into the teaching methods, cultural attitudes, and classroom practices behind it. \n&gt; a must-read for educators, parents, and anyone curious about different ways of mastering math https://t.co/aqfODDAEki",
+   "links": []
+  },
+  {
+   "date": "2025-08-06",
+   "author": "MehdiHacks",
+   "text": "A Survey on Detection, Classification, and Tracking of UAVs using Radar and Communications Systems\n\nhttps://t.co/AEdsHyFoDb",
+   "links": [
+    "https://arxiv.org/abs/2402.05909"
+   ]
+  },
+  {
+   "date": "2025-07-23",
+   "author": "s0omali",
+   "text": "@somalianalyst @PuntlandVault https://t.co/bhnUok4tIL",
+   "links": []
+  }
+ ],
+ "physique/math/LaTeX": [
+  {
+   "date": "2026-11-13",
+   "author": "TheMathFlow",
+   "text": "Seventeen Equations That Changed The World. https://t.co/0HYcjihBBw",
+   "links": []
+  },
+  {
+   "date": "2026-11-05",
+   "author": "tut_ml",
+   "text": "Learn Linear Algebra- https://t.co/179HAqCqCQ https://t.co/waYTnI6E8M",
+   "links": [
+    "https://www.mltut.com/best-linear-algebra-courses-for-data-science/"
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "author": "mathladyhazel",
+   "text": "The simplest way to visualize the set of numbers. Utterly useful diagram! https://t.co/EnbZSWJbTz",
+   "links": []
+  },
+  {
+   "date": "2026-10-17",
+   "author": "LensScientific",
+   "text": "Coordinates are labels, not distances. A one-degree change in longitude covers less ground near a pole than near the equator. The metric supplies the conversion from coordinate changes to physical lengths and angles. Even a flat plane has different metric components in Cartesian and polar coordinates, so changing components alone does not prove curvature. \n\nIn general relativity, the spacetime met",
+   "links": []
+  },
+  {
+   "date": "2026-10-17",
+   "author": "mathemetica",
+   "text": "How can one neuron slash its error by 75% with a single parameter tweak?\n\nIn this linear model, prediction is  = wx + b. Start with x=2, y=4, w=3, b=0: prediction is 6, squared loss is 2. Backpropagation via chain rule gives gradients L/w=4 and L/b=2. Learning rate 0.1 yields w=2.6, b=-0.2. New prediction is 5.0, loss drops to 0.5. This exact process, scaled to billions of connections, trains",
+   "links": []
+  },
+  {
+   "date": "2026-10-16",
+   "author": "knowl_edge01",
+   "text": "Save it before you need it. https://t.co/i7AucUTqSY",
+   "links": []
+  },
+  {
+   "date": "2026-10-15",
+   "author": "mathemetica",
+   "text": "Why do three tiny matrices control every rotation a qubit can make?\n\nPauli matrices , , _z are the unique 22 Hermitian operators with eigenvalues 1. With the identity they span all qubit density matrices, so any state sits at a point on or inside the Bloch sphere whose coordinates are the expectation values .\n\nA linear combination of the Paulis generates unitary evolution that rotates t",
+   "links": []
+  }
+ ],
+ "Super codes": [
+  {
+   "date": "2025-10-03",
+   "author": "livingdevops",
+   "text": "The Only Linux Command List You'll Need to Bookmark:\n\nDaily Heroes:\n ps aux | grep {process} - Find that sneaky process\n lsof -i :{port} - Who's hogging that port?\n df -h - The classic \"we're out of space\" checker\n netstat -tulpn - Network connection detective\n kubectl get pods | grep -i error - K8s trouble finder\n\nLog Warriors:\n tail -f /var/log/* - Real-time log watcher\n journalctl -fu se",
+   "links": []
+  },
+  {
+   "date": "2025-08-24",
+   "author": "techyoutbe",
+   "text": "Cloud Services (from Different CSPs)",
+   "links": []
+  },
+  {
+   "date": "2025-08-17",
+   "author": "ChShersh",
+   "text": "Top 15 Functional Programming concepts in C++\n\n1. Lambdas\n2. HOFs (Higher-Order Functions)\n3. std::optional\n4. std::expected\n5. std::variant\n6. std::visit\n7. std::ranges\n8. Value-level pattern matching\n9. Type-level pattern matching\n10. Type-level functions\n11. Type inference\n12. Polymorphism\n13. Immutability\n14. Fold Expressions\n15. Compile-time evaluation",
+   "links": []
+  },
+  {
+   "date": "2025-08-12",
+   "author": "seonatia",
+   "text": "If I had $0 for SEO, this is what Id do:",
+   "links": []
+  },
+  {
+   "date": "2025-08-07",
+   "author": "e_opore",
+   "text": "Modern Frontend Folder Structure.\n\nGet The Frontend Blueprint today;https://t.co/dnjwwf89Vn https://t.co/YuCvxm8q8T",
+   "links": [
+    "https://codewithdhanian.gumroad.com/l/sxpyzb"
+   ]
+  },
+  {
+   "date": "2025-08-04",
+   "author": "pikuma",
+   "text": "This IOCCC winner entry (International Obfuscated C Code Contest) made me smile. The code draws the current moon phase to the console. https://t.co/l01YC8rSeE",
+   "links": []
+  }
+ ],
+ "English": [
+  {
+   "date": "2026-11-15",
+   "author": "Bestenglishpage",
+   "text": "https://t.co/Skf1l0NXwp",
+   "links": []
+  },
+  {
+   "date": "2026-11-14",
+   "author": "grammarenglis",
+   "text": "https://t.co/qmExwAUfRR",
+   "links": []
+  },
+  {
+   "date": "2026-09-18",
+   "author": "GrammarUpdates",
+   "text": "100 Logical Fallacies Every Educated Adult Should Know https://t.co/jq5h1zBIoh",
+   "links": []
+  },
+  {
+   "date": "2026-07-23",
+   "author": "Englishgrr4u",
+   "text": "Only 1% know this word  https://t.co/lr5AxH8KYw",
+   "links": []
+  }
+ ],
+ "Stuff": [
+  {
+   "date": "2026-02-22",
+   "author": "cortegaist",
+   "text": "@AfricanHub_ I highly recommend watching Paradise: Love by Ulrich Seidl. It offers an unfiltered look at female sex tourism in Africa and the complex power dynamics behind it  https://t.co/uDJWwt8iXO",
+   "links": []
+  },
+  {
+   "date": "2025-12-27",
+   "author": "Elh_Mrr",
+   "text": "Depuis que le site EOS a saut ma vie nest plus la mme. https://t.co/owb2cEkZyv",
+   "links": []
+  },
+  {
+   "date": "2025-11-13",
+   "author": "RealAirPower1",
+   "text": "A short look inside how the AIM-9 Sidewinder, the GOAT of air to air missiles, actually works. Enjoy! https://t.co/AaDFiK2PSC",
+   "links": []
+  }
+ ],
+ "misc": [
+  {
+   "date": "2026-10-09",
+   "author": "pop_",
+   "text": "@tdualdir \nhttps://t.co/K3V4mdUxLH",
+   "links": [
+    "https://michaelhla.com/blog/machina-mirabilis.html"
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "author": "DangerousQuest",
+   "text": "Randomly mixing chemicals in an attempt to make unknown explosives with unknown properties is SUPER DANGEROUS!\n\nIf you wish to manufacture explosives, please stick to approved guides with clear instructions.\n\nLike Army Manual TM 31-210, Improvised Munitions Handbook.\n\nhttps://t.co/0kpdUNvoEZ",
+   "links": []
+  }
+ ],
+ "Europe travel": [
+  {
+   "date": "2026-05-27",
+   "author": "hrswatigupta",
+   "text": "The airline lost my bag for 72 hours.\n\nThey handed me a $50 courtesy voucher at the baggage desk and smiled like theyd done me a favor.\n\nI kept the voucher. Then I opened my laptop and used a 1999 international treaty they never mention at check-in.\n\nTotal recovered: $1,650.\n\nHere are the three legal weapons most passengers never know they have.",
+   "links": []
+  },
+  {
+   "date": "2026-03-24",
+   "author": "worldranking_",
+   "text": "https://t.co/zTSfakArpP",
+   "links": []
+  }
+ ],
+ "French": [
+  {
+   "date": "2026-09-18",
+   "author": "AnneEecke",
+   "text": "B.   J.   O.   U.   R\nCultivons nous. https://t.co/YcAajz1d00",
+   "links": []
+  }
+ ],
+ "CNC machine": [
+  {
+   "date": "2026-01-02",
+   "author": "prac_machinist",
+   "text": "Incredible work by Sigilo Cad. \nEvery cut is calculated, every measure is verified, every adjustment is intentional. https://t.co/Tg4xPCGjN8",
+   "links": []
+  }
+ ],
+ "Payments issues": [
+  {
+   "date": "2025-05-11",
+   "author": "marcelkargul",
+   "text": "Stripe fees are getting out of hand.\n\nThey take 2% and allow customers to literally perform chargebacks for no reason.\n\nAny alternatives? https://t.co/3nU61DHho5",
+   "links": []
+  }
+ ]
+}
