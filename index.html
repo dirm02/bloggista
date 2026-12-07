@@ -3,17 +3,44 @@ layout: default
 ---
 
 <div class="page">
-  <h1 class="page-title">Research</h1>
+  <h1 class="page-title">Notes, links and open-source research</h1>
   <p class="text-muted">
-    Ask for a category — “all good open source for UI/UX design” — and the answer lands
-    here as its own page, mined from the starred catalog and your own star lists.
+    A working notebook, not a magazine. Everything here is something I actually read, ran or
+    starred — {{ site.data.bookmark_folders | size }} bookmark folders, {{ site.links | size }} dated
+    link notes, and {{ site.research | size }} research pages built from my own star lists.
   </p>
+  <p class="mb-4">
+    <a class="btn btn-sm btn-outline-light me-2 mb-2" href="{{ '/bookmarks/' | relative_url }}">Bookmarks</a>
+    <a class="btn btn-sm btn-outline-light me-2 mb-2" href="{{ '/links/' | relative_url }}">Links by date</a>
+    <a class="btn btn-sm btn-outline-light me-2 mb-2" href="{{ '/about/' | relative_url }}">About</a>
+    <a class="btn btn-sm btn-outline-light mb-2" href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  </p>
+
+  <h2 class="mt-4">Bookmarks by folder</h2>
+  <p class="small text-muted mb-2">
+    {{ site.data.bookmark_folders | size }} folders — the ones I actually keep, with a local copy of
+    every image and an archived copy of every linked article.
+  </p>
+  <div class="row row-cols-2 row-cols-md-3 g-2 mb-4">
+    {% for group in site.data.bookmark_folders %}
+    {% assign name = group[0] %}
+    {% assign items = group[1] %}
+    <div class="col">
+      <a class="blog-card d-block p-2 text-decoration-none h-100"
+         href="{{ '/bookmarks/' | relative_url }}#{{ name | slugify }}">
+        <span class="small">{{ name }}</span>
+        <span class="text-muted small">· {{ items | size }}</span>
+      </a>
+    </div>
+    {% endfor %}
+  </div>
 
   {% assign studies = site.research | sort: "date" | reverse %}
   {% if studies.size > 0 %}
+  <h2 class="mt-5">Research</h2>
   <div class="row">
     {% for r in studies %}
-    <div class="col-12 col-md-6 mb-4">
+    <div class="col-12 col-md-6 mb-3">
       <a href="{{ r.url | relative_url }}" class="blog-card text-decoration-none d-block p-3">
         <h3 class="blog-card-title mb-1">{{ r.title }}</h3>
         <p class="text-muted small mb-1">
@@ -24,13 +51,11 @@ layout: default
     </div>
     {% endfor %}
   </div>
-  {% else %}
-  <p class="text-muted">No research pages yet. Ask me for one.</p>
   {% endif %}
 
   <h2 class="mt-5">Latest links</h2>
-  {% assign latest = site.links | sort: "date" | reverse %}
   <ul class="list-unstyled">
+    {% assign latest = site.links | sort: "date" | reverse %}
     {% for item in latest limit:12 %}
     <li class="mb-2">
       <a href="{{ item.url | relative_url }}">{{ item.title }}</a>

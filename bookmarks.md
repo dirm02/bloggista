@@ -14,7 +14,7 @@ title: Bookmarks
     {% assign name = group[0] %}
     {% assign items = group[1] %}
     <section class="mb-5">
-      <h2 class="mb-1">{{ name }} <span class="text-muted small">· {{ items | size }}</span></h2>
+      <h2 class="mb-1" id="{{ name | slugify }}">{{ name }} <span class="text-muted small">· {{ items | size }}</span></h2>
       <div class="row row-cols-1 row-cols-md-2 g-3">
         {% for it in items %}
         <div class="col">
