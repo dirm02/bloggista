@@ -18,15 +18,15 @@ title: Bookmarks
       <div class="row row-cols-1 row-cols-md-2 g-3">
         {% for it in items %}
         <div class="col">
-          <div class="blog-card p-3 h-100 d-flex flex-column">
-            {% if it.images.size > 0 %}
-            <a href="https://x.com/{{ it.author }}/status/{{ it.id }}" target="_blank" rel="noopener" class="d-block mb-2">
-              <img src="{{ it.images[0].src | relative_url }}" alt="{{ it.images[0].alt | default: 'post image' }}"
+          <div class="blog-card p-3 h-100 d-flex flex-column"><!-- imgs:{{ it.media_items.size }} id:{{ it.id }} -->
+            {% if it.media_items.size > 0 %}
+            <a href="https://x.com/{{ it.author }}/status/{{ it.tweet_id }}" target="_blank" rel="noopener" class="d-block mb-2">
+              <img src="{{ it.media_items[0].src | relative_url }}" alt="{{ it.media_items[0].alt | default: 'post image' }}"
                    loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;"/>
             </a>
             {% endif %}
             <p class="text-muted small mb-1">
-              {{ it.date }} · <a href="https://x.com/{{ it.author }}/status/{{ it.id }}" target="_blank" rel="noopener">@{{ it.author }}</a>
+              {{ it.date }} · <a href="https://x.com/{{ it.author }}/status/{{ it.tweet_id }}" target="_blank" rel="noopener">@{{ it.author }}</a>
             </p>
             <p class="mb-2 small">{{ it.text | truncate: 240 }}</p>
             {% if it.text.size > 240 %}
@@ -44,7 +44,7 @@ title: Bookmarks
             {% else %}
             <p class="small mb-0 text-muted">
               no external link ·
-              <a href="https://x.com/{{ it.author }}/status/{{ it.id }}" target="_blank" rel="noopener">open the post →</a>
+              <a href="https://x.com/{{ it.author }}/status/{{ it.tweet_id }}" target="_blank" rel="noopener">open the post →</a>
             </p>
             {% endif %}
           </div>
