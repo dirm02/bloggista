@@ -43,6 +43,17 @@ logo: /assets/images/freedomBanner.png
 # Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
 google_analytics: G-2248WC5DNS
 
+# GA4 measurement id used by _layouts/default.html and the ads include.
+# The property the owner reads (blog-hermes = 567645942) currently receives nothing,
+# while the site fires G-2248WC5DNS, so keep them in sync when the right stream is known.
+analytics:
+  ga4: G-2248WC5DNS
+
+# Google AdSense. Empty client = no ad script is emitted anywhere, ads.txt stays empty.
+adsense:
+  client: ""
+  auto_ads: true
+
 permalink: /:year/:month/:day/:title/
 
 collections:

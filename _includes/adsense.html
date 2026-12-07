@@ -1,0 +1,16 @@
+{% comment %}
+  Google AdSense. Renders nothing at all until site.adsense.client is set in
+  _config.yml (expected form: ca-pub-0000000000000000). Auto ads handle
+  placement; the manual slot below is for the spots you want to control.
+{% endcomment %}
+{% if site.adsense.client and site.adsense.client != "" %}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.client }}" crossorigin="anonymous"></script>
+{% if site.adsense.auto_ads %}
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "{{ site.adsense.client }}",
+    enable_page_level_ads: true
+  });
+</script>
+{% endif %}
+{% endif %}

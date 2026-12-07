@@ -2,15 +2,16 @@
 <html lang="en-us" class="h-100">
   <head>
     
-      <!-- Google tag (gtag.js) -->
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-2248WC5DNS"></script>
+      <!-- Google tag (gtag.js) - measurement id lives in _config.yml under analytics.ga4 -->
+      <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.analytics.ga4 }}"></script>
       <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
     
-        gtag('config', 'G-2248WC5DNS');
+        gtag('config', '{{ site.analytics.ga4 }}');
       </script>
+      {% include adsense.html %}
     
     <title>
       {% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{
