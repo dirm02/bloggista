@@ -7,7 +7,7 @@ title: Bookmarks
   <h1 class="page-title">Bookmarks</h1>
   <p class="text-muted">
     Everything I saved on X, grouped by the folders I keep them in — {{ site.data.bookmark_folders | size }}
-    folders. Every card links to the original post, so nothing here depends on X keeping it alive.
+    folders. Images are downloaded here rather than hotlinked, so a deleted post does not take the picture with it.
   </p>
 
   {% for group in site.data.bookmark_folders %}
@@ -19,6 +19,12 @@ title: Bookmarks
         {% for it in items %}
         <div class="col">
           <div class="blog-card p-3 h-100 d-flex flex-column">
+            {% if it.images.size > 0 %}
+            <a href="https://x.com/{{ it.author }}/status/{{ it.id }}" target="_blank" rel="noopener" class="d-block mb-2">
+              <img src="{{ it.images[0].src | relative_url }}" alt="{{ it.images[0].alt | default: 'post image' }}"
+                   loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;"/>
+            </a>
+            {% endif %}
             <p class="text-muted small mb-1">
               {{ it.date }} · <a href="https://x.com/{{ it.author }}/status/{{ it.id }}" target="_blank" rel="noopener">@{{ it.author }}</a>
             </p>
