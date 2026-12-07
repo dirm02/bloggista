@@ -36,11 +36,15 @@ title: Bookmarks
             </details>
             {% endif %}
             {% if it.links.size > 0 %}
-            <p class="small mb-0">
+            <ul class="small mb-0 ps-3">
               {% for l in it.links %}
-                <a href="{{ l }}" target="_blank" rel="noopener">{{ l | remove: 'https://' | remove: 'http://' | truncate: 48 }}</a>{% unless forloop.last %} · {% endunless %}
+                {% assign snap = site.data.bookmarks_archive[l] %}
+                <li>
+                  <a href="{{ l }}" target="_blank" rel="noopener">{{ l | remove: 'https://' | remove: 'http://' | truncate: 52 }}</a>
+                  {% if snap %}<a class="text-muted" href="{{ snap.archive }}" target="_blank" rel="noopener" title="archived copy">⧉ copy</a>{% endif %}
+                </li>
               {% endfor %}
-            </p>
+            </ul>
             {% else %}
             <p class="small mb-0 text-muted">
               no external link ·
