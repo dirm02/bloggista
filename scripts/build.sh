@@ -34,3 +34,8 @@ docker run --rm \
   bash -c 'bundle exec jekyll build'
 
 echo "built: $PWD_ABS/_site"
+
+# Guard the footer after the build: six icons, the right targets, no leftovers.
+if command -v python3 >/dev/null 2>&1; then
+  python3 scripts/check_footer.py "$PWD_ABS/_site/index.html"
+fi

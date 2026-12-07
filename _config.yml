@@ -74,13 +74,12 @@ defaults:
 
 # Includes an icon in the footer for each username you enter
 footer-links:
-  email: none
-  facebook: none
+  email: mohamad.hermes.bot@gmail.com
   github: dirm02
-  instagram: none
-  linkedin: none
+  linkedin: mohamad-dirieh-461a732ba
+  x: Larry_647
+  discord: NP6uz386r
   rss: true # leave empty or true to show RSS icon
-  twitter: none
 
 # Jekyll drops documents dated in the future by default, which silently
 # swallows any note written later in the day than the build's UTC clock.
