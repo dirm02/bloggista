@@ -11,6 +11,8 @@ Thumbnails are GitHub's own repo cards, so no screenshots and no rate limits.
 """
 import argparse
 import json
+
+from sitecfg import fix
 import os
 import re
 from datetime import datetime, timezone
@@ -53,7 +55,7 @@ def page(path, title, body, date_iso, permalink=None):
         fm += f"permalink: {permalink}\n"   # Pages serves .html as a directory otherwise
     fm += "---\n"
     with open(path, "w", encoding="utf-8") as f:
-        f.write(fm + body)
+        f.write(fix(fm) + fix(body))
 
 
 def main():

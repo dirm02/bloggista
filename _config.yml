@@ -21,8 +21,13 @@ tagline: Learn the Freedom of online knowledge. Start here. There is a better wa
 description: The only Blog you will ever need. We cut to the chase and get right to the point.
 
 # The full URL to your site. Used for sitemap, feed ids and absolute links.
-url: "https://dirm02.github.io"
-baseurl: "/bloggista"
+url: "https://larry647.online"
+baseurl: ""
+# Switched from https://dirm02.github.io + /bloggista when the custom domain went
+# live. scripts/sitecfg.py reads this value and rewrites the old /bloggista prefix
+# in generated pages, so flipping back is a two-line config edit, not a code change.
+# To revert: url "https://dirm02.github.io", baseurl "/bloggista", delete CNAME,
+# and re-run scripts/trends_pages.py + scripts/picks_pages.py.
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)

@@ -14,6 +14,8 @@ the owner asked for.
 """
 import argparse
 import json
+
+from sitecfg import fix
 import os
 import re
 from datetime import datetime
@@ -88,7 +90,7 @@ date: {date_iso}
     fm += "---\n"
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        f.write(fm + body_html)
+        f.write(fix(fm) + fix(body_html))
 
 
 def main():
