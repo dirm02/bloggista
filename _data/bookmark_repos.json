@@ -1,0 +1,133 @@
+{
+ "rio-labs/rio": {
+  "desc": "WebApps in pure Python. No JavaScript, HTML and CSS needed",
+  "topics": [
+   "app",
+   "crud-application",
+   "data-analysis",
+   "data-science",
+   "data-visualization",
+   "developer-tools",
+   "framework",
+   "gui",
+   "machine-learning",
+   "python",
+   "web"
+  ],
+  "lang": "Python",
+  "stars": 3651
+ },
+ "grapesjs/grapesjs": {
+  "desc": "Free and Open source Web Builder Framework. Next generation tool for building templates without coding",
+  "topics": [
+   "drag-and-drop",
+   "framework",
+   "no-code",
+   "nocode",
+   "page-builder",
+   "site-builder",
+   "site-generator",
+   "template-builder",
+   "ui-builder",
+   "web-builder",
+   "web-builder-framework",
+   "website-builder"
+  ],
+  "lang": "TypeScript",
+  "stars": 26495
+ },
+ "azukaar/cosmos-server": {
+  "desc": "\u2601\ufe0f The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability  (Authentication, anti-DDOS, anti-bot)",
+  "topics": [
+   "authentication",
+   "cloud",
+   "cosmos",
+   "reverse-proxy",
+   "security",
+   "self-hosted",
+   "self-hosting",
+   "selfhosted",
+   "selfhosting",
+   "server",
+   "sso"
+  ],
+  "lang": "Go",
+  "stars": 6205
+ },
+ "technitiumsoftware/dnsserver": {
+  "desc": "Technitium DNS Server",
+  "topics": [
+   "cross-platform",
+   "dhcp-server",
+   "dns",
+   "dns-client",
+   "dns-over-https",
+   "dns-over-quic",
+   "dns-over-tls",
+   "dns-over-tor",
+   "dns-server",
+   "dotnet",
+   "privacy",
+   "technitium-dns-server"
+  ],
+  "lang": "C#",
+  "stars": 10533
+ },
+ "vectorize-io/hindsight": {
+  "desc": "Hindsight: Agent Memory That Learns",
+  "topics": [
+   "agentic-ai",
+   "agents",
+   "ai-memory",
+   "memory"
+  ],
+  "lang": "Python",
+  "stars": 65255
+ },
+ "jshollaj/awesome-llm-web-ui": {
+  "desc": "A curated list of awesome Large Language Model (LLM) Web User Interfaces.",
+  "topics": [
+   "awesome",
+   "awesome-list"
+  ],
+  "lang": "",
+  "stars": 598
+ },
+ "excalidraw/excalidraw": {
+  "desc": "Virtual whiteboard for sketching hand-drawn like diagrams",
+  "topics": [
+   "canvas",
+   "collaboration",
+   "diagrams",
+   "drawing",
+   "hacktoberfest",
+   "productivity",
+   "whiteboard"
+  ],
+  "lang": "TypeScript",
+  "stars": 137011
+ },
+ "ctresb/hardware-design-toolkit": {
+  "desc": "Claude Code skills that take an idea for an electronic device to a design that is ready to build: real parts, real battery, routed KiCad board, STEP enclosure, renders, costs, certifications.",
+  "topics": [
+   "blender",
+   "build123d",
+   "claude-code",
+   "claude-code-plugin",
+   "dfm",
+   "electronics",
+   "hardware",
+   "kicad",
+   "pcb",
+   "product-design"
+  ],
+  "lang": "Python",
+  "stars": 27
+ },
+ "fsecdev/threat-intelligence-hackers-forums": {
+  "desc": "A directory of hacker forums",
+  "topics": [],
+  "lang": "",
+  "stars": 412
+ }
+}

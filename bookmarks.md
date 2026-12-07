@@ -5,19 +5,36 @@ title: Bookmarks
 
 <div class="page">
   <h1 class="page-title">Bookmarks</h1>
-  <p class="text-muted">X posts I saved because they pointed at something worth keeping. Pulled from the bookmarks API, not retyped.</p>
+  <p class="text-muted">
+    Everything I saved on X, clustered by what it actually is. Pulled from the bookmarks API,
+    not retyped — {{ site.data.bookmark_clusters | size }} groups, newest first inside each.
+  </p>
 
-  {% assign items = site.links | where: "via", "bookmark" | sort: "date" | reverse %}
-  {% if items.size > 0 %}
-  {% for item in items %}
-  <div class="link-row mb-4">
-    <p class="text-muted small mb-1">{{ item.date | date: "%b %d, %Y" }}{% if item.source %} · {{ item.source }}{% endif %}</p>
-    <h3 class="mb-1"><a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a></h3>
-    <p class="mb-1">{{ item.excerpt | strip_html | truncatewords: 30 }}</p>
-    <p class="small"><a href="{{ item.url | relative_url }}">note →</a></p>
-  </div>
+  {% for group in site.data.bookmark_clusters %}
+    {% assign name = group[0] %}
+    {% assign items = group[1] %}
+    <section class="mb-5">
+      <h2 class="mb-1">{{ name }} <span class="text-muted small">· {{ items | size }}</span></h2>
+      <div class="row row-cols-1 row-cols-md-2 g-3">
+        {% for it in items limit:6 %}
+        <div class="col">
+          <div class="blog-card p-3 h-100">
+            <p class="text-muted small mb-1">{{ it.date }} · @{{ it.author }}</p>
+            <p class="mb-2">{{ it.text | truncate: 220 }}</p>
+            {% if it.links.size > 0 %}
+            <p class="small mb-0">
+              {% for l in it.links limit:2 %}
+                <a href="{{ l }}" target="_blank" rel="noopener">{{ l | remove: 'https://' | remove: 'http://' | truncate: 52 }}</a>{% unless forloop.last %} · {% endunless %}
+              {% endfor %}
+            </p>
+            {% endif %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% if items.size > 6 %}
+      <p class="small text-muted mt-2">+ {{ items.size | minus: 6 }} more in this group</p>
+      {% endif %}
+    </section>
   {% endfor %}
-  {% else %}
-  <p class="text-muted">Nothing here yet — the X pull fills this automatically.</p>
-  {% endif %}
 </div>
