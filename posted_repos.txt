@@ -1,0 +1,5 @@
+2026-12-08	openclaw/openclaw	18	openclaw
+2026-12-08	earendil-works/pi	15	pi-agent-toolkit
+2026-12-08	Leonxlnx/taste-skill	12	taste-skill
+2026-12-08	wrong-nebula/sculta	7	sculpta-3d
+2026-12-08	pithings/unkernel	7	unkernel
