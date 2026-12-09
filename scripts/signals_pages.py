@@ -133,6 +133,8 @@ def index_page(runs: dict) -> str:
   <p class="text-muted">What the communities I trust are arguing about, pulled daily from Reddit and kept by date.
   No memes, no screenshots — risks, questions and launches, because those are the things that turn into products.</p>
   <p class="small text-muted">Newest run first. Each folder holds one day.</p>
+  <p class="mb-4"><a href="/signal/gaps/"><strong>Gaps →</strong></a>
+    <span class="text-muted small">the same posts, filtered to people asking for a tool that does not exist yet</span></p>
   {''.join(cards)}
 </div>'''
 
