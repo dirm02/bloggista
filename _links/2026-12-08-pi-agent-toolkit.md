@@ -1,6 +1,6 @@
 ---
 title: pi is an agent toolkit with the boring parts already decided
-date: "2026-12-08 19:10:00 -0500"
+date: "2026-12-08 13:00:00 -0500"
 link: "https://github.com/earendil-works/pi"
 source: curator overlap (15 curators)
 tags: [agents, llm, tooling]

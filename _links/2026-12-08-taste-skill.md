@@ -1,6 +1,6 @@
 ---
 title: taste-skill admits that your agent's UI looks like every other agent's UI
-date: "2026-12-08 19:15:00 -0500"
+date: "2026-12-08 13:00:00 -0500"
 link: "https://github.com/Leonxlnx/taste-skill"
 source: curator overlap (12 curators)
 tags: [agents, design, frontend]
