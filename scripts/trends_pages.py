@@ -28,7 +28,9 @@ def label_to_date(label):
     m = re.match(r"Trends_(\d{1,2})_([A-Za-z]{3})_(\d{2})", label)
     if not m:
         return label.replace("Trends_", "").replace("_", " ")
-    return f"{int(m.group(1))} {m.group(2).title()} 20{m.group(3)}"
+    suffix = label[m.end():].strip("-").strip()
+    base = f"{int(m.group(1))} {m.group(2).title()} 20{m.group(3)}"
+    return f"{base} · {suffix}" if suffix else base
 
 
 _MONTH_ORDER = {m: i for i, m in enumerate(
