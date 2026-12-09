@@ -18,6 +18,7 @@ import argparse
 import json
 import os
 import re
+import time
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -63,12 +64,22 @@ def key() -> str:
     return k
 
 
-def post(path: str, payload: dict) -> dict:
-    req = urllib.request.Request(API + path, data=json.dumps(payload).encode(),
-                                 headers={"Authorization": f"Bearer {key()}",
-                                          "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=90) as r:
-        return json.load(r)
+def post(path: str, payload: dict, attempts: int = 3, timeout: int = 60) -> dict:
+    """Three tries with backoff: Monid's free Reddit endpoints time out in bursts,
+    and a single timeout should not cost the day's post."""
+    last: Exception | None = None
+    for i in range(attempts):
+        req = urllib.request.Request(API + path, data=json.dumps(payload).encode(),
+                                     headers={"Authorization": f"Bearer {key()}",
+                                              "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except Exception as exc:
+            last = exc
+            if i < attempts - 1:
+                time.sleep(5 * (i + 1))
+    raise last if last else RuntimeError("post failed")
 
 
 def clean(text: str, limit: int = 300) -> str:
@@ -165,6 +176,14 @@ def main() -> int:
         except Exception:
             data = {"runs": {}}
     data.setdefault("runs", {})
+    # Never let a failed pull erase a good one: Reddit rate-limits, and an empty
+    # run silently replacing 30 real posts is worse than a stale page.
+    if len(items) < 5:
+        old = (data["runs"].get(label) or {}).get("items") or []
+        if old:
+            print(f"only {len(items)} posts fetched — keeping the {len(old)} already stored for {label}")
+            return 2
+        print(f"only {len(items)} posts fetched and nothing stored yet — writing anyway")
     data["runs"][label] = {
         "label": label,
         "date": now.date().isoformat(),
