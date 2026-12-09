@@ -50,7 +50,7 @@ def write_page(path: str, title: str, body: str, date_iso: str, permalink: str |
 def gap_block(gap: dict) -> str:
     total = gap.get("total")
     if total is None:
-        return '<div class="small text-muted">Could not check what exists (GitHub search failed).</div>'
+        return '<div class="small text-muted">Not gap-checked — daily runs only collect; the pattern comes from reading them.</div>'
     if total == 0:
         verdict = '<strong style="color:#198754">Nothing on GitHub matches this.</strong>'
     elif total < 10:
@@ -103,6 +103,14 @@ def run_page(run: dict) -> str:
   {''.join(item_card(i) for i in hot) or '<p class="text-muted">Nothing scored high today.</p>'}
   <h2 class="mt-5">Also asked <span class="small text-muted">{len(rest)}</span></h2>
   {''.join(item_card(i) for i in rest)}
+  <h2 class="mt-5">Repos today <span class="small text-muted">{len(run.get("repos") or [])}</span></h2>
+  <p class="small text-muted">Rising first, then the day's most-starred-by-curators. Same list twice is the signal:
+  a need in the asks above and a repo in this list that answers it.</p>
+  <ul class="ps-0">
+  {''.join(f'<li class="mb-2" style="list-style:none"><a href="https://github.com/{esc(r["name"] or "")}" target="_blank" rel="noopener">{esc(r["name"] or "")}</a>'
+           f' <span class="text-muted small">{esc(r.get("signal") or "")} · {r.get("curators") or 0} curators — {esc((r.get("desc") or "")[:90])}</span></li>'
+           for r in (run.get("repos") or []))}
+  </ul>
 </div>'''
     return body
 

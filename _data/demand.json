@@ -3,7 +3,7 @@
   "Demand_9_Dec_26": {
    "label": "Demand_9_Dec_26",
    "date": "2026-12-09",
-   "generated": "2026-12-09T19:05Z",
+   "generated": "2026-12-09T19:17Z",
    "subs": [
     "sysadmin",
     "msp",
@@ -13,76 +13,6 @@
     "smallbusiness"
    ],
    "items": [
-    {
-     "title": "Alternatives to terminal (RDS) server?",
-     "url": "https://www.reddit.com/r/sysadmin/comments/1xsz4r4/",
-     "likes": 0,
-     "comments": 0,
-     "sub": "r/sysadmin",
-     "score": 4.0,
-     "phrases": [
-      "wants-alternative"
-     ],
-     "terms": [
-      "terminal",
-      "rds",
-      "server"
-     ],
-     "gap": {
-      "total": 1,
-      "top": [
-       {
-        "name": "ShadowLight8/WioTerminal_Radio",
-        "stars": 3,
-        "desc": "Wio Terminal RDS Radio"
-       }
-      ]
-     },
-     "stars_match": [
-      {
-       "name": "jumpserver/jumpserver",
-       "stars": 32109,
-       "url": "https://github.com/jumpserver/jumpserver",
-       "desc": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providi"
-      },
-      {
-       "name": "thingsboard/thingsboard",
-       "stars": 22769,
-       "url": "https://github.com/thingsboard/thingsboard",
-       "desc": "All-in-one IoT Platform - Device management, data collection, processing and visualization."
-      },
-      {
-       "name": "Termix-SSH/Termix",
-       "stars": 16219,
-       "url": "https://github.com/Termix-SSH/Termix",
-       "desc": "Self-hosted, plugin-based server management."
-      }
-     ],
-     "trend_match": [],
-     "opportunity": 12.0
-    },
-    {
-     "title": "With all the recent drama surrounding Bookorbit, what are other alternatives?",
-     "url": "https://www.reddit.com/r/selfhosted/comments/1y1m0c0/",
-     "likes": 0,
-     "comments": 0,
-     "sub": "r/selfhosted",
-     "score": 4.0,
-     "phrases": [
-      "wants-alternative"
-     ],
-     "terms": [
-      "bookorbit",
-      "what"
-     ],
-     "gap": {
-      "total": 0,
-      "top": []
-     },
-     "stars_match": [],
-     "trend_match": [],
-     "opportunity": 10.0
-    },
     {
      "title": "Is there any self hosted alternative to meta muse?",
      "url": "https://www.reddit.com/r/selfhosted/comments/1xwbboj/",
@@ -99,65 +29,11 @@
       "muse"
      ],
      "gap": {
-      "total": 867,
-      "top": [
-       {
-        "name": "asgeirtj/system_prompts_leaks",
-        "stars": 74330,
-        "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, e"
-       },
-       {
-        "name": "Anil-matcha/suparagent",
-        "stars": 7286,
-        "desc": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers"
-       },
-       {
-        "name": "agentlas-ai/Agentlas-OS",
-        "stars": 1412,
-        "desc": "The Open-Source AI Agent OS inspired by OpenAI Dots, Meta Muse, OpenClaw, Hermes & Mem0. Autonomous 3-tier headhunting, "
-       }
-      ]
+      "total": null,
+      "top": []
      },
      "stars_match": [],
-     "trend_match": [],
-     "opportunity": 8.0
-    },
-    {
-     "title": "M364 alternative",
-     "url": "https://www.reddit.com/r/sysadmin/comments/1xv2g0u/",
-     "likes": 0,
-     "comments": 0,
-     "sub": "r/sysadmin",
-     "score": 4.0,
-     "phrases": [
-      "wants-alternative"
-     ],
-     "terms": [
-      "m364"
-     ],
-     "gap": {
-      "total": 12,
-      "top": [
-       {
-        "name": "bbw-tes/m364",
-        "stars": 0,
-        "desc": "Modul 364 Kompetenznachweise"
-       },
-       {
-        "name": "Shrooxie/M364",
-        "stars": 0,
-        "desc": ""
-       },
-       {
-        "name": "timmeug/M364",
-        "stars": 0,
-        "desc": ""
-       }
-      ]
-     },
-     "stars_match": [],
-     "trend_match": [],
-     "opportunity": 8.0
+     "trend_match": []
     },
     {
      "title": "Affordable, self-hosted Adobe Acrobat alternatives for a nonprofit?",
@@ -176,28 +52,11 @@
       "nonprofit"
      ],
      "gap": {
-      "total": 595,
-      "top": [
-       {
-        "name": "Dujltqzv/Some-Many-Books",
-        "stars": 27099,
-        "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　"
-       },
-       {
-        "name": "jiswordsman/mac_software",
-        "stars": 658,
-        "desc": "macos常用软件、开发工具，免费破解版；ChatGPT Plus订阅教程；Alfred5 Powerpack、Navicat Premium 17.3.1、Adobe Photoshop 26.0、Adobe Acrobat Pro、20"
-       },
-       {
-        "name": "hacksysteam/CVE-2023-21608",
-        "stars": 285,
-        "desc": "Adobe Acrobat Reader - CVE-2023-21608 - Remote Code Execution Exploit"
-       }
-      ]
+      "total": null,
+      "top": []
      },
      "stars_match": [],
      "trend_match": [],
-     "opportunity": 6.0,
      "also_asked": [
       {
        "title": "Another Adobe Acrobat Alternative Needed Post...",
@@ -221,28 +80,32 @@
       "teamviewer"
      ],
      "gap": {
-      "total": 1332,
-      "top": [
-       {
-        "name": "rustdesk/rustdesk",
-        "stars": 134265,
-        "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer."
-       },
-       {
-        "name": "uknowsec/SharpDecryptPwd",
-        "stars": 1272,
-        "desc": "对密码已保存在 Windwos 系统上的部分程序进行解析,包括：Navicat,TeamViewer,FileZilla,WinSCP,Xmangager系列产品（Xshell,Xftp)。源码：https://github.com/Row"
-       },
-       {
-        "name": "dianariyanto/virtual-display-linux",
-        "stars": 638,
-        "desc": "Create virtual display / monitor on linux OS for extended display via teamviewer or vnc server without any real Monitor "
-       }
-      ]
+      "total": null,
+      "top": []
      },
      "stars_match": [],
-     "trend_match": [],
-     "opportunity": 3.0
+     "trend_match": []
+    },
+    {
+     "title": "With all the recent drama surrounding Bookorbit, what are other alternatives?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1y1m0c0/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "bookorbit",
+      "what"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
     },
     {
      "title": "Alternative to Obsidian? Been on it for a year",
@@ -258,28 +121,11 @@
       "obsidian"
      ],
      "gap": {
-      "total": 105057,
-      "top": [
-       {
-        "name": "obsidianmd/obsidian-skills",
-        "stars": 57608,
-        "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
-       },
-       {
-        "name": "Molunerfinn/PicGo",
-        "stars": 27558,
-        "desc": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosti"
-       },
-       {
-        "name": "obsidianmd/obsidian-releases",
-        "stars": 24055,
-        "desc": "Community plugins list, theme list, and releases of Obsidian."
-       }
-      ]
+      "total": null,
+      "top": []
      },
      "stars_match": [],
-     "trend_match": [],
-     "opportunity": 0.0
+     "trend_match": []
     },
     {
      "title": "FTP alternatives",
@@ -295,28 +141,175 @@
       "ftp"
      ],
      "gap": {
-      "total": 40908,
-      "top": [
-       {
-        "name": "9001/copyparty",
-        "stars": 47587,
-        "desc": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbn"
-       },
-       {
-        "name": "curl/curl",
-        "stars": 43871,
-        "desc": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS"
-       },
-       {
-        "name": "aria2/aria2",
-        "stars": 43769,
-        "desc": "aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It suppo"
-       }
-      ]
+      "total": null,
+      "top": []
      },
      "stars_match": [],
-     "trend_match": [],
-     "opportunity": 0.0
+     "trend_match": []
+    },
+    {
+     "title": "M364 alternative",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xv2g0u/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "m364"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Alternatives to terminal (RDS) server?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xsz4r4/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "terminal",
+      "rds",
+      "server"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    }
+   ],
+   "repos": [
+    {
+     "name": "patch-gg/pixelfx",
+     "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "RoutineMiku/apkstart",
+     "desc": "Windows APK QEMU",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "Lee-xeo/Claude-Cage",
+     "desc": "Cage Claude",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "storytold/filmcraft",
+     "desc": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "zortos293/Lichii",
+     "desc": "VERY experimental Nintendo Switch 2 emulator",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "anhao/ai-pose-gallery-zh",
+     "desc": "AI 1439 / 2878 /",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "storytold/lightcraft",
+     "desc": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "jub0t/Concat",
+     "desc": "The open-source CapCut alternative.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "yihui-dev/awesome-opus5-5-videos",
+     "desc": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "robbietilton/Compositor",
+     "desc": "The Photoshop alternative for Mac",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "valentderah/totk-pc-recomp",
+     "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "Koimsurai/Arke",
+     "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "shihabal3amri/DiPlay",
+     "desc": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "Ray-lea/Argus",
+     "desc": "Windows A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "expo/exact",
+     "desc": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "openfilm/openfilm",
+     "desc": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "google/artemis",
+     "desc": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity,",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "Eglantine-Community/Eglantine",
+     "desc": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "microsoft/TokenEconomizer",
+     "desc": "Experience-Driven Black-Box Cost Control for Coding Agents",
+     "curators": 0,
+     "signal": "rising"
+    },
+    {
+     "name": "Jakeschincariol/instagram-agent-skill",
+     "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+     "curators": 0,
+     "signal": "rising"
     }
    ]
   }

@@ -237,7 +237,9 @@ def match_trending(terms: list[str], trends: list[dict], limit: int = 2) -> list
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--label", default="")
-    ap.add_argument("--max-checks", type=int, default=14, help="how many needs to gap-check against GitHub")
+    ap.add_argument("--max-checks", type=int, default=14)
+    ap.add_argument("--gap-check", action="store_true",
+                    help="hit GitHub search per need — off by default; the pattern comes from reading the list daily, not from scoring it")
     a = ap.parse_args()
 
     now = datetime.now(timezone.utc)
@@ -266,6 +268,10 @@ def main() -> int:
     print(f"\n{len(candidates)} posts phrased as a need")
 
     for i, c in enumerate(candidates[: a.max_checks], 1):
+        if not a.gap_check:
+            c["gap"] = {"total": None, "top": []}
+            c["stars_match"], c["trend_match"] = [], []
+            continue
         c["gap"] = gh_search(c["terms"])
         c["stars_match"] = match_stars(c["terms"], stars)
         c["trend_match"] = match_trending(c["terms"], trends)
@@ -288,7 +294,10 @@ def main() -> int:
         print(f"  [{i}/{min(len(candidates), a.max_checks)}] {c['title'][:52]!r} "
               f"gap={total} stars={len(c['stars_match'])} opp={c['opportunity']}")
 
-    candidates.sort(key=lambda c: c.get("opportunity", c["score"]), reverse=True)
+    if not a.gap_check:
+        candidates.sort(key=lambda c: c["score"], reverse=True)
+    else:
+        candidates.sort(key=lambda c: c.get("opportunity", c["score"]), reverse=True)
 
     # Two threads asking the same thing is one opportunity, not two.
     merged: list[dict] = []
@@ -313,13 +322,17 @@ def main() -> int:
         "label": label, "date": now.date().isoformat(),
         "generated": now.strftime("%Y-%m-%dT%H:%MZ"),
         "subs": SUBS, "items": candidates[:40],
+        "repos": sorted(({"name": r.get("repo"), "desc": r.get("desc"),
+                          "curators": r.get("curators"), "signal": r.get("signal") or "overlap"}
+                         for r in trends),
+                        key=lambda r: (r["signal"] != "rising", -(r["curators"] or 0)))[:20],
     }
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
 
     print(f"\n{label}: {len(candidates[:40])} needs kept")
     for c in candidates[:5]:
-        print(f"  {c['opportunity']:>5}  {c['sub']:<18} {c['title'][:60]}")
+        print(f"  {c.get('opportunity', c['score']):>5}  {c['sub']:<18} {c['title'][:60]}")
     print(f"written: {DATA}")
     return 0
 

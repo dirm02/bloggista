@@ -54,6 +54,7 @@ def main():
             "curators": r.get("curator_count") or 0,
             "stars": r.get("stars_github") or 0,
             "thumb": f"https://opengraph.githubassets.com/1/{full}",
+            "signal": r.get("signal") or "overlap",
         })
 
     payload = {
