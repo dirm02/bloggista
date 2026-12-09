@@ -3,7 +3,7 @@
   "Signal_9_Dec_26": {
    "label": "Signal_9_Dec_26",
    "date": "2026-12-09",
-   "generated": "2026-12-09T06:17Z",
+   "generated": "2026-12-09T15:52Z",
    "items": [
     {
      "sub": "r/homelab",
@@ -360,21 +360,21 @@
      "score": 2229
     }
    ],
-   "themes": {
-    "hardware": 3,
-    "security": 3,
-    "self-host": 2,
-    "local-llm": 2,
-    "money": 2,
-    "cost": 1
-   },
+   "themes": {},
    "subs": [
     "r/selfhosted",
     "r/homelab",
     "r/LocalLLaMA",
     "r/SideProject",
     "r/devops"
-   ]
+   ],
+   "providers": {
+    "selfhosted": "sft",
+    "homelab": "sft",
+    "LocalLLaMA": "sft",
+    "SideProject": "sft",
+    "devops": "sft"
+   }
   }
  }
 }

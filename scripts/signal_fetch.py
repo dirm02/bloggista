@@ -208,6 +208,15 @@ def main() -> int:
         except Exception:
             data = {"runs": {}}
     data.setdefault("runs", {})
+    # Merge with what is already stored for this label instead of replacing it:
+    # a partial pull then adds posts rather than shrinking the day's page.
+    prev_items = (data["runs"].get(label) or {}).get("items") or []
+    if prev_items:
+        by_url = {it.get("url"): it for it in items}
+        for old in prev_items:
+            by_url.setdefault(old.get("url"), old)
+        items = sorted(by_url.values(), key=lambda it: it.get("score", 0), reverse=True)
+        print(f"merged with {len(prev_items)} stored posts -> {len(items)} unique")
     # Never let a failed pull erase a good one: Reddit rate-limits, and an empty
     # run silently replacing 30 real posts is worse than a stale page.
     if len(items) < 5:
