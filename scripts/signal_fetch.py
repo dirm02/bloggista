@@ -112,15 +112,47 @@ def themes_of(text: str) -> list[str]:
     return [name for name, rx in THEMES.items() if re.search(rx, low)]
 
 
-def fetch_sub(sub: str, limit: int = 25) -> list[dict]:
-    try:
-        res = post("/run", {"provider": "sft", "endpoint": "/free/reddit/subreddit-posts",
-                            "input": {"body": {"subreddit": sub, "sort": "top", "limit": limit}}})
-    except Exception as exc:
-        print(f"  {sub}: fetch failed ({type(exc).__name__})")
-        return []
+def normalise(provider: str, res: dict) -> list[dict]:
+    """Every Reddit provider names the same fields differently."""
     out = (res.get("output") or {})
-    return out.get("posts") or []
+    if provider == "anyapi":
+        raw = ((out.get("data") or {}).get("posts")) or []
+        return [{"title": p.get("title"), "url": p.get("permalink") or p.get("url"),
+                 "likes": p.get("score") or 0, "comments": p.get("numComments") or 0,
+                 "postedAt": p.get("createdUtc")} for p in raw]
+    raw = out.get("posts") or []
+    return [{"title": p.get("title"), "url": p.get("url") or p.get("permalink"),
+             "likes": p.get("score") or p.get("ups") or 0,
+             "comments": p.get("num_comments") or p.get("numComments") or 0,
+             "postedAt": p.get("created_utc") or p.get("postedAt")} for p in raw]
+
+
+# Free first, then the cheapest paid ones. Reddit providers go down in bursts —
+# sft's free endpoints sat at 90 s timeouts for an hour on 9 Dec — and a
+# fallback that costs $0.0003 beats publishing an empty page.
+PROVIDERS = [
+    ("sft", "/free/reddit/subreddit-posts", {"subreddit": None, "sort": "top", "limit": 25}),
+    ("anyapi", "/reddit.subreddit_search", {"subreddit": None, "sort": "top", "timeframe": "week"}),
+    ("scrapecreators", "/reddit/subreddit-posts", {"subreddit": None, "sort": "top", "timeframe": "week"}),
+]
+SERVED_BY: dict[str, str] = {}
+
+
+def fetch_sub(sub: str, limit: int = 25) -> list[dict]:
+    for provider, endpoint, body_tpl in PROVIDERS:
+        body = dict(body_tpl)
+        body["subreddit"] = sub
+        try:
+            res = post("/run", {"provider": provider, "endpoint": endpoint, "input": {"body": body}})
+        except Exception as exc:
+            print(f"  {sub}: {provider} failed ({type(exc).__name__})")
+            continue
+        posts = normalise(provider, res)
+        if posts:
+            SERVED_BY[sub] = provider
+            return posts
+        print(f"  {sub}: {provider} returned nothing")
+    return []
 
 
 def main() -> int:
@@ -191,6 +223,7 @@ def main() -> int:
         "items": items[:60],
         "themes": dict(sorted(theme_counts.items(), key=lambda kv: -kv[1])),
         "subs": [s[1] for s in SUBS],
+        "providers": dict(SERVED_BY),
     }
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
