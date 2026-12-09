@@ -1,5 +1,7 @@
 - name: Home
   link: /
+- name: Signal
+  link: /signal/
 - name: Bookmarks
   link: /bookmarks/
 - name: Links
