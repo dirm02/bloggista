@@ -1,5 +1,5 @@
 {
- "generated": "repo_data_20261209_044315.json",
+ "generated": "repo_data_20261209_110144.json",
  "run": "oss_12-09-26_overlap-v2",
  "count": 100,
  "items": [
@@ -8,7 +8,7 @@
    "url": "https://github.com/tauri-apps/tauri",
    "desc": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
    "curators": 12,
-   "stars": 113668,
+   "stars": 113682,
    "thumb": "https://opengraph.githubassets.com/1/tauri-apps/tauri"
   },
   {
@@ -16,7 +16,7 @@
    "url": "https://github.com/jundot/omlx",
    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon managed from the macOS menu bar",
    "curators": 11,
-   "stars": 25185,
+   "stars": 25219,
    "thumb": "https://opengraph.githubassets.com/1/jundot/omlx"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://github.com/google-gemini/gemini-cli",
    "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
    "curators": 10,
-   "stars": 109797,
+   "stars": 109811,
    "thumb": "https://opengraph.githubassets.com/1/google-gemini/gemini-cli"
   },
   {
@@ -32,7 +32,7 @@
    "url": "https://github.com/emilkowalski/skills",
    "desc": "Skills for Designers and Engineers.",
    "curators": 8,
-   "stars": 63888,
+   "stars": 63967,
    "thumb": "https://opengraph.githubassets.com/1/emilkowalski/skills"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://github.com/localsend/localsend",
    "desc": "An open-source cross-platform alternative to AirDrop",
    "curators": 8,
-   "stars": 102936,
+   "stars": 102989,
    "thumb": "https://opengraph.githubassets.com/1/localsend/localsend"
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://github.com/cjpais/Handy",
    "desc": "A free, open source, and extensible speech-to-text application that works completely offline.",
    "curators": 8,
-   "stars": 41853,
+   "stars": 41892,
    "thumb": "https://opengraph.githubassets.com/1/cjpais/Handy"
   },
   {
@@ -56,7 +56,7 @@
    "url": "https://github.com/router-for-me/CLIProxyAPI",
    "desc": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Serie",
    "curators": 8,
-   "stars": 60314,
+   "stars": 60340,
    "thumb": "https://opengraph.githubassets.com/1/router-for-me/CLIProxyAPI"
   },
   {
@@ -64,7 +64,7 @@
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
    "curators": 8,
-   "stars": 69774,
+   "stars": 69780,
    "thumb": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice"
   },
   {
@@ -72,7 +72,7 @@
    "url": "https://github.com/karpathy/nanochat",
    "desc": "The best ChatGPT that $100 can buy.",
    "curators": 8,
-   "stars": 61207,
+   "stars": 61213,
    "thumb": "https://opengraph.githubassets.com/1/karpathy/nanochat"
   },
   {
@@ -80,7 +80,7 @@
    "url": "https://github.com/rustdesk/rustdesk",
    "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
    "curators": 7,
-   "stars": 134137,
+   "stars": 134205,
    "thumb": "https://opengraph.githubassets.com/1/rustdesk/rustdesk"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://github.com/google-research/timesfm",
    "desc": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
    "curators": 7,
-   "stars": 36088,
+   "stars": 36095,
    "thumb": "https://opengraph.githubassets.com/1/google-research/timesfm"
   },
   {
@@ -96,7 +96,7 @@
    "url": "https://github.com/headroomlabs-ai/headroom",
    "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
    "curators": 7,
-   "stars": 81766,
+   "stars": 81781,
    "thumb": "https://opengraph.githubassets.com/1/headroomlabs-ai/headroom"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://github.com/block/buzz",
    "desc": "A hive mind communication platform",
    "curators": 7,
-   "stars": 38011,
+   "stars": 38019,
    "thumb": "https://opengraph.githubassets.com/1/block/buzz"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://github.com/meta/astryx",
    "desc": "An open source design system that's fully customizable and agent ready",
    "curators": 7,
-   "stars": 35606,
+   "stars": 35664,
    "thumb": "https://opengraph.githubassets.com/1/meta/astryx"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://github.com/Nutlope/hallmark",
    "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "curators": 7,
-   "stars": 68673,
+   "stars": 68757,
    "thumb": "https://opengraph.githubassets.com/1/Nutlope/hallmark"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://github.com/abhigyanpatwari/GitNexus",
    "desc": "GitNexus: The Zero-Server Code Intelligence Engine",
    "curators": 7,
-   "stars": 49109,
+   "stars": 49113,
    "thumb": "https://opengraph.githubassets.com/1/abhigyanpatwari/GitNexus"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://github.com/thedotmack/claude-mem",
    "desc": "Persistent Context Across Sessions for Every Agent Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude",
    "curators": 7,
-   "stars": 122277,
+   "stars": 122300,
    "thumb": "https://opengraph.githubassets.com/1/thedotmack/claude-mem"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://github.com/Egonex-AI/Understand-Anything",
    "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI,",
    "curators": 7,
-   "stars": 95923,
+   "stars": 95963,
    "thumb": "https://opengraph.githubassets.com/1/Egonex-AI/Understand-Anything"
   },
   {
@@ -152,7 +152,7 @@
    "url": "https://github.com/fastapi/fastapi",
    "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
    "curators": 7,
-   "stars": 105373,
+   "stars": 105379,
    "thumb": "https://opengraph.githubassets.com/1/fastapi/fastapi"
   },
   {
@@ -160,7 +160,7 @@
    "url": "https://github.com/thesysdev/openui",
    "desc": "The Open Standard for Generative UI",
    "curators": 6,
-   "stars": 21693,
+   "stars": 21885,
    "thumb": "https://opengraph.githubassets.com/1/thesysdev/openui"
   },
   {
@@ -168,7 +168,7 @@
    "url": "https://github.com/Infisical/infisical",
    "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
    "curators": 6,
-   "stars": 33410,
+   "stars": 33450,
    "thumb": "https://opengraph.githubassets.com/1/Infisical/infisical"
   },
   {
@@ -176,7 +176,7 @@
    "url": "https://github.com/jingyaogong/minimind",
    "desc": "0 64M Train your own 64M LLM from scratch in 2 hours.",
    "curators": 6,
-   "stars": 76152,
+   "stars": 76209,
    "thumb": "https://opengraph.githubassets.com/1/jingyaogong/minimind"
   },
   {
@@ -184,7 +184,7 @@
    "url": "https://github.com/readest/readest",
    "desc": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
    "curators": 6,
-   "stars": 27146,
+   "stars": 27155,
    "thumb": "https://opengraph.githubassets.com/1/readest/readest"
   },
   {
@@ -192,7 +192,7 @@
    "url": "https://github.com/multica-ai/multica",
    "desc": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
    "curators": 6,
-   "stars": 59630,
+   "stars": 59796,
    "thumb": "https://opengraph.githubassets.com/1/multica-ai/multica"
   },
   {
@@ -200,7 +200,7 @@
    "url": "https://github.com/gitroomhq/postiz-app",
    "desc": "The ultimate agentic social media scheduling tool",
    "curators": 6,
-   "stars": 43360,
+   "stars": 43384,
    "thumb": "https://opengraph.githubassets.com/1/gitroomhq/postiz-app"
   },
   {
@@ -208,7 +208,7 @@
    "url": "https://github.com/vercel-labs/agent-browser",
    "desc": "Browser automation CLI for AI agents",
    "curators": 6,
-   "stars": 55909,
+   "stars": 55939,
    "thumb": "https://opengraph.githubassets.com/1/vercel-labs/agent-browser"
   },
   {
@@ -216,7 +216,7 @@
    "url": "https://github.com/superdesigndev/treg",
    "desc": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
    "curators": 6,
-   "stars": 10565,
+   "stars": 10569,
    "thumb": "https://opengraph.githubassets.com/1/superdesigndev/treg"
   },
   {
@@ -224,7 +224,7 @@
    "url": "https://github.com/restic/restic",
    "desc": "Fast, secure, efficient backup program",
    "curators": 6,
-   "stars": 37831,
+   "stars": 37836,
    "thumb": "https://opengraph.githubassets.com/1/restic/restic"
   },
   {
@@ -232,7 +232,7 @@
    "url": "https://github.com/abi/screenshot-to-code",
    "desc": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
    "curators": 6,
-   "stars": 81674,
+   "stars": 81691,
    "thumb": "https://opengraph.githubassets.com/1/abi/screenshot-to-code"
   },
   {
@@ -240,7 +240,7 @@
    "url": "https://github.com/vorssaint/vorssaint-utils",
    "desc": "Free and open-source macOS menu bar toolkit.",
    "curators": 6,
-   "stars": 38169,
+   "stars": 38213,
    "thumb": "https://opengraph.githubassets.com/1/vorssaint/vorssaint-utils"
   },
   {
@@ -248,7 +248,7 @@
    "url": "https://github.com/bendlang/bend",
    "desc": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
    "curators": 6,
-   "stars": 26251,
+   "stars": 26257,
    "thumb": "https://opengraph.githubassets.com/1/bendlang/bend"
   },
   {
@@ -256,7 +256,7 @@
    "url": "https://github.com/imputnet/helium",
    "desc": "Private, fast, and honest web browser",
    "curators": 6,
-   "stars": 23483,
+   "stars": 23492,
    "thumb": "https://opengraph.githubassets.com/1/imputnet/helium"
   },
   {
@@ -264,7 +264,7 @@
    "url": "https://github.com/ParadevAI/Paradev",
    "desc": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
    "curators": 6,
-   "stars": 17313,
+   "stars": 17325,
    "thumb": "https://opengraph.githubassets.com/1/ParadevAI/Paradev"
   },
   {
@@ -272,7 +272,7 @@
    "url": "https://github.com/soxoj/maigret",
    "desc": "Collect a dossier on a person by username from 6K websites",
    "curators": 6,
-   "stars": 41728,
+   "stars": 41734,
    "thumb": "https://opengraph.githubassets.com/1/soxoj/maigret"
   },
   {
@@ -280,7 +280,7 @@
    "url": "https://github.com/emilk/egui",
    "desc": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native",
    "curators": 6,
-   "stars": 32736,
+   "stars": 32741,
    "thumb": "https://opengraph.githubassets.com/1/emilk/egui"
   },
   {
@@ -288,7 +288,7 @@
    "url": "https://github.com/altic-dev/FluidVoice",
    "desc": "Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight! Android, Linux waitlist open! A local Wispr Flow alternative. Follow https://x",
    "curators": 6,
-   "stars": 13514,
+   "stars": 13519,
    "thumb": "https://opengraph.githubassets.com/1/altic-dev/FluidVoice"
   },
   {
@@ -296,7 +296,7 @@
    "url": "https://github.com/SnapDrop/snapdrop",
    "desc": "A Progressive Web App for local file sharing",
    "curators": 6,
-   "stars": 19706,
+   "stars": 19707,
    "thumb": "https://opengraph.githubassets.com/1/SnapDrop/snapdrop"
   },
   {
@@ -304,7 +304,7 @@
    "url": "https://github.com/makeplane/plane",
    "desc": "Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
    "curators": 6,
-   "stars": 63985,
+   "stars": 64002,
    "thumb": "https://opengraph.githubassets.com/1/makeplane/plane"
   },
   {
@@ -312,7 +312,7 @@
    "url": "https://github.com/langchain-ai/openwiki",
    "desc": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
    "curators": 6,
-   "stars": 18303,
+   "stars": 18306,
    "thumb": "https://opengraph.githubassets.com/1/langchain-ai/openwiki"
   },
   {
@@ -320,7 +320,7 @@
    "url": "https://github.com/floci-io/floci",
    "desc": "Light, fluffy, and always free - The AWS Local Emulator alternative",
    "curators": 6,
-   "stars": 32412,
+   "stars": 32420,
    "thumb": "https://opengraph.githubassets.com/1/floci-io/floci"
   },
   {
@@ -328,7 +328,7 @@
    "url": "https://github.com/tiagozip/cap",
    "desc": "The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.",
    "curators": 6,
-   "stars": 8654,
+   "stars": 8657,
    "thumb": "https://opengraph.githubassets.com/1/tiagozip/cap"
   },
   {
@@ -336,7 +336,7 @@
    "url": "https://github.com/ruvnet/RuView",
    "desc": "RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection all without a single pixel of video.",
    "curators": 6,
-   "stars": 106585,
+   "stars": 106607,
    "thumb": "https://opengraph.githubassets.com/1/ruvnet/RuView"
   },
   {
@@ -344,7 +344,7 @@
    "url": "https://github.com/expo/expo",
    "desc": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
    "curators": 6,
-   "stars": 54081,
+   "stars": 54086,
    "thumb": "https://opengraph.githubassets.com/1/expo/expo"
   },
   {
@@ -352,7 +352,7 @@
    "url": "https://github.com/ai-job-search-dev/ai-job-search",
    "desc": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
    "curators": 6,
-   "stars": 75126,
+   "stars": 75171,
    "thumb": "https://opengraph.githubassets.com/1/ai-job-search-dev/ai-job-search"
   },
   {
@@ -360,7 +360,7 @@
    "url": "https://github.com/HKUDS/CLI-Anything",
    "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "curators": 6,
-   "stars": 72040,
+   "stars": 72117,
    "thumb": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything"
   },
   {
@@ -368,7 +368,7 @@
    "url": "https://github.com/vercel-labs/agent-skills",
    "desc": "Vercel's official collection of agent skills",
    "curators": 6,
-   "stars": 35685,
+   "stars": 35700,
    "thumb": "https://opengraph.githubassets.com/1/vercel-labs/agent-skills"
   },
   {
@@ -376,7 +376,7 @@
    "url": "https://github.com/anthropics/skills",
    "desc": "Public repository for Agent Skills",
    "curators": 6,
-   "stars": 206003,
+   "stars": 206144,
    "thumb": "https://opengraph.githubassets.com/1/anthropics/skills"
   },
   {
@@ -384,7 +384,7 @@
    "url": "https://github.com/OpenMontageInc/OpenMontage",
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video produc",
    "curators": 6,
-   "stars": 86445,
+   "stars": 86530,
    "thumb": "https://opengraph.githubassets.com/1/OpenMontageInc/OpenMontage"
   },
   {
@@ -392,7 +392,7 @@
    "url": "https://github.com/magnitudedev/magnitude",
    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "curators": 5,
-   "stars": 13416,
+   "stars": 13918,
    "thumb": "https://opengraph.githubassets.com/1/magnitudedev/magnitude"
   },
   {
@@ -400,7 +400,7 @@
    "url": "https://github.com/amosblomqvist/learnharness",
    "desc": "Agent harness for learning difficult things.",
    "curators": 5,
-   "stars": 16871,
+   "stars": 16946,
    "thumb": "https://opengraph.githubassets.com/1/amosblomqvist/learnharness"
   },
   {
@@ -408,7 +408,7 @@
    "url": "https://github.com/anomalyco/hex",
    "desc": "Local voice dictation for mac, windows and linux",
    "curators": 5,
-   "stars": 10047,
+   "stars": 10072,
    "thumb": "https://opengraph.githubassets.com/1/anomalyco/hex"
   },
   {
@@ -416,7 +416,7 @@
    "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
    "desc": "A collection of remote MCP servers.",
    "curators": 5,
-   "stars": 5239,
+   "stars": 5260,
    "thumb": "https://opengraph.githubassets.com/1/punkpeye/awesome-remote-mcp-servers"
   },
   {
@@ -424,7 +424,7 @@
    "url": "https://github.com/vercel-labs/agent-desktop",
    "desc": "Computer use CLI for AI agents",
    "curators": 5,
-   "stars": 28542,
+   "stars": 28592,
    "thumb": "https://opengraph.githubassets.com/1/vercel-labs/agent-desktop"
   },
   {
@@ -432,7 +432,7 @@
    "url": "https://github.com/NationalSecurityAgency/ghidra",
    "desc": "Ghidra is a software reverse engineering (SRE) framework",
    "curators": 5,
-   "stars": 102519,
+   "stars": 102550,
    "thumb": "https://opengraph.githubassets.com/1/NationalSecurityAgency/ghidra"
   },
   {
@@ -440,7 +440,7 @@
    "url": "https://github.com/rustfs/rustfs",
    "desc": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
    "curators": 5,
-   "stars": 37066,
+   "stars": 37077,
    "thumb": "https://opengraph.githubassets.com/1/rustfs/rustfs"
   },
   {
@@ -448,7 +448,7 @@
    "url": "https://github.com/Robbyant/lingbot-map",
    "desc": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
    "curators": 5,
-   "stars": 19592,
+   "stars": 19595,
    "thumb": "https://opengraph.githubassets.com/1/Robbyant/lingbot-map"
   },
   {
@@ -456,7 +456,7 @@
    "url": "https://github.com/skylot/jadx",
    "desc": "Dex to Java decompiler",
    "curators": 5,
-   "stars": 52257,
+   "stars": 52264,
    "thumb": "https://opengraph.githubassets.com/1/skylot/jadx"
   },
   {
@@ -464,7 +464,7 @@
    "url": "https://github.com/Droid-Deck/DroidDeck",
    "desc": "DroidDeck brings the SteamOS experience to Android",
    "curators": 5,
-   "stars": 24009,
+   "stars": 24059,
    "thumb": "https://opengraph.githubassets.com/1/Droid-Deck/DroidDeck"
   },
   {
@@ -472,7 +472,7 @@
    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
    "desc": "817 structured cybersecurity skills for AI agents Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) agentskills.io standard Works with Claud",
    "curators": 5,
-   "stars": 37307,
+   "stars": 37315,
    "thumb": "https://opengraph.githubassets.com/1/mukul975/Anthropic-Cybersecurity-Skills"
   },
   {
@@ -488,7 +488,7 @@
    "url": "https://github.com/fosrl/pangolin",
    "desc": "Open-source reverse proxy and VPN replacement built on WireGuard. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.",
    "curators": 5,
-   "stars": 24174,
+   "stars": 24180,
    "thumb": "https://opengraph.githubassets.com/1/fosrl/pangolin"
   },
   {
@@ -496,7 +496,7 @@
    "url": "https://github.com/anthropics/knowledge-work-plugins",
    "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
    "curators": 5,
-   "stars": 37755,
+   "stars": 37765,
    "thumb": "https://opengraph.githubassets.com/1/anthropics/knowledge-work-plugins"
   },
   {
@@ -504,7 +504,7 @@
    "url": "https://github.com/MobAI-App/simslim",
    "desc": "Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need",
    "curators": 5,
-   "stars": 4718,
+   "stars": 4736,
    "thumb": "https://opengraph.githubassets.com/1/MobAI-App/simslim"
   },
   {
@@ -512,7 +512,7 @@
    "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
    "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
    "curators": 5,
-   "stars": 264646,
+   "stars": 264706,
    "thumb": "https://opengraph.githubassets.com/1/trimstray/the-book-of-secret-knowledge"
   },
   {
@@ -520,7 +520,7 @@
    "url": "https://github.com/RocketChat/Rocket.Chat",
    "desc": "Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government.",
    "curators": 5,
-   "stars": 46648,
+   "stars": 46645,
    "thumb": "https://opengraph.githubassets.com/1/RocketChat/Rocket.Chat"
   },
   {
@@ -528,7 +528,7 @@
    "url": "https://github.com/pollen-robotics/microduck",
    "desc": "A Tiny biped duck robot",
    "curators": 5,
-   "stars": 14365,
+   "stars": 14372,
    "thumb": "https://opengraph.githubassets.com/1/pollen-robotics/microduck"
   },
   {
@@ -536,7 +536,7 @@
    "url": "https://github.com/Zagitta/gpu-unlock",
    "desc": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2 FP16 / BF16 / TF32 tensor throughput",
    "curators": 5,
-   "stars": 22258,
+   "stars": 22278,
    "thumb": "https://opengraph.githubassets.com/1/Zagitta/gpu-unlock"
   },
   {
@@ -544,7 +544,7 @@
    "url": "https://github.com/tailscale/tailcat",
    "desc": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
    "curators": 5,
-   "stars": 12339,
+   "stars": 12362,
    "thumb": "https://opengraph.githubassets.com/1/tailscale/tailcat"
   },
   {
@@ -552,7 +552,7 @@
    "url": "https://github.com/browser-use/browser-harness",
    "desc": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
    "curators": 5,
-   "stars": 19426,
+   "stars": 19428,
    "thumb": "https://opengraph.githubassets.com/1/browser-use/browser-harness"
   },
   {
@@ -560,7 +560,7 @@
    "url": "https://github.com/lucide-icons/lucide",
    "desc": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital proj",
    "curators": 5,
-   "stars": 26382,
+   "stars": 26394,
    "thumb": "https://opengraph.githubassets.com/1/lucide-icons/lucide"
   },
   {
@@ -568,7 +568,7 @@
    "url": "https://github.com/tinygrad/tinygrad",
    "desc": "You like pytorch? You like micrograd? You love tinygrad!",
    "curators": 5,
-   "stars": 34174,
+   "stars": 34175,
    "thumb": "https://opengraph.githubassets.com/1/tinygrad/tinygrad"
   },
   {
@@ -576,7 +576,7 @@
    "url": "https://github.com/openai/tart",
    "desc": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
    "curators": 5,
-   "stars": 8218,
+   "stars": 8225,
    "thumb": "https://opengraph.githubassets.com/1/openai/tart"
   },
   {
@@ -584,7 +584,7 @@
    "url": "https://github.com/davila7/claude-code-templates",
    "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
    "curators": 5,
-   "stars": 34910,
+   "stars": 34918,
    "thumb": "https://opengraph.githubassets.com/1/davila7/claude-code-templates"
   },
   {
@@ -592,7 +592,7 @@
    "url": "https://github.com/wheresryan22/anatomy",
    "desc": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
    "curators": 5,
-   "stars": 30902,
+   "stars": 30930,
    "thumb": "https://opengraph.githubassets.com/1/wheresryan22/anatomy"
   },
   {
@@ -600,15 +600,23 @@
    "url": "https://github.com/dgtlmoon/changedetection.io",
    "desc": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitorin",
    "curators": 5,
-   "stars": 36294,
+   "stars": 36301,
    "thumb": "https://opengraph.githubassets.com/1/dgtlmoon/changedetection.io"
+  },
+  {
+   "repo": "patch-gg/pixelfx",
+   "url": "https://github.com/patch-gg/pixelfx",
+   "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+   "curators": 0,
+   "stars": 11992,
+   "thumb": "https://opengraph.githubassets.com/1/patch-gg/pixelfx"
   },
   {
    "repo": "RoutineMiku/apkstart",
    "url": "https://github.com/RoutineMiku/apkstart",
    "desc": "Windows APK QEMU",
    "curators": 0,
-   "stars": 11786,
+   "stars": 11806,
    "thumb": "https://opengraph.githubassets.com/1/RoutineMiku/apkstart"
   },
   {
@@ -616,7 +624,7 @@
    "url": "https://github.com/Lee-xeo/Claude-Cage",
    "desc": "Cage Claude",
    "curators": 0,
-   "stars": 10870,
+   "stars": 10932,
    "thumb": "https://opengraph.githubassets.com/1/Lee-xeo/Claude-Cage"
   },
   {
@@ -624,7 +632,7 @@
    "url": "https://github.com/storytold/filmcraft",
    "desc": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
    "curators": 0,
-   "stars": 19694,
+   "stars": 19705,
    "thumb": "https://opengraph.githubassets.com/1/storytold/filmcraft"
   },
   {
@@ -632,7 +640,7 @@
    "url": "https://github.com/zortos293/Lichii",
    "desc": "VERY experimental Nintendo Switch 2 emulator",
    "curators": 0,
-   "stars": 10766,
+   "stars": 10778,
    "thumb": "https://opengraph.githubassets.com/1/zortos293/Lichii"
   },
   {
@@ -640,7 +648,7 @@
    "url": "https://github.com/anhao/ai-pose-gallery-zh",
    "desc": "AI 1439 / 2878 /",
    "curators": 0,
-   "stars": 10336,
+   "stars": 10353,
    "thumb": "https://opengraph.githubassets.com/1/anhao/ai-pose-gallery-zh"
   },
   {
@@ -648,7 +656,7 @@
    "url": "https://github.com/storytold/lightcraft",
    "desc": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
    "curators": 0,
-   "stars": 16846,
+   "stars": 16852,
    "thumb": "https://opengraph.githubassets.com/1/storytold/lightcraft"
   },
   {
@@ -656,7 +664,7 @@
    "url": "https://github.com/jub0t/Concat",
    "desc": "The open-source CapCut alternative.",
    "curators": 0,
-   "stars": 25416,
+   "stars": 25450,
    "thumb": "https://opengraph.githubassets.com/1/jub0t/Concat"
   },
   {
@@ -664,7 +672,7 @@
    "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
    "desc": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
    "curators": 0,
-   "stars": 17391,
+   "stars": 17416,
    "thumb": "https://opengraph.githubassets.com/1/yihui-dev/awesome-opus5-5-videos"
   },
   {
@@ -672,7 +680,7 @@
    "url": "https://github.com/robbietilton/Compositor",
    "desc": "The Photoshop alternative for Mac",
    "curators": 0,
-   "stars": 19097,
+   "stars": 19105,
    "thumb": "https://opengraph.githubassets.com/1/robbietilton/Compositor"
   },
   {
@@ -680,7 +688,7 @@
    "url": "https://github.com/valentderah/totk-pc-recomp",
    "desc": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
    "curators": 0,
-   "stars": 8970,
+   "stars": 8980,
    "thumb": "https://opengraph.githubassets.com/1/valentderah/totk-pc-recomp"
   },
   {
@@ -688,7 +696,7 @@
    "url": "https://github.com/Koimsurai/Arke",
    "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
    "curators": 0,
-   "stars": 6058,
+   "stars": 6422,
    "thumb": "https://opengraph.githubassets.com/1/Koimsurai/Arke"
   },
   {
@@ -696,7 +704,7 @@
    "url": "https://github.com/shihabal3amri/DiPlay",
    "desc": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
    "curators": 0,
-   "stars": 14579,
+   "stars": 14589,
    "thumb": "https://opengraph.githubassets.com/1/shihabal3amri/DiPlay"
   },
   {
@@ -704,7 +712,7 @@
    "url": "https://github.com/Ray-lea/Argus",
    "desc": "Windows A modern task manager for Windows, built with Rust and GPUI Kit.",
    "curators": 0,
-   "stars": 9825,
+   "stars": 10273,
    "thumb": "https://opengraph.githubassets.com/1/Ray-lea/Argus"
   },
   {
@@ -712,7 +720,7 @@
    "url": "https://github.com/expo/exact",
    "desc": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
    "curators": 0,
-   "stars": 6066,
+   "stars": 6074,
    "thumb": "https://opengraph.githubassets.com/1/expo/exact"
   },
   {
@@ -720,7 +728,7 @@
    "url": "https://github.com/openfilm/openfilm",
    "desc": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
    "curators": 0,
-   "stars": 10573,
+   "stars": 10598,
    "thumb": "https://opengraph.githubassets.com/1/openfilm/openfilm"
   },
   {
@@ -728,7 +736,7 @@
    "url": "https://github.com/google/artemis",
    "desc": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity,",
    "curators": 0,
-   "stars": 18696,
+   "stars": 18748,
    "thumb": "https://opengraph.githubassets.com/1/google/artemis"
   },
   {
@@ -736,7 +744,7 @@
    "url": "https://github.com/Eglantine-Community/Eglantine",
    "desc": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
    "curators": 0,
-   "stars": 6439,
+   "stars": 6437,
    "thumb": "https://opengraph.githubassets.com/1/Eglantine-Community/Eglantine"
   },
   {
@@ -744,7 +752,7 @@
    "url": "https://github.com/microsoft/TokenEconomizer",
    "desc": "Experience-Driven Black-Box Cost Control for Coding Agents",
    "curators": 0,
-   "stars": 8490,
+   "stars": 8496,
    "thumb": "https://opengraph.githubassets.com/1/microsoft/TokenEconomizer"
   },
   {
@@ -752,7 +760,7 @@
    "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
    "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
    "curators": 0,
-   "stars": 12724,
+   "stars": 12757,
    "thumb": "https://opengraph.githubassets.com/1/Jakeschincariol/instagram-agent-skill"
   },
   {
@@ -760,7 +768,7 @@
    "url": "https://github.com/rehan-remade/universal-modder",
    "desc": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
    "curators": 0,
-   "stars": 10112,
+   "stars": 10114,
    "thumb": "https://opengraph.githubassets.com/1/rehan-remade/universal-modder"
   },
   {
@@ -768,7 +776,7 @@
    "url": "https://github.com/peach-mitao/peach",
    "desc": "Peach: Local-first video metadata scraper and media manager.",
    "curators": 0,
-   "stars": 15696,
+   "stars": 15703,
    "thumb": "https://opengraph.githubassets.com/1/peach-mitao/peach"
   },
   {
@@ -776,7 +784,7 @@
    "url": "https://github.com/simbasjungles/free-my-tv",
    "desc": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
    "curators": 0,
-   "stars": 7071,
+   "stars": 7074,
    "thumb": "https://opengraph.githubassets.com/1/simbasjungles/free-my-tv"
   },
   {
@@ -784,23 +792,15 @@
    "url": "https://github.com/thtbee/nectarlink",
    "desc": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
    "curators": 0,
-   "stars": 9150,
+   "stars": 9182,
    "thumb": "https://opengraph.githubassets.com/1/thtbee/nectarlink"
-  },
-  {
-   "repo": "CopilotKit/OpenBot",
-   "url": "https://github.com/CopilotKit/OpenBot",
-   "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-   "curators": 0,
-   "stars": 14942,
-   "thumb": "https://opengraph.githubassets.com/1/CopilotKit/OpenBot"
   },
   {
    "repo": "nightly-labs/openbot",
    "url": "https://github.com/nightly-labs/openbot",
    "desc": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
    "curators": 0,
-   "stars": 15459,
+   "stars": 15528,
    "thumb": "https://opengraph.githubassets.com/1/nightly-labs/openbot"
   }
  ]
