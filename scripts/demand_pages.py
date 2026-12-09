@@ -98,7 +98,8 @@ def run_page(run: dict) -> str:
   <h1 class="page-title">{label_to_date(run.get("label", ""))}</h1>
   <p class="text-muted">{len(items)} posts where someone asked for a tool or admitted a manual workaround,
   from {esc(', '.join('r/' + s for s in run.get('subs') or []))}.
-  Each is checked against GitHub to see whether it is already solved, and against your own stars and this week's rising repos.</p>
+  Read them daily — the pattern is the same need showing up again next week, not a score today.
+  The repo list underneath is the other half: a need here and a repo there that answers it is worth a look.</p>
   <h2 class="mt-4">Worth a look <span class="small text-muted">{len(hot)}</span></h2>
   {''.join(item_card(i) for i in hot) or '<p class="text-muted">Nothing scored high today.</p>'}
   <h2 class="mt-5">Also asked <span class="small text-muted">{len(rest)}</span></h2>
