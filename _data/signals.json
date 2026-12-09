@@ -3,7 +3,7 @@
   "Signal_9_Dec_26": {
    "label": "Signal_9_Dec_26",
    "date": "2026-12-09",
-   "generated": "2026-12-09T15:52Z",
+   "generated": "2026-12-09T15:54Z",
    "items": [
     {
      "sub": "r/homelab",
@@ -55,25 +55,25 @@
      "sub": "r/selfhosted",
      "title": "self-hosting everything",
      "url": "https://www.reddit.com/r/selfhosted/comments/1vr3ukj/",
-     "likes": 18728,
+     "likes": 18729,
      "comments": 403,
      "posted": "2026-08-17T20:27:47.550Z",
      "kind": "discussion",
      "themes": [
       "self-host"
      ],
-     "score": 19937
+     "score": 19938
     },
     {
      "sub": "r/homelab",
      "title": "APC appreciation post",
      "url": "https://www.reddit.com/r/homelab/comments/1pshzol/",
-     "likes": 14976,
+     "likes": 14977,
      "comments": 330,
      "posted": "2025-12-21T21:45:37.923Z",
      "kind": "discussion",
      "themes": [],
-     "score": 15966
+     "score": 15967
     },
     {
      "sub": "r/LocalLLaMA",
@@ -105,12 +105,12 @@
      "sub": "r/SideProject",
      "title": "I made a desktop wallpaper that adapts to your icon layout",
      "url": "https://www.reddit.com/r/SideProject/comments/1xrhxtx/",
-     "likes": 11267,
-     "comments": 632,
+     "likes": 11277,
+     "comments": 637,
      "posted": "2026-11-09T04:07:52.306Z",
      "kind": "launch",
      "themes": [],
-     "score": 13163
+     "score": 13188
     },
     {
      "sub": "r/homelab",
@@ -223,12 +223,12 @@
      "sub": "r/LocalLLaMA",
      "title": "Official Statement: Qwen Models Will Stick to Open Source to the End!",
      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm28e6/",
-     "likes": 5439,
+     "likes": 5440,
      "comments": 593,
      "posted": "2026-11-02T16:42:32.724Z",
      "kind": "discussion",
      "themes": [],
-     "score": 7218
+     "score": 7219
     },
     {
      "sub": "r/SideProject",
@@ -247,7 +247,7 @@
      "sub": "r/LocalLLaMA",
      "title": "The reason why RAM has become so expensive",
      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1q8ckz0/",
-     "likes": 5246,
+     "likes": 5247,
      "comments": 392,
      "posted": "2026-01-09T16:18:22.256Z",
      "kind": "discussion",
@@ -255,7 +255,7 @@
       "cost",
       "hardware"
      ],
-     "score": 6422
+     "score": 6423
     },
     {
      "sub": "r/SideProject",
@@ -360,7 +360,14 @@
      "score": 2229
     }
    ],
-   "themes": {},
+   "themes": {
+    "hardware": 3,
+    "security": 3,
+    "self-host": 2,
+    "local-llm": 2,
+    "money": 2,
+    "cost": 1
+   },
    "subs": [
     "r/selfhosted",
     "r/homelab",

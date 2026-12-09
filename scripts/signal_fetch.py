@@ -122,8 +122,8 @@ def normalise(provider: str, res: dict) -> list[dict]:
                  "postedAt": p.get("createdUtc")} for p in raw]
     raw = out.get("posts") or []
     return [{"title": p.get("title"), "url": p.get("url") or p.get("permalink"),
-             "likes": p.get("score") or p.get("ups") or 0,
-             "comments": p.get("num_comments") or p.get("numComments") or 0,
+             "likes": p.get("score") or p.get("ups") or p.get("likes") or 0,
+             "comments": p.get("num_comments") or p.get("numComments") or p.get("comments") or 0,
              "postedAt": p.get("created_utc") or p.get("postedAt")} for p in raw]
 
 
@@ -196,18 +196,12 @@ def main() -> int:
 
     items.sort(key=lambda it: it["score"], reverse=True)
 
-    theme_counts: dict[str, int] = {}
-    for it in items:
-        for t in it["themes"]:
-            theme_counts[t] = theme_counts.get(t, 0) + 1
-
     data = {"runs": {}}
     if DATA.exists():
         try:
             data = json.loads(DATA.read_text())
         except Exception:
             data = {"runs": {}}
-    data.setdefault("runs", {})
     # Merge with what is already stored for this label instead of replacing it:
     # a partial pull then adds posts rather than shrinking the day's page.
     prev_items = (data["runs"].get(label) or {}).get("items") or []
@@ -225,6 +219,11 @@ def main() -> int:
             print(f"only {len(items)} posts fetched — keeping the {len(old)} already stored for {label}")
             return 2
         print(f"only {len(items)} posts fetched and nothing stored yet — writing anyway")
+    theme_counts: dict[str, int] = {}
+    for it in items:
+        for t in it.get("themes") or []:
+            theme_counts[t] = theme_counts.get(t, 0) + 1
+
     data["runs"][label] = {
         "label": label,
         "date": now.date().isoformat(),
