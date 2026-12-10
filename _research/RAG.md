@@ -2,7 +2,7 @@
 title: "RAG stacks worth building on our own box"
 date: 2026-12-10
 query: "rag retrieval augmented generation document qa self hosted"
-repo_count: 24
+repo_count: 25
 layout: study
 ---
 
@@ -131,6 +131,36 @@ Frameworks, if you want to write the pipeline yourself: **LlamaIndex** (53k★),
 Keep a 20-question test file from the start: ask the same 20 questions after every change. Without it you're tuning on vibes.
 
 ---
+
+## The whole list
+
+| Repository | Stars | Language | What it is for | Tier | In my lists |
+|---|---|---|---|---|---|
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160,754 | Svelte | chat UI with per-collection documents | Tier 1 | AI-automation-web2-3SmartC-Agent, API - Documentation-Testing, Frontend Framework- Libraries |
+| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69,077 | JavaScript | one container, drop-in PDF Q&A | Tier 1 | — |
+| [Cinnamon/kotaemon](https://github.com/Cinnamon/kotaemon) | 25,957 | Python | citation-first research UI | Tier 1 | — |
+| [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 33,749 | Python | connectors to Drive/Slack/Confluence | Tier 1 (heavy) | AI-automation-web2-3SmartC-Agent, Platform -eCommerce-KnowledgeB, Serv&Prod-Tools |
+| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | 57,678 | Python | API layer, bring your own UI | Tier 1 (API) | — |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41,103 | Python | graph + vector retrieval | Tier 2 | RAG-KGraph-3DiffSplat |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 40,947 | Python | vectorless reasoning over a document tree | Tier 2 | RAG-KGraph-3DiffSplat |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 36,998 | Python | community detection over an entity graph | Tier 2 | — |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33,934 | Python | agent memory layer | Tier 2 | — |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,421 | Go | deep PDF layout parsing, 16 GB | Tier 2 (heavy) | RAG-KGraph-3DiffSplat |
+| [langflow-ai/openrag](https://github.com/langflow-ai/openrag) | 4,717 | Python | single-package agentic RAG | Tier 2 | RAG-KGraph-3DiffSplat |
+| [docling-project/docling](https://github.com/docling-project/docling) | 71,808 | Python | PDF/DOCX → structured markdown | Tier 3 | — |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 85,042 | Python | scanned and layout-heavy PDFs | Tier 3 | AI-automation-web2-3SmartC-Agent, API - Documentation-Testing, Manag- Eng- SocialM-Legal, RAG-KGraph-3DiffSplat |
+| [adithya-s-k/omniparse](https://github.com/adithya-s-k/omniparse) | 7,938 | Python | one wrapper over many formats | Tier 3 | RAG-KGraph-3DiffSplat |
+| [qdrant/qdrant](https://github.com/qdrant/qdrant) | 35,976 | Rust | vector DB, one binary | Tier 4 | — |
+| [pgvector/pgvector](https://github.com/pgvector/pgvector) | 23,996 | C | vectors inside Postgres | Tier 4 | — |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29,856 | Rust | embedded vector store | Tier 4 | — |
+| [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec) | 17,585 | Rust | Rust vector index (TurboQuant) | Tier 4 | Data analysis, RAG-KGraph-3DiffSplat |
+| [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB) | 10,590 | Rust | graph DB with a RAG toolkit | Tier 4 | RAG-KGraph-3DiffSplat, database-backend baas-SEO-Ads |
+| [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | 6,358 | Rust | graph + vector in one store | Tier 4 | AI-automation-web2-3SmartC-Agent, RAG-KGraph-3DiffSplat, database-backend baas-SEO-Ads |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,212 | Python | framework: document processing | Tier 4 | — |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27,202 | Python | framework: pipelines and retrieval | Tier 4 | — |
+| [neuml/txtai](https://github.com/neuml/txtai) | 13,829 | Python | all-in-one semantic search | Tier 4 | AI-automation-web2-3SmartC-Agent, RAG-KGraph-3DiffSplat |
+| [AnswerDotAI/RAGatouille](https://github.com/AnswerDotAI/RAGatouille) | 3,980 | Python | ColBERT late interaction (stale) | Tier 4 | — |
+| [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) | 22,207 | TypeScript | desktop app, local knowledge base | Tier 2 | RAG-KGraph-3DiffSplat, WindowsTools- Linux-OS |
 
 ## Sources
 
