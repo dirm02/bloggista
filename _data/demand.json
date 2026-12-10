@@ -312,6 +312,319 @@
      "signal": "rising"
     }
    ]
+  },
+  "Demand_10_Dec_26": {
+   "label": "Demand_10_Dec_26",
+   "date": "2026-12-10",
+   "generated": "2026-12-10T12:02Z",
+   "subs": [
+    "sysadmin",
+    "msp",
+    "selfhosted",
+    "homelab",
+    "devops",
+    "smallbusiness"
+   ],
+   "items": [
+    {
+     "title": "Is there any self hosted alternative to meta muse?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1xwbboj/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 9.0,
+     "phrases": [
+      "asks-for-a-tool",
+      "wants-alternative"
+     ],
+     "terms": [
+      "meta",
+      "muse"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Affordable, self-hosted Adobe Acrobat alternatives for a nonprofit?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1yf93xg/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/sysadmin",
+     "score": 7.0,
+     "phrases": [
+      "wants-alternative",
+      "budget"
+     ],
+     "terms": [
+      "adobe",
+      "acrobat",
+      "nonprofit"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": [],
+     "also_asked": [
+      {
+       "title": "Another Adobe Acrobat Alternative Needed Post...",
+       "url": "https://www.reddit.com/r/sysadmin/comments/1y7pw4p/",
+       "sub": "r/sysadmin"
+      }
+     ]
+    },
+    {
+     "title": "Good and cheap teamviewer alternative ?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1y13bum/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/sysadmin",
+     "score": 7.0,
+     "phrases": [
+      "wants-alternative",
+      "budget"
+     ],
+     "terms": [
+      "teamviewer"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "With all the recent drama surrounding Bookorbit, what are other alternatives?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1y1m0c0/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "bookorbit",
+      "what"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Alternative to Obsidian? Been on it for a year",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1yf45ud/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "obsidian"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "FTP alternatives",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xsqn52/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "ftp"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "M364 alternative",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xv2g0u/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "m364"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Alternatives to terminal (RDS) server?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xsz4r4/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "terminal",
+      "rds",
+      "server"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    }
+   ],
+   "repos": [
+    {
+     "name": "ollama/ollama",
+     "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+     "curators": 15,
+     "signal": "overlap"
+    },
+    {
+     "name": "n8n-io/n8n",
+     "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+     "curators": 10,
+     "signal": "overlap"
+    },
+    {
+     "name": "tt-a1i/archify",
+     "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
+     "curators": 10,
+     "signal": "overlap"
+    },
+    {
+     "name": "google-gemini/gemini-cli",
+     "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+     "curators": 10,
+     "signal": "overlap"
+    },
+    {
+     "name": "ente/ente",
+     "desc": "End-to-end encrypted cloud for everything.",
+     "curators": 8,
+     "signal": "overlap"
+    },
+    {
+     "name": "VoltAgent/awesome-design-md",
+     "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+     "curators": 8,
+     "signal": "overlap"
+    },
+    {
+     "name": "code-yeongyu/oh-my-openagent",
+     "desc": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+     "curators": 8,
+     "signal": "overlap"
+    },
+    {
+     "name": "ggml-org/whisper.cpp",
+     "desc": "Port of OpenAI's Whisper model in C/C++",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "usememos/memos",
+     "desc": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "aaif-goose/goose",
+     "desc": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "immich-app/immich",
+     "desc": "High performance self-hosted photo and video management solution.",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "Dokploy/dokploy",
+     "desc": "Open Source Alternative to Vercel, Netlify and Heroku.",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "punkpeye/awesome-mcp-servers",
+     "desc": "A collection of MCP servers.",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "headroomlabs-ai/headroom",
+     "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "D4Vinci/Scrapling",
+     "desc": "The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: h",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "makeplane/plane",
+     "desc": "Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "gorhill/uBlock",
+     "desc": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "vitejs/vite",
+     "desc": "Next generation frontend tooling. It's fast!",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "pmndrs/zustand",
+     "desc": "Bear necessities for state management in React",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "librepods-org/librepods",
+     "desc": "AirPods liberated from Apple's ecosystem.",
+     "curators": 6,
+     "signal": "overlap"
+    }
+   ]
   }
  }
 }
