@@ -4,8 +4,6 @@
   link: /signal/
 - name: Bookmarks
   link: /bookmarks/
-- name: RAG
-  link: /rag/
 - name: Links
   link: /links/
 - name: About
