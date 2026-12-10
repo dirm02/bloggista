@@ -606,3 +606,20 @@ pre.highlight {
     }
   }
 }
+
+// Wide repo tables must scroll inside their own box, never widen the page.
+// Symptom without this: document.scrollWidth > window.innerWidth on any research
+// page with a 5-6 column table, and the right-hand columns (the links) are simply
+// off-screen on a phone.
+.research-body table,
+.post table,
+.page table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+
+  td, th { white-space: normal; }
+}
