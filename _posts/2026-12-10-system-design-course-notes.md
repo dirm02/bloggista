@@ -12,6 +12,11 @@ image: /assets/images/yt-series/sysarch.gif
 
 What it does cover is solid.
 
+<figure class="my-4">
+  <img src="/assets/diagrams/2026-12-10-system-design-course-notes-1.svg" alt="The request path the course builds up" class="img-fluid rounded border" style="border-color:#243049!important">
+  <figcaption class="small text-muted mt-2">The request path the course builds up</figcaption>
+</figure>
+
 ## One box, then split it
 
 The progression starts with everything on a single server — app, database, cache — deliberately, so each piece is visible before it's distributed. Then the tiers separate: web (HTML for browsers, JSON for mobile) from data, because they scale on different curves. Horizontal scaling is what forces a load balancer into existence: three identical servers need something to choose between them, and that thing also gives you failover and the ability to add a fourth.

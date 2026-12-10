@@ -16,6 +16,11 @@ The segment opens on a Wall Street Journal piece: researchers using AI found a c
 
 Their framing is "Black October": incidents that would each be the year's biggest, arriving hourly.
 
+<figure class="my-4">
+  <img src="/assets/diagrams/2026-12-10-black-october-ai-disclosure-1.svg" alt="Why the patch-to-exploit window collapsed" class="img-fluid rounded border" style="border-color:#243049!important">
+  <figcaption class="small text-muted mt-2">Why the patch-to-exploit window collapsed</figcaption>
+</figure>
+
 ## The mechanism, which is the real story
 
 Strip away the alarm and there's a specific change worth understanding:

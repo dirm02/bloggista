@@ -21,6 +21,11 @@ The first thing that confuses people coming from Windows is that there are no dr
 
 The tilde `~` is shorthand for your own home directory. For one user it expands to `/home/steve`, for another to `/home/maya`. That is how two people share one machine without overwriting each other's `notes.txt` — same filename, different absolute paths.
 
+<figure class="my-4">
+  <img src="/assets/diagrams/2026-12-10-what-is-the-linux-filesystem-1.svg" alt="The root directory and its top-level branches" class="img-fluid rounded border" style="border-color:#243049!important">
+  <figcaption class="small text-muted mt-2">The root directory and its top-level branches</figcaption>
+</figure>
+
 ## The fifteen branches
 
 The tour I followed covers fifteen names at the top level. Your listing may be longer; the shape is the same.

@@ -19,6 +19,11 @@ Four strategies, in order of how much context they preserve:
 - **semantic** — embed each sentence, cut where adjacent similarity drops. For legal and technical text.
 - **late chunking** — embed the whole document first, then pool tokens into chunks so each carries document context: **10–12% accuracy** in their test, but only with models that support it.
 
+<figure class="my-4">
+  <img src="/assets/diagrams/2026-12-10-rag-fails-in-production-1.svg" alt="Retrieval path — vector and BM25 in parallel, fused, then generated" class="img-fluid rounded border" style="border-color:#243049!important">
+  <figcaption class="small text-muted mt-2">Retrieval path — vector and BM25 in parallel, fused, then generated</figcaption>
+</figure>
+
 ## Vector search has a blind spot
 
 Ask "SQ7742X specs" and vector search returns generic spec documents, because a part number carries no semantics. BM25 catches the exact string. So the answer is hybrid: vector and BM25 results fused with **reciprocal rank fusion**, weighted 50/50 to start (0.3/0.7 when you're semantic-heavy or code/ID-heavy). Recommended `k` is 4, which is lower than most people set.

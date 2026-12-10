@@ -12,6 +12,11 @@ The claim is blunt and it's the right one: ask where to start in cybersecurity a
 
 The failure mode the video names is the one most people actually hit: reading an OSI-model chapter, memorising seven layer names, retaining none of it, because nothing explained *why the layers exist*. The fix is not a better book, it's watching traffic.
 
+<figure class="my-4">
+  <img src="/assets/diagrams/2026-12-10-learn-networking-first-1.svg" alt="The learning path the video argues for" class="img-fluid rounded border" style="border-color:#243049!important">
+  <figcaption class="small text-muted mt-2">The learning path the video argues for</figcaption>
+</figure>
+
 ## The loop that works
 
 1. **A structured foundation.** Professor Messer's Network+ material — free, comprehensive, and it explains why rather than just what. No need to sit the exam; use it as a syllabus.
