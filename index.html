@@ -16,6 +16,23 @@ layout: default
     <a class="btn btn-sm btn-outline-light mb-2" href="{{ '/feed.xml' | relative_url }}">RSS</a>
   </p>
 
+  {% assign latest = site.posts.first %}
+  {% if latest %}
+  <div class="mt-4 mb-5 p-3 border rounded" style="border-color:#243049!important">
+    <div class="small text-uppercase text-muted mb-1">Latest post · {{ latest.date | date: "%b %d, %y" }}</div>
+    <h2 class="mt-1 mb-2" style="font-size:1.5rem">
+      <a href="{{ latest.url | relative_url }}" class="text-decoration-none">{{ latest.title }}</a>
+    </h2>
+    <p class="text-muted mb-3">{{ latest.description }}</p>
+    <a href="{{ latest.url | relative_url }}">
+      <img src="{{ '/assets/images/linux-fs/tree.gif' | relative_url }}"
+           alt="Animated diagram of the Linux filesystem tree"
+           class="img-fluid rounded" style="max-width:720px;width:100%">
+    </a>
+    <p class="mt-2 mb-0"><a class="btn btn-sm btn-outline-light" href="{{ latest.url | relative_url }}">Read the post</a></p>
+  </div>
+  {% endif %}
+
   <h2 class="mt-4">Bookmarks by folder</h2>
   <p class="small text-muted mb-2">
     {{ site.data.bookmark_folders | size }} folders — the ones I actually keep, with a local copy of
