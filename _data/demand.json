@@ -625,6 +625,323 @@
      "signal": "overlap"
     }
    ]
+  },
+  "Demand_11_Dec_26": {
+   "label": "Demand_11_Dec_26",
+   "date": "2026-12-11",
+   "generated": "2026-12-11T12:01Z",
+   "subs": [
+    "sysadmin",
+    "msp",
+    "selfhosted",
+    "homelab",
+    "devops",
+    "smallbusiness"
+   ],
+   "items": [
+    {
+     "title": "Is there any self hosted alternative to meta muse?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1xwbboj/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 9.0,
+     "phrases": [
+      "asks-for-a-tool",
+      "wants-alternative"
+     ],
+     "terms": [
+      "meta",
+      "muse"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Affordable, self-hosted Adobe Acrobat alternatives for a nonprofit?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1yf93xg/affordable_selfhosted_adobe_acrobat_alternatives/",
+     "likes": 22,
+     "comments": 67,
+     "sub": "r/sysadmin",
+     "score": 7.0,
+     "phrases": [
+      "wants-alternative",
+      "budget"
+     ],
+     "terms": [
+      "adobe",
+      "acrobat",
+      "nonprofit"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": [],
+     "also_asked": [
+      {
+       "title": "Another Adobe Acrobat Alternative Needed Post...",
+       "url": "https://www.reddit.com/r/sysadmin/comments/1y7pw4p/another_adobe_acrobat_alternative_needed_post/",
+       "sub": "r/sysadmin"
+      }
+     ]
+    },
+    {
+     "title": "Soft-Serve (Git Server) is dead, recommended alternatives?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1xsev6o/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 6.0,
+     "phrases": [
+      "wants-alternative",
+      "wants-recommendation"
+     ],
+     "terms": [
+      "soft-serve",
+      "git",
+      "server",
+      "dead",
+      "recommended"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "FTP alternatives",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xsqn52/ftp_alternatives/",
+     "likes": 70,
+     "comments": 238,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "ftp"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Alternatives to terminal (RDS) server?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xsz4r4/alternatives_to_terminal_rds_server/",
+     "likes": 7,
+     "comments": 55,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "terminal",
+      "rds",
+      "server"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "M364 alternative",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xv2g0u/m364_alternative/",
+     "likes": 35,
+     "comments": 23,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "m364"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "With all the recent drama surrounding Bookorbit, what are other alternatives?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1y1m0c0/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "bookorbit",
+      "what"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Alternative to Obsidian? Been on it for a year",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1yf45ud/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "obsidian"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    }
+   ],
+   "repos": [
+    {
+     "name": "morluto/rea",
+     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+     "curators": 39,
+     "signal": "overlap"
+    },
+    {
+     "name": "NousResearch/hermes-agent",
+     "desc": "The agent that grows with you",
+     "curators": 19,
+     "signal": "overlap"
+    },
+    {
+     "name": "Leonxlnx/taste-skill",
+     "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+     "curators": 19,
+     "signal": "overlap"
+    },
+    {
+     "name": "stablyai/orca",
+     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+     "curators": 18,
+     "signal": "overlap"
+    },
+    {
+     "name": "awesome-selfhosted/awesome-selfhosted",
+     "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+     "curators": 16,
+     "signal": "overlap"
+    },
+    {
+     "name": "shadcn-ui/ui",
+     "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+     "curators": 15,
+     "signal": "overlap"
+    },
+    {
+     "name": "DietrichGebert/ponytail",
+     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+     "curators": 14,
+     "signal": "overlap"
+    },
+    {
+     "name": "deepseek-ai/deepseek-harness",
+     "desc": "DeepSeek Harness: Everything is a Plugin.",
+     "curators": 14,
+     "signal": "overlap"
+    },
+    {
+     "name": "cathrynlavery/diagram-design",
+     "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+     "curators": 13,
+     "signal": "overlap"
+    },
+    {
+     "name": "Stirling-Tools/Stirling-PDF",
+     "desc": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+     "curators": 13,
+     "signal": "overlap"
+    },
+    {
+     "name": "firecrawl/firecrawl",
+     "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+     "curators": 13,
+     "signal": "overlap"
+    },
+    {
+     "name": "garrytan/gstack",
+     "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+     "curators": 13,
+     "signal": "overlap"
+    },
+    {
+     "name": "paperclipai/paperclip",
+     "desc": "The open-source app everyone uses to manage agents at work",
+     "curators": 12,
+     "signal": "overlap"
+    },
+    {
+     "name": "affaan-m/ECC",
+     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+     "curators": 12,
+     "signal": "overlap"
+    },
+    {
+     "name": "langchain-ai/langchain",
+     "desc": "The agent engineering platform.",
+     "curators": 12,
+     "signal": "overlap"
+    },
+    {
+     "name": "debpalash/VoiceStudio",
+     "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+     "curators": 11,
+     "signal": "overlap"
+    },
+    {
+     "name": "unslothai/unsloth",
+     "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+     "curators": 10,
+     "signal": "overlap"
+    },
+    {
+     "name": "home-assistant/core",
+     "desc": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+     "curators": 10,
+     "signal": "overlap"
+    },
+    {
+     "name": "henrygd/beszel",
+     "desc": "Lightweight server monitoring with historical data, docker stats, and alerts.",
+     "curators": 10,
+     "signal": "overlap"
+    },
+    {
+     "name": "bilawalsidhu/gods-eye-view",
+     "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+     "curators": 9,
+     "signal": "overlap"
+    }
+   ]
   }
  }
 }

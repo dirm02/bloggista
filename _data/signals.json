@@ -1119,6 +1119,743 @@
     "SideProject": "sft",
     "devops": "sft"
    }
+  },
+  "Signal_11_Dec_26": {
+   "label": "Signal_11_Dec_26",
+   "date": "2026-12-11",
+   "generated": "2026-12-11T12:00Z",
+   "items": [
+    {
+     "sub": "r/homelab",
+     "title": "Quick reminder to pull out the wireless card out of your LG smart tv",
+     "url": "https://www.reddit.com/r/homelab/comments/1wxmzo5/quick_reminder_to_pull_out_the_wireless_card_out/",
+     "likes": 14792,
+     "comments": 2564,
+     "posted": "2026-10-04T18:37:00.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 22484
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Got an alert that just my 2nd CPU temps were elevated and investigated…",
+     "url": "https://www.reddit.com/r/homelab/comments/1klrw9l/got_an_alert_that_just_my_2nd_cpu_temps_were/",
+     "likes": 18958,
+     "comments": 1062,
+     "posted": "2025-05-13T17:27:53.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 22144
+    },
+    {
+     "sub": "r/homelab",
+     "title": "My friend actually built a whole ass data Center at home",
+     "url": "https://www.reddit.com/r/homelab/comments/1ip7kto/my_friend_actually_built_a_whole_ass_data_center/",
+     "likes": 18266,
+     "comments": 944,
+     "posted": "2025-02-14T10:20:19.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 21098
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Gigabit router was only hitting 100Mb. Diagnosis: Cat8 cable",
+     "url": "https://www.reddit.com/r/homelab/comments/ofkw11/gigabit_router_was_only_hitting_100mb_diagnosis/",
+     "likes": 19782,
+     "comments": 308,
+     "posted": "2021-07-07T15:13:50.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 20706
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "self-hosting everything",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1vr3ukj/selfhosting_everything/",
+     "likes": 18733,
+     "comments": 403,
+     "posted": "2026-08-17T20:27:47.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 19942
+    },
+    {
+     "sub": "r/homelab",
+     "title": "APC appreciation post",
+     "url": "https://www.reddit.com/r/homelab/comments/1pshzol/apc_appreciation_post/",
+     "likes": 14978,
+     "comments": 330,
+     "posted": "2025-12-21T21:45:37.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 15968
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Sam Altman: “Local inference is a terrible allocation of scarce resources”",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xizbq1/sam_altman_local_inference_is_a_terrible/",
+     "likes": 6807,
+     "comments": 2905,
+     "posted": "2026-10-29T23:11:52.000Z",
+     "kind": "discussion",
+     "themes": [
+      "local-llm"
+     ],
+     "score": 15522
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Huntarr - Your passwords and your entire arr stack's API keys are exposed to anyone on your network, or worse, the internet.",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1rckopd/huntarr_your_passwords_and_your_entire_arr_stacks/",
+     "likes": 9808,
+     "comments": 1282,
+     "posted": "2026-02-23T15:37:05.000Z",
+     "kind": "risk",
+     "themes": [
+      "security"
+     ],
+     "score": 13654
+    },
+    {
+     "sub": "r/SideProject",
+     "title": "I made a desktop wallpaper that adapts to your icon layout",
+     "url": "https://www.reddit.com/r/SideProject/comments/1xrhxtx/i_made_a_desktop_wallpaper_that_adapts_to_your/",
+     "likes": 11322,
+     "comments": 648,
+     "posted": "2026-11-09T04:07:52.000Z",
+     "kind": "launch",
+     "themes": [],
+     "score": 13266
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Homelab is still running after missle shot",
+     "url": "https://www.reddit.com/r/homelab/comments/1vue0tm/homelab_is_still_running_after_missle_shot/",
+     "likes": 11310,
+     "comments": 639,
+     "posted": "2026-08-21T11:43:48.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 13227
+    },
+    {
+     "sub": "r/homelab",
+     "title": "A school in my area closed down and I was given the chance to pay 1000€ to pull all of their networking equipment (and keep it)",
+     "url": "https://www.reddit.com/r/homelab/comments/1ifgyri/a_school_in_my_area_closed_down_and_i_was_given/",
+     "likes": 11292,
+     "comments": 409,
+     "posted": "2025-02-01T21:32:09.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 12519
+    },
+    {
+     "sub": "r/homelab",
+     "title": "What do you guys think of my minilab \"Saturn V[U]\"",
+     "url": "https://www.reddit.com/r/homelab/comments/1jzx5gq/what_do_you_guys_think_of_my_minilab_saturn_vu/",
+     "likes": 11168,
+     "comments": 360,
+     "posted": "2025-04-15T17:04:16.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 12248
+    },
+    {
+     "sub": "r/homelab",
+     "title": "The Best Book for Homelabbers",
+     "url": "https://www.reddit.com/r/homelab/comments/6ajkhk/the_best_book_for_homelabbers/",
+     "likes": 11426,
+     "comments": 148,
+     "posted": "2017-05-11T11:42:34.000Z",
+     "kind": "question",
+     "themes": [],
+     "score": 11870
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Got paid in hardware for a gig recently. Can’t say I’ve ever been paid in gold bars before.",
+     "url": "https://www.reddit.com/r/homelab/comments/1q7dca4/got_paid_in_hardware_for_a_gig_recently_cant_say/",
+     "likes": 10884,
+     "comments": 313,
+     "posted": "2026-01-08T14:34:14.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 11823
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Nothing to do",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1rs5wze/nothing_to_do/",
+     "likes": 10184,
+     "comments": 431,
+     "posted": "2026-03-12T22:47:02.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 11477
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Any teamspeak alternatives open source for self hosting?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1r3uvet/any_teamspeak_alternatives_open_source_for_self/",
+     "likes": 8658,
+     "comments": 871,
+     "posted": "2026-02-13T17:09:36.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 11271
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "This how I feel, but only thing I do is copying docker-compose.yml and up -d",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1rawdyg/this_how_i_feel_but_only_thing_i_do_is_copying/",
+     "likes": 9526,
+     "comments": 394,
+     "posted": "2026-02-21T17:05:21.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 10708
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Starting my first home lab, wife approves.",
+     "url": "https://www.reddit.com/r/homelab/comments/1nc4hy6/starting_my_first_home_lab_wife_approves/",
+     "likes": 8931,
+     "comments": 567,
+     "posted": "2025-09-09T00:20:13.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 10632
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Let's get a self-hosted Discord \"replacement\" thread going for 2026.",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1r08bd8/lets_get_a_selfhosted_discord_replacement_thread/",
+     "likes": 5224,
+     "comments": 1753,
+     "posted": "2026-02-09T16:10:54.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 10483
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Will Amazon refund me if i actually do it?",
+     "url": "https://www.reddit.com/r/homelab/comments/1gpip5r/will_amazon_refund_me_if_i_actually_do_it/",
+     "likes": 9612,
+     "comments": 285,
+     "posted": "2024-11-12T11:35:01.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 10467
+    },
+    {
+     "sub": "r/homelab",
+     "title": "I turned a dead 4TB drive into a nice desk piece!",
+     "url": "https://www.reddit.com/r/homelab/comments/1svpjsi/i_turned_a_dead_4tb_drive_into_a_nice_desk_piece/",
+     "likes": 9802,
+     "comments": 173,
+     "posted": "2026-04-25T22:11:46.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 10321
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Well, it happened to me.",
+     "url": "https://www.reddit.com/r/homelab/comments/1jdlq9w/well_it_happened_to_me/",
+     "likes": 8628,
+     "comments": 538,
+     "posted": "2025-03-17T19:41:49.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 10242
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Saved this S10 from the trash. Now it runs a 24/7 Minecraft server.",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1qrqj0x/saved_this_s10_from_the_trash_now_it_runs_a_247/",
+     "likes": 9114,
+     "comments": 283,
+     "posted": "2026-01-31T02:54:59.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 9963
+    },
+    {
+     "sub": "r/homelab",
+     "title": "It finally happened to me! Ordered 1 SSD and got 10 instead. Guess I'm building a new NAS",
+     "url": "https://www.reddit.com/r/homelab/comments/120udu5/it_finally_happened_to_me_ordered_1_ssd_and_got/",
+     "likes": 7883,
+     "comments": 655,
+     "posted": "2023-03-24T19:04:47.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 9848
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Is cat.1 ok for homelab?",
+     "url": "https://www.reddit.com/r/homelab/comments/1rc7aay/is_cat1_ok_for_homelab/",
+     "likes": 9116,
+     "comments": 235,
+     "posted": "2026-02-23T04:04:42.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 9821
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Power draw and noise kinda suck",
+     "url": "https://www.reddit.com/r/homelab/comments/1in5w4w/power_draw_and_noise_kinda_suck/",
+     "likes": 8575,
+     "comments": 395,
+     "posted": "2025-02-11T18:43:12.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 9760
+    },
+    {
+     "sub": "r/homelab",
+     "title": "I feel like I’ve won the lottery",
+     "url": "https://www.reddit.com/r/homelab/comments/1ngdds9/i_feel_like_ive_won_the_lottery/",
+     "likes": 8383,
+     "comments": 457,
+     "posted": "2025-09-14T00:36:13.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 9754
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "I felt this in my soul.",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1j0pphe/i_felt_this_in_my_soul/",
+     "likes": 9335,
+     "comments": 122,
+     "posted": "2025-03-01T03:01:49.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 9701
+    },
+    {
+     "sub": "r/homelab",
+     "title": "I just wanted a home server… somehow this happened",
+     "url": "https://www.reddit.com/r/homelab/comments/1wlnt2q/i_just_wanted_a_home_server_somehow_this_happened/",
+     "likes": 8247,
+     "comments": 483,
+     "posted": "2026-09-20T17:53:13.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 9696
+    },
+    {
+     "sub": "r/homelab",
+     "title": "No need to pay for birth control anymore",
+     "url": "https://www.reddit.com/r/homelab/comments/jd6p1t/no_need_to_pay_for_birth_control_anymore/",
+     "likes": 8495,
+     "comments": 329,
+     "posted": "2020-10-18T00:43:40.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 9482
+    },
+    {
+     "sub": "r/homelab",
+     "title": "Every time when I tell my wife about anything work related",
+     "url": "https://www.reddit.com/r/homelab/comments/m7r23y/every_time_when_i_tell_my_wife_about_anything/",
+     "likes": 8426,
+     "comments": 337,
+     "posted": "2021-03-18T13:41:38.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 9437
+    },
+    {
+     "sub": "r/homelab",
+     "title": "I bought a Nintendo switch, but it looks a little different :)",
+     "url": "https://www.reddit.com/r/homelab/comments/g76orz/i_bought_a_nintendo_switch_but_it_looks_a_little/",
+     "likes": 8659,
+     "comments": 134,
+     "posted": "2020-04-24T11:23:00.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 9061
+    },
+    {
+     "sub": "r/homelab",
+     "title": "When you remember mid set you wanted to patch a server",
+     "url": "https://www.reddit.com/r/homelab/comments/1ko2557/when_you_remember_mid_set_you_wanted_to_patch_a/",
+     "likes": 8854,
+     "comments": 68,
+     "posted": "2025-05-16T14:23:52.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 9058
+    },
+    {
+     "sub": "r/SideProject",
+     "title": "I wrote a 680-page Interactive Book on Computer Science Algorithms",
+     "url": "https://www.reddit.com/r/SideProject/comments/1liga56/i_wrote_a_680page_interactive_book_on_computer/",
+     "likes": 6277,
+     "comments": 862,
+     "posted": "2025-06-23T13:14:22.000Z",
+     "kind": "launch",
+     "themes": [],
+     "score": 8863
+    },
+    {
+     "sub": "r/homelab",
+     "title": "First ever home lab",
+     "url": "https://www.reddit.com/r/homelab/comments/1qvvrqs/first_ever_home_lab/",
+     "likes": 7827,
+     "comments": 259,
+     "posted": "2026-02-04T18:01:02.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 8604
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Grok's think mode leaks system prompt",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1iwb5nu/groks_think_mode_leaks_system_prompt/",
+     "likes": 6698,
+     "comments": 523,
+     "posted": "2025-02-23T14:20:25.000Z",
+     "kind": "risk",
+     "themes": [
+      "security"
+     ],
+     "score": 8267
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Because we are a self hosting family that's why.",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1tbjmet/because_we_are_a_self_hosting_family_thats_why/",
+     "likes": 7763,
+     "comments": 156,
+     "posted": "2026-05-13T00:21:24.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 8231
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "What do you think about my new Home Server?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1h7z9js/what_do_you_think_about_my_new_home_server/",
+     "likes": 6387,
+     "comments": 590,
+     "posted": "2024-12-06T11:26:32.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 8157
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Bro whaaaat?",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1hz28ld/bro_whaaaat/",
+     "likes": 7062,
+     "comments": 362,
+     "posted": "2025-01-11T18:24:57.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 8148
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "So apparently Google will SPAM your self-hosted email just cuz **** you, that's why.",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1vpo2pi/so_apparently_google_will_spam_your_selfhosted/",
+     "likes": 6661,
+     "comments": 450,
+     "posted": "2026-08-16T05:06:31.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 8011
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Anthropic: \"We’ve identified industrial-scale distillation attacks on our models by DeepSeek, Moonshot AI, and MiniMax.\"",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1rcpmwn/anthropic_weve_identified_industrialscale/",
+     "likes": 4936,
+     "comments": 874,
+     "posted": "2026-02-23T18:32:45.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 7558
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "PewDiePie getting banned twice by OpenAI while making a local model is top-tier comedy",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wymgu6/pewdiepie_getting_banned_twice_by_openai_while/",
+     "likes": 5580,
+     "comments": 549,
+     "posted": "2026-10-05T22:37:19.000Z",
+     "kind": "discussion",
+     "themes": [
+      "local-llm"
+     ],
+     "score": 7227
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Official Statement: Qwen Models Will Stick to Open Source to the End!",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm28e6/official_statement_qwen_models_will_stick_to_open/",
+     "likes": 5440,
+     "comments": 593,
+     "posted": "2026-11-02T16:42:32.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 7219
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/",
+     "likes": 4496,
+     "comments": 903,
+     "posted": "2026-12-04T02:02:44.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 7205
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "This runs my website",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1j89nto/this_runs_my_website/",
+     "likes": 6103,
+     "comments": 291,
+     "posted": "2025-03-10T21:15:48.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 6976
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Large US company came after me for releasing a free open source self-hostable alternative!",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1rbkx5e/large_us_company_came_after_me_for_releasing_a/",
+     "likes": 5123,
+     "comments": 587,
+     "posted": "2026-02-22T12:42:40.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 6884
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Wtf man. Youtube is specifically sniping the Foss and free alternative content",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1l63fdc/wtf_man_youtube_is_specifically_sniping_the_foss/",
+     "likes": 6027,
+     "comments": 248,
+     "posted": "2025-06-08T04:14:37.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 6771
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "It's been too quiet on the other side of the Pacific",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x4u6vi/its_been_too_quiet_on_the_other_side_of_the/",
+     "likes": 4947,
+     "comments": 580,
+     "posted": "2026-10-13T11:32:31.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 6687
+    },
+    {
+     "sub": "r/SideProject",
+     "title": "just made my first SaaS!",
+     "url": "https://www.reddit.com/r/SideProject/comments/1nf70yu/just_made_my_first_saas/",
+     "likes": 5834,
+     "comments": 241,
+     "posted": "2025-09-12T15:58:15.000Z",
+     "kind": "discussion",
+     "themes": [
+      "money"
+     ],
+     "score": 6557
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "The 3 Stages of Self Hosting",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1vdepgr/the_3_stages_of_self_hosting/",
+     "likes": 5702,
+     "comments": 284,
+     "posted": "2026-08-02T10:35:55.000Z",
+     "kind": "discussion",
+     "themes": [
+      "self-host"
+     ],
+     "score": 6554
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "The reason why RAM has become so expensive",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1q8ckz0/the_reason_why_ram_has_become_so_expensive/",
+     "likes": 5248,
+     "comments": 392,
+     "posted": "2026-01-09T16:18:22.000Z",
+     "kind": "discussion",
+     "themes": [
+      "cost",
+      "hardware"
+     ],
+     "score": 6424
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Finally China entering the GPU market to destroy the unchallenged monopoly abuse. 96 GB VRAM GPUs under 2000 USD, meanwhile NVIDIA sells from 10000+ (RTX 6000 PRO)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1n46ify/finally_china_entering_the_gpu_market_to_destroy/",
+     "likes": 4301,
+     "comments": 701,
+     "posted": "2025-08-30T16:52:00.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 6404
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Claude code source code has been leaked via a map file in their npm registry",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s8ijfb/claude_code_source_code_has_been_leaked_via_a_map/",
+     "likes": 4077,
+     "comments": 774,
+     "posted": "2026-03-31T09:25:04.000Z",
+     "kind": "risk",
+     "themes": [
+      "security"
+     ],
+     "score": 6399
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "I'm a server",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1s9ocx3/im_a_server/",
+     "likes": 5395,
+     "comments": 271,
+     "posted": "2026-04-01T15:48:14.000Z",
+     "kind": "discussion",
+     "themes": [
+      "hardware"
+     ],
+     "score": 6208
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "i guess this belongs to this group . credits: @joe@mastodon.joedean.dev",
+     "url": "https://www.reddit.com/r/selfhosted/comments/zde5w8/i_guess_this_belongs_to_this_group_credits/",
+     "likes": 5949,
+     "comments": 82,
+     "posted": "2022-12-05T17:59:48.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 6195
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "OpenAI and Anthropic blocked the reverse engineering of smart TVs spying on us",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xer30z/openai_and_anthropic_blocked_the_reverse/",
+     "likes": 4249,
+     "comments": 636,
+     "posted": "2026-10-25T02:51:18.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 6157
+    },
+    {
+     "sub": "r/selfhosted",
+     "title": "Well, you know, i have my own ...",
+     "url": "https://www.reddit.com/r/selfhosted/comments/tj69e8/well_you_know_i_have_my_own/",
+     "likes": 5407,
+     "comments": 127,
+     "posted": "2022-03-21T07:40:30.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 5788
+    },
+    {
+     "sub": "r/SideProject",
+     "title": "I made an app where you collect every cat you meet as stickers in your own cat-a-log",
+     "url": "https://www.reddit.com/r/SideProject/comments/1ntm0tk/i_made_an_app_where_you_collect_every_cat_you/",
+     "likes": 4741,
+     "comments": 335,
+     "posted": "2025-09-29T16:03:44.000Z",
+     "kind": "launch",
+     "themes": [],
+     "score": 5746
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "Stories coming out about Jensen",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xuvexw/stories_coming_out_about_jensen/",
+     "likes": 3737,
+     "comments": 650,
+     "posted": "2026-11-13T01:58:53.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 5687
+    },
+    {
+     "sub": "r/LocalLLaMA",
+     "title": "We're probably going to need that soon.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1uht2m0/were_probably_going_to_need_that_soon/",
+     "likes": 4039,
+     "comments": 530,
+     "posted": "2026-06-28T09:46:12.000Z",
+     "kind": "discussion",
+     "themes": [],
+     "score": 5629
+    }
+   ],
+   "themes": {
+    "hardware": 11,
+    "self-host": 11,
+    "security": 4,
+    "money": 4,
+    "local-llm": 2,
+    "cost": 1,
+    "backup": 1
+   },
+   "subs": [
+    "r/selfhosted",
+    "r/homelab",
+    "r/LocalLLaMA",
+    "r/SideProject",
+    "r/devops"
+   ],
+   "providers": {
+    "selfhosted": "sft",
+    "homelab": "sft",
+    "LocalLLaMA": "sft",
+    "SideProject": "sft",
+    "devops": "sft"
+   }
   }
  }
 }
