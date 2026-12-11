@@ -1,5 +1,11 @@
 [
  {
+  "label": "Trends_11_Dec_26",
+  "pretty": "11 Dec 2026",
+  "repos": 100,
+  "batches": 9
+ },
+ {
   "label": "Trends_10_Dec_26",
   "pretty": "10 Dec 2026",
   "repos": 100,
