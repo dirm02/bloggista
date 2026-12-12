@@ -1,195 +1,906 @@
 {
- "generated": "repo_data_20261211_110126.json",
- "run": "oss_12-11-26_quota-v3",
- "count": 21,
+ "generated": "repo_data_20261212_110121.json",
+ "run": "oss_12-12-26_quota-v3",
+ "count": 100,
  "items": [
   {
-   "repo": "oss-invisible/playwright",
-   "url": "https://github.com/oss-invisible/playwright",
-   "desc": "invisible playwright: Playwright that anti-bots cannot see, so no captchas: same API, anti-detect stealth headless Firefox, undetected fingerprint, bypass bot detection, Python web scraping and browse",
+   "repo": "kornia/kornia",
+   "url": "https://github.com/kornia/kornia",
+   "desc": "Geometric Computer Vision Library for Spatial AI",
    "curators": 4,
-   "stars": 2639,
-   "thumb": "https://opengraph.githubassets.com/1/oss-invisible/playwright",
+   "stars": 12545,
+   "thumb": "https://opengraph.githubassets.com/1/kornia/kornia",
    "signal": "overlap"
   },
   {
-   "repo": "localsend/localsend",
-   "url": "https://github.com/localsend/localsend",
-   "desc": "An open-source cross-platform alternative to AirDrop",
+   "repo": "lissy93/personal-security-checklist",
+   "url": "https://github.com/lissy93/personal-security-checklist",
+   "desc": "A compiled checklist of 300+ tips for protecting digital security and privacy in 2026",
+   "curators": 2,
+   "stars": 23019,
+   "thumb": "https://opengraph.githubassets.com/1/lissy93/personal-security-checklist",
+   "signal": "overlap"
+  },
+  {
+   "repo": "lysine-dev/okhttp",
+   "url": "https://github.com/lysine-dev/okhttp",
+   "desc": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
+   "curators": 1,
+   "stars": 47134,
+   "thumb": "https://opengraph.githubassets.com/1/lysine-dev/okhttp",
+   "signal": "overlap"
+  },
+  {
+   "repo": "wesnoth/wesnoth",
+   "url": "https://github.com/wesnoth/wesnoth",
+   "desc": "An open source, turn-based strategy game with a high fantasy theme.",
+   "curators": 1,
+   "stars": 7032,
+   "thumb": "https://opengraph.githubassets.com/1/wesnoth/wesnoth",
+   "signal": "overlap"
+  },
+  {
+   "repo": "ludwig-ai/ludwig",
+   "url": "https://github.com/ludwig-ai/ludwig",
+   "desc": "Low-code framework for building custom LLMs, neural networks, and other AI models",
+   "curators": 1,
+   "stars": 11793,
+   "thumb": "https://opengraph.githubassets.com/1/ludwig-ai/ludwig",
+   "signal": "overlap"
+  },
+  {
+   "repo": "0xShug0/audio.cpp",
+   "url": "https://github.com/0xShug0/audio.cpp",
+   "desc": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependenc",
+   "curators": 4,
+   "stars": 4749,
+   "thumb": "https://opengraph.githubassets.com/1/0xShug0/audio.cpp",
+   "signal": "overlap"
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "url": "https://github.com/tldraw/tldraw",
+   "desc": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+   "curators": 5,
+   "stars": 51820,
+   "thumb": "https://opengraph.githubassets.com/1/tldraw/tldraw",
+   "signal": "overlap"
+  },
+  {
+   "repo": "golang-migrate/migrate",
+   "url": "https://github.com/golang-migrate/migrate",
+   "desc": "Database migrations. CLI and Golang library.",
+   "curators": 2,
+   "stars": 19240,
+   "thumb": "https://opengraph.githubassets.com/1/golang-migrate/migrate",
+   "signal": "overlap"
+  },
+  {
+   "repo": "BaaRai/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "curators": 8,
-   "stars": 103305,
-   "thumb": "https://opengraph.githubassets.com/1/localsend/localsend",
+   "stars": 38480,
+   "thumb": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
    "signal": "overlap"
   },
   {
-   "repo": "Chalarangelo/30-seconds-of-code",
-   "url": "https://github.com/Chalarangelo/30-seconds-of-code",
-   "desc": "Coding articles to level up your development skills",
-   "curators": 1,
-   "stars": 129721,
-   "thumb": "https://opengraph.githubassets.com/1/Chalarangelo/30-seconds-of-code",
-   "signal": "overlap"
-  },
-  {
-   "repo": "payloadcms/payload",
-   "url": "https://github.com/payloadcms/payload",
-   "desc": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building ",
+   "repo": "plait-board/drawnix",
+   "url": "https://github.com/plait-board/drawnix",
+   "desc": "SaaSAll in one open-source whiteboard tool with mind, flowchart, freehand and etc.",
    "curators": 3,
-   "stars": 46217,
-   "thumb": "https://opengraph.githubassets.com/1/payloadcms/payload",
+   "stars": 15171,
+   "thumb": "https://opengraph.githubassets.com/1/plait-board/drawnix",
    "signal": "overlap"
   },
   {
-   "repo": "chartdb/chartdb",
-   "url": "https://github.com/chartdb/chartdb",
-   "desc": "Database diagrams editor that allows you to visualize and design your DB with a single query.",
+   "repo": "dimensionalOS/dimos",
+   "url": "https://github.com/dimensionalOS/dimos",
+   "desc": "Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamless",
+   "curators": 1,
+   "stars": 4830,
+   "thumb": "https://opengraph.githubassets.com/1/dimensionalOS/dimos",
+   "signal": "overlap"
+  },
+  {
+   "repo": "jo-inc/camofox-browser",
+   "url": "https://github.com/jo-inc/camofox-browser",
+   "desc": "Stealth headless browser for AI agents bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
    "curators": 3,
-   "stars": 23226,
-   "thumb": "https://opengraph.githubassets.com/1/chartdb/chartdb",
+   "stars": 12693,
+   "thumb": "https://opengraph.githubassets.com/1/jo-inc/camofox-browser",
    "signal": "overlap"
   },
   {
-   "repo": "JCodesMore/ai-website-cloner-template",
-   "url": "https://github.com/JCodesMore/ai-website-cloner-template",
-   "desc": "Clone any website with one command using AI coding agents",
-   "curators": 5,
-   "stars": 41015,
-   "thumb": "https://opengraph.githubassets.com/1/JCodesMore/ai-website-cloner-template",
-   "signal": "overlap"
-  },
-  {
-   "repo": "Clooos/Bubble-Card",
-   "url": "https://github.com/Clooos/Bubble-Card",
-   "desc": "Bubble Card is a minimalist and customizable card collection for Home Assistant, featuring modern pop-ups and an integrated Module Store with over 100 community-made modules.",
+   "repo": "home-assistant/home-assistant.io",
+   "url": "https://github.com/home-assistant/home-assistant.io",
+   "desc": ":blue_book: Home Assistant User documentation",
    "curators": 1,
-   "stars": 4790,
-   "thumb": "https://opengraph.githubassets.com/1/Clooos/Bubble-Card",
+   "stars": 10358,
+   "thumb": "https://opengraph.githubassets.com/1/home-assistant/home-assistant.io",
    "signal": "overlap"
   },
   {
-   "repo": "browser-use/browser-use",
-   "url": "https://github.com/browser-use/browser-use",
-   "desc": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
-   "curators": 9,
-   "stars": 123232,
-   "thumb": "https://opengraph.githubassets.com/1/browser-use/browser-use",
-   "signal": "overlap"
-  },
-  {
-   "repo": "tscircuit/tscircuit",
-   "url": "https://github.com/tscircuit/tscircuit",
-   "desc": "Create real electronics with Typescript and React",
-   "curators": 1,
-   "stars": 3158,
-   "thumb": "https://opengraph.githubassets.com/1/tscircuit/tscircuit",
-   "signal": "overlap"
-  },
-  {
-   "repo": "digininja/DVWA",
-   "url": "https://github.com/digininja/DVWA",
-   "desc": "Damn Vulnerable Web Application (DVWA)",
-   "curators": 1,
-   "stars": 14160,
-   "thumb": "https://opengraph.githubassets.com/1/digininja/DVWA",
-   "signal": "overlap"
-  },
-  {
-   "repo": "rustdesk/rustdesk",
-   "url": "https://github.com/rustdesk/rustdesk",
-   "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+   "repo": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
    "curators": 7,
-   "stars": 134602,
-   "thumb": "https://opengraph.githubassets.com/1/rustdesk/rustdesk",
+   "stars": 160061,
+   "thumb": "https://opengraph.githubassets.com/1/Graphify-Labs/graphify",
    "signal": "overlap"
   },
   {
-   "repo": "godotengine/godot",
-   "url": "https://github.com/godotengine/godot",
-   "desc": "Godot Engine Multi-platform 2D and 3D game engine",
+   "repo": "questdb/questdb",
+   "url": "https://github.com/questdb/questdb",
+   "desc": "QuestDB is a high performance, open-source, time-series database",
    "curators": 1,
-   "stars": 121925,
-   "thumb": "https://opengraph.githubassets.com/1/godotengine/godot",
+   "stars": 17603,
+   "thumb": "https://opengraph.githubassets.com/1/questdb/questdb",
    "signal": "overlap"
   },
   {
-   "repo": "amitshekhariitbhu/ai-engineering-interview-questions",
-   "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
-   "desc": "Your Cheat Sheet for AI Engineering Interview Questions and Answers.",
+   "repo": "antoniaci/blackbird",
+   "url": "https://github.com/antoniaci/blackbird",
+   "desc": "An OSINT tool to search for accounts by username and email in social networks.",
    "curators": 2,
-   "stars": 3914,
-   "thumb": "https://opengraph.githubassets.com/1/amitshekhariitbhu/ai-engineering-interview-questions",
+   "stars": 10485,
+   "thumb": "https://opengraph.githubassets.com/1/antoniaci/blackbird",
    "signal": "overlap"
   },
   {
-   "repo": "readest/readest",
-   "url": "https://github.com/readest/readest",
-   "desc": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
-   "curators": 6,
-   "stars": 27229,
-   "thumb": "https://opengraph.githubassets.com/1/readest/readest",
-   "signal": "overlap"
-  },
-  {
-   "repo": "trinodb/trino",
-   "url": "https://github.com/trinodb/trino",
-   "desc": "Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)",
-   "curators": 2,
-   "stars": 13582,
-   "thumb": "https://opengraph.githubassets.com/1/trinodb/trino",
-   "signal": "overlap"
-  },
-  {
-   "repo": "netbootxyz/netboot.xyz",
-   "url": "https://github.com/netbootxyz/netboot.xyz",
-   "desc": "Your favorite operating systems in one place. A network-based bootable operating system installer based on iPXE.",
-   "curators": 2,
-   "stars": 12824,
-   "thumb": "https://opengraph.githubassets.com/1/netbootxyz/netboot.xyz",
-   "signal": "overlap"
-  },
-  {
-   "repo": "python-telegram-bot/python-telegram-bot",
-   "url": "https://github.com/python-telegram-bot/python-telegram-bot",
-   "desc": "We have made you a wrapper you can't refuse",
-   "curators": 2,
-   "stars": 29646,
-   "thumb": "https://opengraph.githubassets.com/1/python-telegram-bot/python-telegram-bot",
-   "signal": "overlap"
-  },
-  {
-   "repo": "ag2ai/faststream",
-   "url": "https://github.com/ag2ai/faststream",
-   "desc": "Asynchronous Python framework for event-driven services. A thin client for Kafka, RabbitMQ, NATS, Redis and MQTT with full access to native broker features, plus AsyncAPI docs, in-memory tests and obs",
+   "repo": "termux/termux-app",
+   "url": "https://github.com/termux/termux-app",
+   "desc": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
    "curators": 3,
-   "stars": 5406,
-   "thumb": "https://opengraph.githubassets.com/1/ag2ai/faststream",
+   "stars": 66824,
+   "thumb": "https://opengraph.githubassets.com/1/termux/termux-app",
    "signal": "overlap"
   },
   {
-   "repo": "ruvnet/ruflo",
-   "url": "https://github.com/ruvnet/ruflo",
-   "desc": "The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federati",
-   "curators": 5,
-   "stars": 84080,
-   "thumb": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
-   "signal": "overlap"
-  },
-  {
-   "repo": "embassy-rs/embassy",
-   "url": "https://github.com/embassy-rs/embassy",
-   "desc": "Modern embedded framework, using Rust and async.",
-   "curators": 2,
-   "stars": 10214,
-   "thumb": "https://opengraph.githubassets.com/1/embassy-rs/embassy",
-   "signal": "overlap"
-  },
-  {
-   "repo": "1N3/Sn1per",
-   "url": "https://github.com/1N3/Sn1per",
-   "desc": "Automated penetration testing & attack surface management platform. Recon, scan, exploit, report - 600+ exploits, 90+ integrations, 10K+ detections.",
+   "repo": "yairm210/Unciv",
+   "url": "https://github.com/yairm210/Unciv",
+   "desc": "Open-source Android/Desktop remake of Civ V",
    "curators": 1,
-   "stars": 11634,
-   "thumb": "https://opengraph.githubassets.com/1/1N3/Sn1per",
+   "stars": 11724,
+   "thumb": "https://opengraph.githubassets.com/1/yairm210/Unciv",
+   "signal": "overlap"
+  },
+  {
+   "repo": "TheAlgorithms/Python",
+   "url": "https://github.com/TheAlgorithms/Python",
+   "desc": "All Algorithms implemented in Python",
+   "curators": 1,
+   "stars": 226766,
+   "thumb": "https://opengraph.githubassets.com/1/TheAlgorithms/Python",
+   "signal": "overlap"
+  },
+  {
+   "repo": "OpenBMB/VoxCPM",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "curators": 6,
+   "stars": 43998,
+   "thumb": "https://opengraph.githubassets.com/1/OpenBMB/VoxCPM",
+   "signal": "overlap"
+  },
+  {
+   "repo": "tailwindlabs/tailwindcss",
+   "url": "https://github.com/tailwindlabs/tailwindcss",
+   "desc": "A utility-first CSS framework for rapid UI development.",
+   "curators": 4,
+   "stars": 99147,
+   "thumb": "https://opengraph.githubassets.com/1/tailwindlabs/tailwindcss",
+   "signal": "overlap"
+  },
+  {
+   "repo": "tursodatabase/turso",
+   "url": "https://github.com/tursodatabase/turso",
+   "desc": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
+   "curators": 3,
+   "stars": 25536,
+   "thumb": "https://opengraph.githubassets.com/1/tursodatabase/turso",
+   "signal": "overlap"
+  },
+  {
+   "repo": "outline/outline",
+   "url": "https://github.com/outline/outline",
+   "desc": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+   "curators": 4,
+   "stars": 41534,
+   "thumb": "https://opengraph.githubassets.com/1/outline/outline",
+   "signal": "overlap"
+  },
+  {
+   "repo": "polarsource/polar",
+   "url": "https://github.com/polarsource/polar",
+   "desc": "Polar A billing platform for the intelligence era",
+   "curators": 2,
+   "stars": 10555,
+   "thumb": "https://opengraph.githubassets.com/1/polarsource/polar",
+   "signal": "overlap"
+  },
+  {
+   "repo": "OpenRCT2/OpenRCT2",
+   "url": "https://github.com/OpenRCT2/OpenRCT2",
+   "desc": "An open source re-implementation of RollerCoaster Tycoon 2",
+   "curators": 1,
+   "stars": 16680,
+   "thumb": "https://opengraph.githubassets.com/1/OpenRCT2/OpenRCT2",
+   "signal": "overlap"
+  },
+  {
+   "repo": "aldinokemal/go-whatsapp-web-multidevice",
+   "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+   "desc": "GOWA - WhatsApp REST API with support for UI, Multi Account, Webhooks, and MCP, and Chatwoot. Built with Golang for efficient memory use.",
+   "curators": 2,
+   "stars": 5185,
+   "thumb": "https://opengraph.githubassets.com/1/aldinokemal/go-whatsapp-web-multidevice",
+   "signal": "overlap"
+  },
+  {
+   "repo": "AlexxIT/go2rtc",
+   "url": "https://github.com/AlexxIT/go2rtc",
+   "desc": "Ultimate camera streaming application and universal low-latency media gateway",
+   "curators": 2,
+   "stars": 14891,
+   "thumb": "https://opengraph.githubassets.com/1/AlexxIT/go2rtc",
+   "signal": "overlap"
+  },
+  {
+   "repo": "mem0ai/mem0",
+   "url": "https://github.com/mem0ai/mem0",
+   "desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+   "curators": 6,
+   "stars": 70380,
+   "thumb": "https://opengraph.githubassets.com/1/mem0ai/mem0",
+   "signal": "overlap"
+  },
+  {
+   "repo": "ClickHouse/ClickHouse",
+   "url": "https://github.com/ClickHouse/ClickHouse",
+   "desc": "ClickHouse is a real-time analytics database management system",
+   "curators": 2,
+   "stars": 51514,
+   "thumb": "https://opengraph.githubassets.com/1/ClickHouse/ClickHouse",
+   "signal": "overlap"
+  },
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+   "curators": 4,
+   "stars": 37710,
+   "thumb": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+   "signal": "overlap"
+  },
+  {
+   "repo": "flame-engine/flame",
+   "url": "https://github.com/flame-engine/flame",
+   "desc": "A Flutter based game engine.",
+   "curators": 2,
+   "stars": 10844,
+   "thumb": "https://opengraph.githubassets.com/1/flame-engine/flame",
+   "signal": "overlap"
+  },
+  {
+   "repo": "OpenRA/OpenRA",
+   "url": "https://github.com/OpenRA/OpenRA",
+   "desc": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+   "curators": 2,
+   "stars": 17965,
+   "thumb": "https://opengraph.githubassets.com/1/OpenRA/OpenRA",
+   "signal": "overlap"
+  },
+  {
+   "repo": "TheAlgorithms/Go",
+   "url": "https://github.com/TheAlgorithms/Go",
+   "desc": "Algorithms and Data Structures implemented in Go for beginners, following best practices.",
+   "curators": 1,
+   "stars": 18296,
+   "thumb": "https://opengraph.githubassets.com/1/TheAlgorithms/Go",
+   "signal": "overlap"
+  },
+  {
+   "repo": "CyberTimon/RapidRAW",
+   "url": "https://github.com/CyberTimon/RapidRAW",
+   "desc": "A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.",
+   "curators": 3,
+   "stars": 11489,
+   "thumb": "https://opengraph.githubassets.com/1/CyberTimon/RapidRAW",
+   "signal": "overlap"
+  },
+  {
+   "repo": "mui/base-ui",
+   "url": "https://github.com/mui/base-ui",
+   "desc": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+   "curators": 3,
+   "stars": 11621,
+   "thumb": "https://opengraph.githubassets.com/1/mui/base-ui",
+   "signal": "overlap"
+  },
+  {
+   "repo": "supabase/supabase",
+   "url": "https://github.com/supabase/supabase",
+   "desc": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+   "curators": 2,
+   "stars": 115917,
+   "thumb": "https://opengraph.githubassets.com/1/supabase/supabase",
+   "signal": "overlap"
+  },
+  {
+   "repo": "coollabsio/coolify",
+   "url": "https://github.com/coollabsio/coolify",
+   "desc": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+   "curators": 4,
+   "stars": 68212,
+   "thumb": "https://opengraph.githubassets.com/1/coollabsio/coolify",
+   "signal": "overlap"
+  },
+  {
+   "repo": "frappe/erpnext",
+   "url": "https://github.com/frappe/erpnext",
+   "desc": "Free and Open Source Enterprise Resource Planning (ERP)",
+   "curators": 3,
+   "stars": 42098,
+   "thumb": "https://opengraph.githubassets.com/1/frappe/erpnext",
+   "signal": "overlap"
+  },
+  {
+   "repo": "renode/renode",
+   "url": "https://github.com/renode/renode",
+   "desc": "Renode - Antmicro's open source simulation and virtual development framework for complex embedded systems",
+   "curators": 1,
+   "stars": 3261,
+   "thumb": "https://opengraph.githubassets.com/1/renode/renode",
+   "signal": "overlap"
+  },
+  {
+   "repo": "Significant-Gravitas/AutoGPT",
+   "url": "https://github.com/Significant-Gravitas/AutoGPT",
+   "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+   "curators": 6,
+   "stars": 188470,
+   "thumb": "https://opengraph.githubassets.com/1/Significant-Gravitas/AutoGPT",
+   "signal": "overlap"
+  },
+  {
+   "repo": "BruceDevices/firmware",
+   "url": "https://github.com/BruceDevices/firmware",
+   "desc": "Predatory ESP32 Firmware",
+   "curators": 1,
+   "stars": 7629,
+   "thumb": "https://opengraph.githubassets.com/1/BruceDevices/firmware",
+   "signal": "overlap"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "desc": "Persistent Context Across Sessions for Every Agent Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude",
+   "curators": 7,
+   "stars": 122646,
+   "thumb": "https://opengraph.githubassets.com/1/thedotmack/claude-mem",
+   "signal": "overlap"
+  },
+  {
+   "repo": "78/xiaozhi-esp32",
+   "url": "https://github.com/78/xiaozhi-esp32",
+   "desc": "An MCP-based chatbot | MCP",
+   "curators": 3,
+   "stars": 34513,
+   "thumb": "https://opengraph.githubassets.com/1/78/xiaozhi-esp32",
+   "signal": "overlap"
+  },
+  {
+   "repo": "NationalSecurityAgency/ghidra",
+   "url": "https://github.com/NationalSecurityAgency/ghidra",
+   "desc": "Ghidra is a software reverse engineering (SRE) framework",
+   "curators": 5,
+   "stars": 102814,
+   "thumb": "https://opengraph.githubassets.com/1/NationalSecurityAgency/ghidra",
+   "signal": "overlap"
+  },
+  {
+   "repo": "jonataslaw/getx",
+   "url": "https://github.com/jonataslaw/getx",
+   "desc": "Open screens/snackbars/dialogs/bottomSheets without context, manage states and inject dependencies easily with Get.",
+   "curators": 1,
+   "stars": 11197,
+   "thumb": "https://opengraph.githubassets.com/1/jonataslaw/getx",
+   "signal": "overlap"
+  },
+  {
+   "repo": "ramokz/phantom-camera",
+   "url": "https://github.com/ramokz/phantom-camera",
+   "desc": "A Camera addon for Godot 4. Inspired by Cinemachine.",
+   "curators": 2,
+   "stars": 3709,
+   "thumb": "https://opengraph.githubassets.com/1/ramokz/phantom-camera",
+   "signal": "overlap"
+  },
+  {
+   "repo": "learnhouse/learnhouse",
+   "url": "https://github.com/learnhouse/learnhouse",
+   "desc": "The Next-gen Open Source learning platform for everyone",
+   "curators": 2,
+   "stars": 2544,
+   "thumb": "https://opengraph.githubassets.com/1/learnhouse/learnhouse",
+   "signal": "overlap"
+  },
+  {
+   "repo": "FFmpeg/FFmpeg",
+   "url": "https://github.com/FFmpeg/FFmpeg",
+   "desc": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+   "curators": 4,
+   "stars": 69288,
+   "thumb": "https://opengraph.githubassets.com/1/FFmpeg/FFmpeg",
+   "signal": "overlap"
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "curators": 6,
+   "stars": 162783,
+   "thumb": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
+   "signal": "overlap"
+  },
+  {
+   "repo": "chroma-core/chroma",
+   "url": "https://github.com/chroma-core/chroma",
+   "desc": "Search infrastructure for AI",
+   "curators": 3,
+   "stars": 29864,
+   "thumb": "https://opengraph.githubassets.com/1/chroma-core/chroma",
+   "signal": "overlap"
+  },
+  {
+   "repo": "tobychui/zoraxy",
+   "url": "https://github.com/tobychui/zoraxy",
+   "desc": "A general purpose HTTP reverse proxy and forwarding tool. Now written in Go!",
+   "curators": 3,
+   "stars": 5610,
+   "thumb": "https://opengraph.githubassets.com/1/tobychui/zoraxy",
+   "signal": "overlap"
+  },
+  {
+   "repo": "macro-inc/macro",
+   "url": "https://github.com/macro-inc/macro",
+   "desc": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM @-linked together with shared AI memory.",
+   "curators": 2,
+   "stars": 6974,
+   "thumb": "https://opengraph.githubassets.com/1/macro-inc/macro",
+   "signal": "overlap"
+  },
+  {
+   "repo": "ProjectPhysX/FluidX3D",
+   "url": "https://github.com/ProjectPhysX/FluidX3D",
+   "desc": "The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use.",
+   "curators": 1,
+   "stars": 5409,
+   "thumb": "https://opengraph.githubassets.com/1/ProjectPhysX/FluidX3D",
+   "signal": "overlap"
+  },
+  {
+   "repo": "refined-github/refined-github",
+   "url": "https://github.com/refined-github/refined-github",
+   "desc": ":octocat: Browser extension that simplifies the GitHub interface and adds useful features",
+   "curators": 2,
+   "stars": 32626,
+   "thumb": "https://opengraph.githubassets.com/1/refined-github/refined-github",
+   "signal": "overlap"
+  },
+  {
+   "repo": "rorygallagher2024/glasshouse",
+   "url": "https://github.com/rorygallagher2024/glasshouse",
+   "desc": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home As",
+   "curators": 1,
+   "stars": 2631,
+   "thumb": "https://opengraph.githubassets.com/1/rorygallagher2024/glasshouse",
+   "signal": "overlap"
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+   "curators": 5,
+   "stars": 126289,
+   "thumb": "https://opengraph.githubassets.com/1/JuliusBrussee/caveman",
+   "signal": "overlap"
+  },
+  {
+   "repo": "xinnan-tech/xiaozhi-esp32-server",
+   "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+   "desc": "xiaozhi-esp32ESP32Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server.",
+   "curators": 2,
+   "stars": 11573,
+   "thumb": "https://opengraph.githubassets.com/1/xinnan-tech/xiaozhi-esp32-server",
+   "signal": "overlap"
+  },
+  {
+   "repo": "OWASP/wstg",
+   "url": "https://github.com/OWASP/wstg",
+   "desc": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
+   "curators": 1,
+   "stars": 10651,
+   "thumb": "https://opengraph.githubassets.com/1/OWASP/wstg",
+   "signal": "overlap"
+  },
+  {
+   "repo": "dkhamsing/open-source-ios-apps",
+   "url": "https://github.com/dkhamsing/open-source-ios-apps",
+   "desc": ":iphone: Collaborative List of Open-Source iOS Apps",
+   "curators": 3,
+   "stars": 53772,
+   "thumb": "https://opengraph.githubassets.com/1/dkhamsing/open-source-ios-apps",
+   "signal": "overlap"
+  },
+  {
+   "repo": "hajimehoshi/ebiten",
+   "url": "https://github.com/hajimehoshi/ebiten",
+   "desc": "A dead simple 2D game engine for Go",
+   "curators": 1,
+   "stars": 13706,
+   "thumb": "https://opengraph.githubassets.com/1/hajimehoshi/ebiten",
+   "signal": "overlap"
+  },
+  {
+   "repo": "leandromoreira/digital_video_introduction",
+   "url": "https://github.com/leandromoreira/digital_video_introduction",
+   "desc": "A hands-on introduction to video technology: image, video, codec (av1, vp9, h265) and more (ffmpeg encoding). Translations:",
+   "curators": 1,
+   "stars": 16444,
+   "thumb": "https://opengraph.githubassets.com/1/leandromoreira/digital_video_introduction",
+   "signal": "overlap"
+  },
+  {
+   "repo": "roboflow/supervision",
+   "url": "https://github.com/roboflow/supervision",
+   "desc": "We write your reusable computer vision tools.",
+   "curators": 4,
+   "stars": 52030,
+   "thumb": "https://opengraph.githubassets.com/1/roboflow/supervision",
+   "signal": "overlap"
+  },
+  {
+   "repo": "saadeghi/daisyui",
+   "url": "https://github.com/saadeghi/daisyui",
+   "desc": "The most popular, free and open-source Tailwind CSS component library",
+   "curators": 4,
+   "stars": 43181,
+   "thumb": "https://opengraph.githubassets.com/1/saadeghi/daisyui",
+   "signal": "overlap"
+  },
+  {
+   "repo": "metabase/metabase",
+   "url": "https://github.com/metabase/metabase",
+   "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+   "curators": 2,
+   "stars": 50897,
+   "thumb": "https://opengraph.githubassets.com/1/metabase/metabase",
+   "signal": "overlap"
+  },
+  {
+   "repo": "azukaar/Cosmos-Server",
+   "url": "https://github.com/azukaar/Cosmos-Server",
+   "desc": "The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability (Authentication, anti-DDOS, anti-bot)",
+   "curators": 3,
+   "stars": 6210,
+   "thumb": "https://opengraph.githubassets.com/1/azukaar/Cosmos-Server",
+   "signal": "overlap"
+  },
+  {
+   "repo": "rowboatlabs/rowboat",
+   "url": "https://github.com/rowboatlabs/rowboat",
+   "desc": "Your agent team, in one group chat.",
+   "curators": 1,
+   "stars": 18369,
+   "thumb": "https://opengraph.githubassets.com/1/rowboatlabs/rowboat",
+   "signal": "overlap"
+  },
+  {
+   "repo": "erweixin/RaTeX",
+   "url": "https://github.com/erweixin/RaTeX",
+   "desc": ">99.5% KaTeX syntax coverage. LaTeX math renderer in pure Rust. No JavaScript, no WebView, no DOM. One Rust core iOS, Android, Flutter, Web, PNG. C ABI WASM Server-side PNG/SVG.",
+   "curators": 1,
+   "stars": 1618,
+   "thumb": "https://opengraph.githubassets.com/1/erweixin/RaTeX",
+   "signal": "overlap"
+  },
+  {
+   "repo": "usebruno/bruno",
+   "url": "https://github.com/usebruno/bruno",
+   "desc": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+   "curators": 3,
+   "stars": 48852,
+   "thumb": "https://opengraph.githubassets.com/1/usebruno/bruno",
+   "signal": "overlap"
+  },
+  {
+   "repo": "evcc-io/evcc",
+   "url": "https://github.com/evcc-io/evcc",
+   "desc": "smart charging",
+   "curators": 1,
+   "stars": 7720,
+   "thumb": "https://opengraph.githubassets.com/1/evcc-io/evcc",
+   "signal": "overlap"
+  },
+  {
+   "repo": "MemPalace/mempalace",
+   "url": "https://github.com/MemPalace/mempalace",
+   "desc": "The best-benchmarked open-source AI memory system. And it's free.",
+   "curators": 7,
+   "stars": 60920,
+   "thumb": "https://opengraph.githubassets.com/1/MemPalace/mempalace",
+   "signal": "overlap"
+  },
+  {
+   "repo": "harvard-edge/cs249r_book",
+   "url": "https://github.com/harvard-edge/cs249r_book",
+   "desc": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols IIV) Harvard CS249r | https://mlsysbook.ai",
+   "curators": 2,
+   "stars": 30456,
+   "thumb": "https://opengraph.githubassets.com/1/harvard-edge/cs249r_book",
+   "signal": "overlap"
+  },
+  {
+   "repo": "x90skysn3k/brutespray",
+   "url": "https://github.com/x90skysn3k/brutespray",
+   "desc": "Fast, multi-protocol credential brute-forcer. Parses Nmap, Nessus, and Nexpose output to automatically test default and custom credentials across 30+ protocols.",
+   "curators": 1,
+   "stars": 2592,
+   "thumb": "https://opengraph.githubassets.com/1/x90skysn3k/brutespray",
+   "signal": "overlap"
+  },
+  {
+   "repo": "organicmaps/organicmaps",
+   "url": "https://github.com/organicmaps/organicmaps",
+   "desc": "Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community.",
+   "curators": 2,
+   "stars": 16306,
+   "thumb": "https://opengraph.githubassets.com/1/organicmaps/organicmaps",
+   "signal": "overlap"
+  },
+  {
+   "repo": "FyroxEngine/Fyrox",
+   "url": "https://github.com/FyroxEngine/Fyrox",
+   "desc": "3D and 2D game engine written in Rust",
+   "curators": 1,
+   "stars": 9765,
+   "thumb": "https://opengraph.githubassets.com/1/FyroxEngine/Fyrox",
+   "signal": "overlap"
+  },
+  {
+   "repo": "ashishps1/awesome-system-design-resources",
+   "url": "https://github.com/ashishps1/awesome-system-design-resources",
+   "desc": "Learn System Design concepts and prepare for interviews using free resources.",
+   "curators": 1,
+   "stars": 43887,
+   "thumb": "https://opengraph.githubassets.com/1/ashishps1/awesome-system-design-resources",
+   "signal": "overlap"
+  },
+  {
+   "repo": "huggingface/transformers",
+   "url": "https://github.com/huggingface/transformers",
+   "desc": "Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+   "curators": 4,
+   "stars": 169743,
+   "thumb": "https://opengraph.githubassets.com/1/huggingface/transformers",
+   "signal": "overlap"
+  },
+  {
+   "repo": "tamagui/tamagui",
+   "url": "https://github.com/tamagui/tamagui",
+   "desc": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler.",
+   "curators": 3,
+   "stars": 14339,
+   "thumb": "https://opengraph.githubassets.com/1/tamagui/tamagui",
+   "signal": "overlap"
+  },
+  {
+   "repo": "PostgREST/postgrest",
+   "url": "https://github.com/PostgREST/postgrest",
+   "desc": "REST API for any Postgres database",
+   "curators": 2,
+   "stars": 27785,
+   "thumb": "https://opengraph.githubassets.com/1/PostgREST/postgrest",
+   "signal": "overlap"
+  },
+  {
+   "repo": "scanopy/scanopy",
+   "url": "https://github.com/scanopy/scanopy",
+   "desc": "Network diagrams that update themselves",
+   "curators": 2,
+   "stars": 6070,
+   "thumb": "https://opengraph.githubassets.com/1/scanopy/scanopy",
+   "signal": "overlap"
+  },
+  {
+   "repo": "hcengineering/platform",
+   "url": "https://github.com/hcengineering/platform",
+   "desc": "Huly All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+   "curators": 3,
+   "stars": 28320,
+   "thumb": "https://opengraph.githubassets.com/1/hcengineering/platform",
+   "signal": "overlap"
+  },
+  {
+   "repo": "symbolica-dev/symbolica",
+   "url": "https://github.com/symbolica-dev/symbolica",
+   "desc": "Symbolica is a high-performance computer algebra library for Python and Rust. Manipulate large expressions, match patterns, and generate optimized numerical code at unprecedented speed.",
+   "curators": 0,
+   "stars": 1021,
+   "thumb": "https://opengraph.githubassets.com/1/symbolica-dev/symbolica",
+   "signal": "overlap"
+  },
+  {
+   "repo": "gocolly/colly",
+   "url": "https://github.com/gocolly/colly",
+   "desc": "Elegant Scraper and Crawler Framework for Golang",
+   "curators": 2,
+   "stars": 25612,
+   "thumb": "https://opengraph.githubassets.com/1/gocolly/colly",
+   "signal": "overlap"
+  },
+  {
+   "repo": "curl/curl",
+   "url": "https://github.com/curl/curl",
+   "desc": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SF",
+   "curators": 2,
+   "stars": 43805,
+   "thumb": "https://opengraph.githubassets.com/1/curl/curl",
+   "signal": "overlap"
+  },
+  {
+   "repo": "VectifyAI/PageIndex",
+   "url": "https://github.com/VectifyAI/PageIndex",
+   "desc": "PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+   "curators": 7,
+   "stars": 40956,
+   "thumb": "https://opengraph.githubassets.com/1/VectifyAI/PageIndex",
+   "signal": "overlap"
+  },
+  {
+   "repo": "trabucayre/openFPGALoader",
+   "url": "https://github.com/trabucayre/openFPGALoader",
+   "desc": "Universal utility for programming FPGA",
+   "curators": 1,
+   "stars": 1821,
+   "thumb": "https://opengraph.githubassets.com/1/trabucayre/openFPGALoader",
+   "signal": "overlap"
+  },
+  {
+   "repo": "snooppr/snoop",
+   "url": "https://github.com/snooppr/snoop",
+   "desc": "Snoop (OSINT world)",
+   "curators": 1,
+   "stars": 4089,
+   "thumb": "https://opengraph.githubassets.com/1/snooppr/snoop",
+   "signal": "overlap"
+  },
+  {
+   "repo": "getpaseo/paseo",
+   "url": "https://github.com/getpaseo/paseo",
+   "desc": "Orchestrate multiple coding agents from desktop and mobile",
+   "curators": 4,
+   "stars": 27893,
+   "thumb": "https://opengraph.githubassets.com/1/getpaseo/paseo",
+   "signal": "overlap"
+  },
+  {
+   "repo": "FEX-Emu/FEX",
+   "url": "https://github.com/FEX-Emu/FEX",
+   "desc": "A fast usermode x86 and x86-64 emulator for Arm64 Linux",
+   "curators": 2,
+   "stars": 8514,
+   "thumb": "https://opengraph.githubassets.com/1/FEX-Emu/FEX",
+   "signal": "overlap"
+  },
+  {
+   "repo": "lfnovo/open-notebook",
+   "url": "https://github.com/lfnovo/open-notebook",
+   "desc": "An Open Source implementation of Notebook LM with more flexibility and features",
+   "curators": 3,
+   "stars": 42767,
+   "thumb": "https://opengraph.githubassets.com/1/lfnovo/open-notebook",
+   "signal": "overlap"
+  },
+  {
+   "repo": "anomalyco/hex",
+   "url": "https://github.com/anomalyco/hex",
+   "desc": "Local voice dictation for mac, windows and linux",
+   "curators": 4,
+   "stars": 10426,
+   "thumb": "https://opengraph.githubassets.com/1/anomalyco/hex",
+   "signal": "overlap"
+  },
+  {
+   "repo": "thedaviddias/Front-End-Checklist",
+   "url": "https://github.com/thedaviddias/Front-End-Checklist",
+   "desc": "The essential checklist for modern web development, for humans and AI agents",
+   "curators": 3,
+   "stars": 74986,
+   "thumb": "https://opengraph.githubassets.com/1/thedaviddias/Front-End-Checklist",
+   "signal": "overlap"
+  },
+  {
+   "repo": "timeplus-io/proton",
+   "url": "https://github.com/timeplus-io/proton",
+   "desc": "The fastest unified streaming SQL engine in a single C++ binary. Millisecond latency. 100+ GB/s throughput. Continuously compute stateful context from streams, logs, metrics, events, and CDC.",
+   "curators": 1,
+   "stars": 2292,
+   "thumb": "https://opengraph.githubassets.com/1/timeplus-io/proton",
+   "signal": "overlap"
+  },
+  {
+   "repo": "adminsyspro/proxcenter-ui",
+   "url": "https://github.com/adminsyspro/proxcenter-ui",
+   "desc": "ProxCenter is an alternative to VMware vCenter for Proxmox environments. It provides a modern, intuitive web interface to manage multiple Proxmox VE clusters and Proxmox Backup Server instances from a",
+   "curators": 2,
+   "stars": 1803,
+   "thumb": "https://opengraph.githubassets.com/1/adminsyspro/proxcenter-ui",
+   "signal": "overlap"
+  },
+  {
+   "repo": "medusajs/medusa",
+   "url": "https://github.com/medusajs/medusa",
+   "desc": "The world's most flexible commerce platform for agents and developers",
+   "curators": 2,
+   "stars": 37688,
+   "thumb": "https://opengraph.githubassets.com/1/medusajs/medusa",
+   "signal": "overlap"
+  },
+  {
+   "repo": "janosh/matterviz",
+   "url": "https://github.com/janosh/matterviz",
+   "desc": "Interactive browser visualizations for materials science: crystal structures/molecules, trajectories, convex hulls, phase diagrams, Fermi surfaces, bands+DOS, Brillouin zones, etc.",
+   "curators": 0,
+   "stars": 375,
+   "thumb": "https://opengraph.githubassets.com/1/janosh/matterviz",
+   "signal": "overlap"
+  },
+  {
+   "repo": "daijro/camoufox",
+   "url": "https://github.com/daijro/camoufox",
+   "desc": "Anti-detect browser",
+   "curators": 2,
+   "stars": 14396,
+   "thumb": "https://opengraph.githubassets.com/1/daijro/camoufox",
+   "signal": "overlap"
+  },
+  {
+   "repo": "canonical/microk8s",
+   "url": "https://github.com/canonical/microk8s",
+   "desc": "MicroK8s is a small, fast, single-package Kubernetes for datacenters and the edge.",
+   "curators": 1,
+   "stars": 9395,
+   "thumb": "https://opengraph.githubassets.com/1/canonical/microk8s",
+   "signal": "overlap"
+  },
+  {
+   "repo": "lobehub/lobehub",
+   "url": "https://github.com/lobehub/lobehub",
+   "desc": "LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+   "curators": 5,
+   "stars": 86614,
+   "thumb": "https://opengraph.githubassets.com/1/lobehub/lobehub",
+   "signal": "overlap"
+  },
+  {
+   "repo": "justcallmekoko/ESP32Marauder",
+   "url": "https://github.com/justcallmekoko/ESP32Marauder",
+   "desc": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
+   "curators": 1,
+   "stars": 13399,
+   "thumb": "https://opengraph.githubassets.com/1/justcallmekoko/ESP32Marauder",
+   "signal": "overlap"
+  },
+  {
+   "repo": "lockfale/OSINT-Framework",
+   "url": "https://github.com/lockfale/OSINT-Framework",
+   "desc": "OSINT Framework",
+   "curators": 1,
+   "stars": 12606,
+   "thumb": "https://opengraph.githubassets.com/1/lockfale/OSINT-Framework",
    "signal": "overlap"
   }
  ]
