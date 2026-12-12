@@ -1,9 +1,12 @@
 {% comment %}
-  Falling-text intro (p5-style digital rain).
-  Shows once per browser session on first paint, and once more on exit-intent
-  (cursor thrown at the top of the window = heading for the tab/close button).
-  Dependency-free canvas: no p5, no tracking, no fingerprinting.
-  Skipped entirely for prefers-reduced-motion users.
+  Falling-text curtain (p5-style digital rain).
+  - first page of a session: full intro, ~2.4s, then fades
+  - every internal navigation after that: a short 650ms transition instead of a
+    white flash, so moving between pages feels like one continuous place
+  - exit intent (cursor thrown at the top edge, heading for the tab/close button):
+    one short dim wave per session
+  Dependency-free canvas. No tracking, no fingerprinting. Skipped for
+  prefers-reduced-motion.
 {% endcomment %}
 <style>
   #rain-intro {
@@ -27,51 +30,53 @@
   var el = document.getElementById("rain-intro");
   if (!el) return;
 
-  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduced) { el.remove(); return; }
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    el.remove();
+    return;
+  }
 
-  var KEY_SEEN = "rain_intro_v1";
+  var KEY_VIEWS = "rain_views_v1";
   var KEY_EXIT = "rain_exit_v1";
-  var seen = false, exitSeen = false;
-  try { seen = !!sessionStorage.getItem(KEY_SEEN); exitSeen = !!sessionStorage.getItem(KEY_EXIT); } catch (e) {}
+  var views = 0, exitSeen = false;
+  try {
+    views = parseInt(sessionStorage.getItem(KEY_VIEWS) || "0", 10) || 0;
+    exitSeen = !!sessionStorage.getItem(KEY_EXIT);
+    sessionStorage.setItem(KEY_VIEWS, String(views + 1));
+  } catch (e) {}
 
-  // ASCII only on purpose: katakana renders as tofu boxes on systems without a
-  // CJK font, which looks broken rather than retro.
+  var PREFERS_LONG = views === 0;          // first page of the session
   var GLYPHS = "P5★JS.0123456789<>/\\|+=*#%";
   var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
   var c = el, ctx = c.getContext("2d");
-  var W = 0, H = 0, cell = 18, cols = 0, drops = [], speeds = [], dragTimer = null;
+  var W = 0, H = 0, cell = 16, cols = 0, drops = [], speeds = [], dim = false;
+  var raf = 0, startedAt = 0, life = 2400, closing = false, safety = null;
 
   function size() {
     W = window.innerWidth; H = window.innerHeight;
     c.width = Math.floor(W * dpr); c.height = Math.floor(H * dpr);
     c.style.width = W + "px"; c.style.height = H + "px";
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.font = "700 " + Math.round(cell * 0.82) + "px ui-monospace, SFMono-Regular, Menlo, monospace";
+    ctx.font = "700 " + Math.round(cell * 0.8) + "px ui-monospace, SFMono-Regular, Menlo, monospace";
     ctx.textBaseline = "top";
     cols = Math.ceil(W / cell);
     drops = new Array(cols); speeds = new Array(cols);
     for (var i = 0; i < cols; i++) {
       drops[i] = Math.random() * -H;
-      speeds[i] = 0.6 + Math.random() * 1.6;
+      speeds[i] = 0.9 + Math.random() * 2.1;
     }
   }
 
-  var raf = 0, startedAt = 0, life = 2400, closing = false;
-
   function frame(ts) {
     if (!startedAt) startedAt = ts;
-    // trail: repaint with a translucent wash instead of clearing
-    ctx.fillStyle = "rgba(6,10,8,0.18)";
+    ctx.fillStyle = dim ? "rgba(6,10,8,0.34)" : "rgba(6,10,8,0.18)";
     ctx.fillRect(0, 0, W, H);
+    var head = dim ? "rgba(53,255,155,0.55)" : "rgba(53,255,155,0.95)";
+    var body = dim ? "rgba(53,255,155,0.18)" : "rgba(53,255,155,0.30)";
     for (var i = 0; i < cols; i++) {
-      var x = i * cell;
-      var y = drops[i];
-      var g = GLYPHS.charAt((Math.random() * GLYPHS.length) | 0);
-      // head is bright, body dims as it falls
-      ctx.fillStyle = "rgba(53,255,155,0.95)";
-      ctx.fillText(g, x, y);
-      ctx.fillStyle = "rgba(53,255,155,0.30)";
+      var x = i * cell, y = drops[i];
+      ctx.fillStyle = head;
+      ctx.fillText(GLYPHS.charAt((Math.random() * GLYPHS.length) | 0), x, y);
+      ctx.fillStyle = body;
       ctx.fillText(GLYPHS.charAt((Math.random() * GLYPHS.length) | 0), x, y - cell * 1.15);
       drops[i] += speeds[i] * (cell * 0.55);
       if (drops[i] > H + cell && Math.random() > 0.965) drops[i] = -cell * (1 + Math.random() * 8);
@@ -84,50 +89,44 @@
     if (closing) return;
     closing = true;
     cancelAnimationFrame(raf);
+    if (safety) { clearTimeout(safety); safety = null; }
     el.classList.add("is-out");
     document.documentElement.classList.remove("rain-on");
     setTimeout(function () {
-      el.remove();
+      if (el && el.parentNode) el.remove();
       window.removeEventListener("resize", size);
-    }, 480);
+    }, 460);
   }
 
-  function start(ms) {
-    life = ms || 2400;
+  function start(ms, opts) {
+    life = ms; dim = !!(opts && opts.dim);
+    closing = false; startedAt = 0;
     document.documentElement.classList.add("rain-on");
     size();
     window.addEventListener("resize", size);
     raf = requestAnimationFrame(frame);
-    // let the visitor cut it short
     ["click", "keydown", "touchstart"].forEach(function (evt) {
       window.addEventListener(evt, close, { once: true, passive: true });
     });
-    // safety net: never trap anyone
-    dragTimer = setTimeout(close, life + 2500);
+    safety = setTimeout(close, life + 2500);   // never trap anyone
   }
 
-  if (!seen) {
-    try { sessionStorage.setItem(KEY_SEEN, "1"); } catch (e) {}
-    start(2400);
-  } else {
-    el.remove();
-  }
+  // First page: full intro. Later pages: short transition, so internal
+  // navigation never flashes white.
+  start(PREFERS_LONG ? 2400 : 650, { dim: !PREFERS_LONG });
 
   // Exit intent: cursor flung at the top edge, leaving the viewport.
   document.addEventListener("mouseout", function (e) {
     if (exitSeen) return;
-    if (e.relatedTarget || e.toElement) return;      // still inside the page
-    if (e.clientY > 8) return;                        // left through the sides/bottom
+    if (e.relatedTarget || e.toElement) return;   // still inside the page
+    if (e.clientY > 8) return;                    // left via the sides/bottom
     exitSeen = true;
     try { sessionStorage.setItem(KEY_EXIT, "1"); } catch (err) {}
-    // short, dim goodbye wave — rebuild the canvas since the intro removed it
     var again = document.createElement("canvas");
     again.id = "rain-intro";
     document.body.appendChild(again);
-    el = again;
-    closing = false; startedAt = 0;
-    c = again; ctx = again.getContext("2d");
-    start(900);
+    el = again; c = again; ctx = again.getContext("2d");
+    start(900, { dim: true });
   }, true);
 })();
 </script>
