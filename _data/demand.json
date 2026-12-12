@@ -942,6 +942,323 @@
      "signal": "overlap"
     }
    ]
+  },
+  "Demand_12_Dec_26": {
+   "label": "Demand_12_Dec_26",
+   "date": "2026-12-12",
+   "generated": "2026-12-12T12:01Z",
+   "subs": [
+    "sysadmin",
+    "msp",
+    "selfhosted",
+    "homelab",
+    "devops",
+    "smallbusiness"
+   ],
+   "items": [
+    {
+     "title": "Is there any self hosted alternative to meta muse?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1xwbboj/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 9.0,
+     "phrases": [
+      "asks-for-a-tool",
+      "wants-alternative"
+     ],
+     "terms": [
+      "meta",
+      "muse"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Affordable, self-hosted Adobe Acrobat alternatives for a nonprofit?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1yf93xg/affordable_selfhosted_adobe_acrobat_alternatives/",
+     "likes": 22,
+     "comments": 67,
+     "sub": "r/sysadmin",
+     "score": 7.0,
+     "phrases": [
+      "wants-alternative",
+      "budget"
+     ],
+     "terms": [
+      "adobe",
+      "acrobat",
+      "nonprofit"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": [],
+     "also_asked": [
+      {
+       "title": "Another Adobe Acrobat Alternative Needed Post...",
+       "url": "https://www.reddit.com/r/sysadmin/comments/1y7pw4p/another_adobe_acrobat_alternative_needed_post/",
+       "sub": "r/sysadmin"
+      }
+     ]
+    },
+    {
+     "title": "Soft-Serve (Git Server) is dead, recommended alternatives?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1xsev6o/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 6.0,
+     "phrases": [
+      "wants-alternative",
+      "wants-recommendation"
+     ],
+     "terms": [
+      "soft-serve",
+      "git",
+      "server",
+      "dead",
+      "recommended"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "FTP alternatives",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xsqn52/ftp_alternatives/",
+     "likes": 70,
+     "comments": 238,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "ftp"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Alternatives to terminal (RDS) server?",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xsz4r4/alternatives_to_terminal_rds_server/",
+     "likes": 7,
+     "comments": 55,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "terminal",
+      "rds",
+      "server"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "M364 alternative",
+     "url": "https://www.reddit.com/r/sysadmin/comments/1xv2g0u/m364_alternative/",
+     "likes": 35,
+     "comments": 23,
+     "sub": "r/sysadmin",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "m364"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "With all the recent drama surrounding Bookorbit, what are other alternatives?",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1y1m0c0/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "bookorbit",
+      "what"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    },
+    {
+     "title": "Alternative to Obsidian? Been on it for a year",
+     "url": "https://www.reddit.com/r/selfhosted/comments/1yf45ud/",
+     "likes": 0,
+     "comments": 0,
+     "sub": "r/selfhosted",
+     "score": 4.0,
+     "phrases": [
+      "wants-alternative"
+     ],
+     "terms": [
+      "obsidian"
+     ],
+     "gap": {
+      "total": null,
+      "top": []
+     },
+     "stars_match": [],
+     "trend_match": []
+    }
+   ],
+   "repos": [
+    {
+     "name": "BaaRai/ARTEX",
+     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "curators": 8,
+     "signal": "overlap"
+    },
+    {
+     "name": "Graphify-Labs/graphify",
+     "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "thedotmack/claude-mem",
+     "desc": "Persistent Context Across Sessions for Every Agent Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "MemPalace/mempalace",
+     "desc": "The best-benchmarked open-source AI memory system. And it's free.",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "VectifyAI/PageIndex",
+     "desc": "PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+     "curators": 7,
+     "signal": "overlap"
+    },
+    {
+     "name": "OpenBMB/VoxCPM",
+     "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "mem0ai/mem0",
+     "desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "Significant-Gravitas/AutoGPT",
+     "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+     "curators": 6,
+     "signal": "overlap"
+    },
+    {
+     "name": "tldraw/tldraw",
+     "desc": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+     "curators": 5,
+     "signal": "overlap"
+    },
+    {
+     "name": "NationalSecurityAgency/ghidra",
+     "desc": "Ghidra is a software reverse engineering (SRE) framework",
+     "curators": 5,
+     "signal": "overlap"
+    },
+    {
+     "name": "JuliusBrussee/caveman",
+     "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+     "curators": 5,
+     "signal": "overlap"
+    },
+    {
+     "name": "lobehub/lobehub",
+     "desc": "LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+     "curators": 5,
+     "signal": "overlap"
+    },
+    {
+     "name": "kornia/kornia",
+     "desc": "Geometric Computer Vision Library for Spatial AI",
+     "curators": 4,
+     "signal": "overlap"
+    },
+    {
+     "name": "0xShug0/audio.cpp",
+     "desc": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependenc",
+     "curators": 4,
+     "signal": "overlap"
+    },
+    {
+     "name": "tailwindlabs/tailwindcss",
+     "desc": "A utility-first CSS framework for rapid UI development.",
+     "curators": 4,
+     "signal": "overlap"
+    },
+    {
+     "name": "outline/outline",
+     "desc": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+     "curators": 4,
+     "signal": "overlap"
+    },
+    {
+     "name": "elementalsouls/Claude-BugHunter",
+     "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+     "curators": 4,
+     "signal": "overlap"
+    },
+    {
+     "name": "coollabsio/coolify",
+     "desc": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+     "curators": 4,
+     "signal": "overlap"
+    },
+    {
+     "name": "FFmpeg/FFmpeg",
+     "desc": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+     "curators": 4,
+     "signal": "overlap"
+    }
+   ]
   }
  }
 }
